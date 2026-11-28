@@ -8,7 +8,7 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { createServer } from 'vite'
 import unit0 from '../content/a1/unit0.json' with { type: 'json' }
 import { UNIT0_PASS_SCORE, unit0VocabularySets } from '../src/data/a1Starter.js'
-import { UNIT0_TOPIC_IDS, UNIT0_OPEN_IDS, VOCAB_TOPICS, openTopic, unit0QuizTopic, unit0Topics, vocabularyTopicSets, numberTopicBlocks, yearsBlock } from '../src/public/unit0Topics.js'
+import { UNIT0_TOPIC_IDS, UNIT0_OPEN_IDS, VOCAB_TOPICS, isQuizOpen, openTopic, unit0QuizTopic, unit0Topics, vocabularyTopicSets, numberTopicBlocks, yearsBlock } from '../src/public/unit0Topics.js'
 
 // Sin red: el cliente de Supabase se crea con valores falsos y nunca se llama durante el render.
 process.env.VITE_SUPABASE_URL = 'http://127.0.0.1:9'
@@ -55,7 +55,12 @@ test('qué tema se abre: «?tema=…», enlaces antiguos con ancla y valores des
   assert.equal(openTopic('', '#abecedario'), 'abecedario')
   assert.equal(openTopic('', '#vocabulario'), 'vocabulario')
   assert.equal(openTopic('?tema=vocabulario', ''), 'vocabulario', 'el enlace antiguo con pestañas sigue abierto')
-  assert.equal(openTopic('', '#cuestionario'), null, 'el cuestionario siempre está a la vista; no es un tema')
+  assert.equal(openTopic('', '#cuestionario'), null, 'el cuestionario no es un tema de contenido')
+  assert.equal(isQuizOpen('', '#cuestionario'), true)
+  assert.equal(isQuizOpen('?tema=cuestionario', ''), true)
+  assert.equal(isQuizOpen('', ''), false)
+  assert.equal(isQuizOpen('?tema=numeros', ''), false)
+  assert.equal(openTopic('?tema=cuestionario', ''), null)
   assert.equal(openTopic('?tema=b2', ''), null)
   assert.equal(openTopic('', '#%E0%A4%A'), null, 'un ancla mal codificada no rompe la página')
   assert.equal(openTopic('', ''), null)
@@ -75,8 +80,9 @@ test('portada: cuadrícula uniforme de tarjetas compactas, sin contenedor de voc
   assert.doesNotMatch(html, /aria-current="true"/)
   assert.doesNotMatch(html, /su-panel/)
   assert.equal(cardsOf(html).length, 0)
-  assert.match(html, /id="cuestionario"/)
-  assert.match(html, /Comprobar mis respuestas/, 'el cuestionario y su lógica siguen igual')
+  assert.doesNotMatch(html, /id="cuestionario"/, 'el cuestionario no se renderiza en la portada')
+  assert.doesNotMatch(html, /Cuestionario de la Unidad 0/)
+  assert.doesNotMatch(html, /Comprobar mis respuestas/)
   const css = src('public/starter-unit.css')
   assert.match(css, /\.su-topics \{[^}]*grid-template-columns: repeat\(3, minmax\(0, 1fr\)\)/)
   assert.match(css, /@media \(min-width: 400px\) \{ \.su-topics \{ grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/)
@@ -84,6 +90,20 @@ test('portada: cuadrícula uniforme de tarjetas compactas, sin contenedor de voc
   assert.match(css, /\.fc-media-topic \{ width: 36px/)
   assert.match(css, /\.su-topic-text strong \{[^}]*font-size: 14px/)
   assert.match(css, /\.su-topic:focus-visible/)
+})
+
+test('el cuestionario se abre al tocar su tarjeta o con el enlace #cuestionario, con volver a la portada', () => {
+  for (const url of ['/cursos/A1/unidad/0#cuestionario', '/cursos/A1/unidad/0?tema=cuestionario']) {
+    const html = render(h(StarterUnit), url)
+    assert.match(html, /id="cuestionario"/)
+    assert.match(html, /Cuestionario de la Unidad 0/)
+    assert.match(html, /Volver a la portada/)
+    assert.match(html, /Comprobar mis respuestas/, 'el cuestionario y su lógica siguen igual')
+    assert.match(html, /data-topic="cuestionario" aria-current="true"|aria-current="true"[^>]*data-topic="cuestionario"/)
+    assert.match(html, /Puedes repetirlo las veces que quieras; tu mejor resultado se conserva/)
+  }
+  const topic = render(h(StarterUnit), '/cursos/A1/unidad/0?tema=numeros')
+  assert.doesNotMatch(topic, /id="cuestionario"/, 'un tema abierto no deja el cuestionario debajo')
 })
 
 test('Números: tocar la tarjeta la voltea y el altavoz aparte la reproduce (accesible con teclado)', () => {

@@ -87,14 +87,14 @@ test('vercel.json no intercepta robots.txt ni sitemap.xml y envía lo demás al 
   for (const path of ['/app', '/login', '/cuenta', '/ruta-desconocida']) assert.equal(source.test(path), true, `${path} debe ir al cascarón`)
 })
 
-test('la Unidad 0 se genera con su portada por temas y el cuestionario (las tarjetas se abren en el navegador)', () => {
+test('la Unidad 0 se genera con su portada por temas (el cuestionario se abre en el navegador)', () => {
   const html = read('cursos/A1/unidad/0/index.html')
   assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1)
   assert.match(html, /<meta name="robots" content="noindex/)
   const topics = [...html.matchAll(/class="su-topic"[^>]*data-topic="([a-z]+)"[^>]*href="\/cursos\/A1\/unidad\/0\?tema=\1"/g)].map(m => m[1])
   assert.deepEqual(topics, ['abecedario', 'numeros', 'dias', 'meses', 'anos', 'colores', 'cuerpo', 'casa', 'transporte', 'saludos', 'familia', 'ropa', 'comida'])
-  assert.match(html, /data-topic="cuestionario"[^>]*>/)
-  assert.match(html, /id="cuestionario"/)
+  assert.match(html, /href="#cuestionario" data-topic="cuestionario"|data-topic="cuestionario"[^>]*href="#cuestionario"/)
+  assert.doesNotMatch(html, /id="cuestionario"/, 'el formulario no va en el HTML estático de la portada')
   assert.doesNotMatch(html, /class="fc[ "]/, 'sin tema abierto no se generan tarjetas')
   assert.match(html, /CC BY 4\.0/)
   // Las unidades 1–8 no muestran la puerta en el HTML estático: se decide en el navegador.

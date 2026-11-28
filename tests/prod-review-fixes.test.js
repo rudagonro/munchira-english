@@ -165,7 +165,7 @@ test('el personal (admin o docente) abre las unidades sin guardar nada y se le a
   assert.match(render(h(UnitCompletion, { number: 1 }), { auth: account('admin') }), /Comprobar \(no se guarda\)/)
   assert.match(render(h(UnitCompletion, { number: 1 }), { auth: account('student') }), /Comprobar y guardar mi avance/)
   const { default: StarterUnit } = await load('/src/public/StarterUnit.jsx')
-  const starter = render(h(StarterUnit), { auth: account('teacher'), url: '/cursos/A1/unidad/0' })
+  const starter = render(h(StarterUnit), { auth: account('teacher'), url: '/cursos/A1/unidad/0#cuestionario' })
   assert.doesNotMatch(starter, /Guardar este grupo en mi Repaso/)
   assert.match(starter, /Comprobar \(no se guarda\)/)
   // Como el personal no guarda el aprobado de la Unidad 0, su puerta no lo detiene.
