@@ -92,7 +92,7 @@ test('la Unidad 0 se genera con su portada por temas y el cuestionario (las tarj
   assert.equal((html.match(/<h1[\s>]/g) ?? []).length, 1)
   assert.match(html, /<meta name="robots" content="noindex/)
   const topics = [...html.matchAll(/class="su-topic"[^>]*data-topic="([a-z]+)"[^>]*href="\/cursos\/A1\/unidad\/0\?tema=\1"/g)].map(m => m[1])
-  assert.deepEqual(topics, ['abecedario', 'numeros', 'dias', 'meses', 'anos', 'vocabulario'])
+  assert.deepEqual(topics, ['abecedario', 'numeros', 'dias', 'meses', 'anos', 'colores', 'cuerpo', 'casa', 'transporte', 'saludos', 'familia', 'ropa', 'comida'])
   assert.match(html, /data-topic="cuestionario"[^>]*>/)
   assert.match(html, /id="cuestionario"/)
   assert.doesNotMatch(html, /class="fc[ "]/, 'sin tema abierto no se generan tarjetas')
