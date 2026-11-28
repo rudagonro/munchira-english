@@ -1,5 +1,5 @@
 {
- "units": "A2 unidades 0–1 (piloto)",
+ "units": "A2 unidades 0–2 (piloto)",
  "provider": "elevenlabs",
  "model": "eleven_multilingual_v2",
  "speed": "0.75 short words, 0.8 short phrases, 0.9 long phrases",
@@ -14,61 +14,81 @@
   "a2-00ae1849-gb": "/audio/a2/00ae1849-gb.mp3",
   "a2-00f56575-us": "/audio/a2/00f56575-us.mp3",
   "a2-016d353e-gb": "/audio/a2/016d353e-gb.mp3",
+  "a2-03b5a9de-gb": "/audio/a2/03b5a9de-gb.mp3",
+  "a2-060dd554-gb": "/audio/a2/060dd554-gb.mp3",
   "a2-07b1e3e0-gb": "/audio/a2/07b1e3e0-gb.mp3",
+  "a2-07d5b411-us": "/audio/a2/07d5b411-us.mp3",
   "a2-0805514f-gb": "/audio/a2/0805514f-gb.mp3",
   "a2-0805514f-us": "/audio/a2/0805514f-us.mp3",
   "a2-093d11c9-gb": "/audio/a2/093d11c9-gb.mp3",
   "a2-09d215d5-gb": "/audio/a2/09d215d5-gb.mp3",
   "a2-09d215d5-us": "/audio/a2/09d215d5-us.mp3",
+  "a2-0ac298c8-gb": "/audio/a2/0ac298c8-gb.mp3",
   "a2-0b660ffe-us": "/audio/a2/0b660ffe-us.mp3",
   "a2-0d747d34-gb": "/audio/a2/0d747d34-gb.mp3",
+  "a2-0d9e7bd7-gb": "/audio/a2/0d9e7bd7-gb.mp3",
   "a2-0e57331a-gb": "/audio/a2/0e57331a-gb.mp3",
   "a2-0e57331a-us": "/audio/a2/0e57331a-us.mp3",
   "a2-0ea26ea8-gb": "/audio/a2/0ea26ea8-gb.mp3",
   "a2-0ea26ea8-us": "/audio/a2/0ea26ea8-us.mp3",
   "a2-0ea85410-gb": "/audio/a2/0ea85410-gb.mp3",
+  "a2-0eeba680-gb": "/audio/a2/0eeba680-gb.mp3",
   "a2-119c2435-gb": "/audio/a2/119c2435-gb.mp3",
   "a2-121fa7d9-gb": "/audio/a2/121fa7d9-gb.mp3",
   "a2-121fa7d9-us": "/audio/a2/121fa7d9-us.mp3",
+  "a2-12292130-gb": "/audio/a2/12292130-gb.mp3",
   "a2-12c28721-gb": "/audio/a2/12c28721-gb.mp3",
+  "a2-12c28721-us": "/audio/a2/12c28721-us.mp3",
   "a2-12d3123d-us": "/audio/a2/12d3123d-us.mp3",
   "a2-1460a7f7-us": "/audio/a2/1460a7f7-us.mp3",
   "a2-16e2c1f2-us": "/audio/a2/16e2c1f2-us.mp3",
   "a2-1723dafc-gb": "/audio/a2/1723dafc-gb.mp3",
+  "a2-1723dafc-us": "/audio/a2/1723dafc-us.mp3",
   "a2-1724d160-gb": "/audio/a2/1724d160-gb.mp3",
   "a2-1724d160-us": "/audio/a2/1724d160-us.mp3",
+  "a2-18451418-gb": "/audio/a2/18451418-gb.mp3",
   "a2-1a8066bc-gb": "/audio/a2/1a8066bc-gb.mp3",
   "a2-1a8066bc-us": "/audio/a2/1a8066bc-us.mp3",
   "a2-1ac2693d-us": "/audio/a2/1ac2693d-us.mp3",
   "a2-1aeb3086-gb": "/audio/a2/1aeb3086-gb.mp3",
+  "a2-1b2b0b1e-us": "/audio/a2/1b2b0b1e-us.mp3",
   "a2-1b3b9963-gb": "/audio/a2/1b3b9963-gb.mp3",
   "a2-1b3b9963-us": "/audio/a2/1b3b9963-us.mp3",
   "a2-1b9d0f66-gb": "/audio/a2/1b9d0f66-gb.mp3",
   "a2-1b9d0f66-us": "/audio/a2/1b9d0f66-us.mp3",
   "a2-1baa8cc1-gb": "/audio/a2/1baa8cc1-gb.mp3",
   "a2-1e4f9a9f-gb": "/audio/a2/1e4f9a9f-gb.mp3",
+  "a2-1e4f9a9f-us": "/audio/a2/1e4f9a9f-us.mp3",
   "a2-1e6212a6-gb": "/audio/a2/1e6212a6-gb.mp3",
   "a2-1e73e594-gb": "/audio/a2/1e73e594-gb.mp3",
+  "a2-1eab5e32-us": "/audio/a2/1eab5e32-us.mp3",
+  "a2-1eb4c542-gb": "/audio/a2/1eb4c542-gb.mp3",
   "a2-1f15daf4-gb": "/audio/a2/1f15daf4-gb.mp3",
   "a2-1f15daf4-us": "/audio/a2/1f15daf4-us.mp3",
   "a2-1f62aaae-us": "/audio/a2/1f62aaae-us.mp3",
   "a2-1fd675e5-gb": "/audio/a2/1fd675e5-gb.mp3",
+  "a2-1ffa4a87-gb": "/audio/a2/1ffa4a87-gb.mp3",
+  "a2-214b74ff-gb": "/audio/a2/214b74ff-gb.mp3",
   "a2-215c52f9-gb": "/audio/a2/215c52f9-gb.mp3",
   "a2-215c52f9-us": "/audio/a2/215c52f9-us.mp3",
   "a2-218d289c-gb": "/audio/a2/218d289c-gb.mp3",
   "a2-222136b8-gb": "/audio/a2/222136b8-gb.mp3",
   "a2-226ec2a8-gb": "/audio/a2/226ec2a8-gb.mp3",
+  "a2-2347d87d-us": "/audio/a2/2347d87d-us.mp3",
   "a2-2409d88e-gb": "/audio/a2/2409d88e-gb.mp3",
+  "a2-24639a00-gb": "/audio/a2/24639a00-gb.mp3",
   "a2-24a1a8c9-gb": "/audio/a2/24a1a8c9-gb.mp3",
   "a2-24cc49ff-gb": "/audio/a2/24cc49ff-gb.mp3",
   "a2-24cc49ff-us": "/audio/a2/24cc49ff-us.mp3",
   "a2-24d5f952-gb": "/audio/a2/24d5f952-gb.mp3",
   "a2-24d5f952-us": "/audio/a2/24d5f952-us.mp3",
   "a2-258516fe-gb": "/audio/a2/258516fe-gb.mp3",
+  "a2-26f69869-gb": "/audio/a2/26f69869-gb.mp3",
   "a2-29d03076-gb": "/audio/a2/29d03076-gb.mp3",
   "a2-29d03076-us": "/audio/a2/29d03076-us.mp3",
   "a2-2a1a0b43-gb": "/audio/a2/2a1a0b43-gb.mp3",
   "a2-2a1a0b43-us": "/audio/a2/2a1a0b43-us.mp3",
+  "a2-2a9b0b7e-us": "/audio/a2/2a9b0b7e-us.mp3",
   "a2-2ac62745-gb": "/audio/a2/2ac62745-gb.mp3",
   "a2-2ac62745-us": "/audio/a2/2ac62745-us.mp3",
   "a2-2b12a8ae-gb": "/audio/a2/2b12a8ae-gb.mp3",
@@ -77,46 +97,64 @@
   "a2-2e0037e9-gb": "/audio/a2/2e0037e9-gb.mp3",
   "a2-2e77a06b-gb": "/audio/a2/2e77a06b-gb.mp3",
   "a2-2e77a06b-us": "/audio/a2/2e77a06b-us.mp3",
+  "a2-2fcab847-gb": "/audio/a2/2fcab847-gb.mp3",
   "a2-304bd407-gb": "/audio/a2/304bd407-gb.mp3",
   "a2-304bd407-us": "/audio/a2/304bd407-us.mp3",
   "a2-3091b1fe-gb": "/audio/a2/3091b1fe-gb.mp3",
   "a2-3220dd26-gb": "/audio/a2/3220dd26-gb.mp3",
   "a2-3256cf20-gb": "/audio/a2/3256cf20-gb.mp3",
+  "a2-343047e9-gb": "/audio/a2/343047e9-gb.mp3",
   "a2-34d03e9c-us": "/audio/a2/34d03e9c-us.mp3",
+  "a2-3627d9a0-us": "/audio/a2/3627d9a0-us.mp3",
   "a2-38b26ac9-us": "/audio/a2/38b26ac9-us.mp3",
   "a2-399316ad-gb": "/audio/a2/399316ad-gb.mp3",
+  "a2-399316ad-us": "/audio/a2/399316ad-us.mp3",
   "a2-39a72c0a-us": "/audio/a2/39a72c0a-us.mp3",
   "a2-39cedf65-gb": "/audio/a2/39cedf65-gb.mp3",
   "a2-39cedf65-us": "/audio/a2/39cedf65-us.mp3",
   "a2-3abe9c4c-gb": "/audio/a2/3abe9c4c-gb.mp3",
   "a2-3abe9c4c-us": "/audio/a2/3abe9c4c-us.mp3",
+  "a2-3adea190-us": "/audio/a2/3adea190-us.mp3",
   "a2-3b7a61c7-gb": "/audio/a2/3b7a61c7-gb.mp3",
   "a2-3b7a61c7-us": "/audio/a2/3b7a61c7-us.mp3",
+  "a2-3bfebf05-gb": "/audio/a2/3bfebf05-gb.mp3",
   "a2-3c54c2ff-gb": "/audio/a2/3c54c2ff-gb.mp3",
+  "a2-3c54c2ff-us": "/audio/a2/3c54c2ff-us.mp3",
   "a2-3c6928de-us": "/audio/a2/3c6928de-us.mp3",
   "a2-3dbb78fa-gb": "/audio/a2/3dbb78fa-gb.mp3",
   "a2-3dbb78fa-us": "/audio/a2/3dbb78fa-us.mp3",
   "a2-3e707dd7-gb": "/audio/a2/3e707dd7-gb.mp3",
+  "a2-3e707dd7-us": "/audio/a2/3e707dd7-us.mp3",
   "a2-3e965a67-gb": "/audio/a2/3e965a67-gb.mp3",
   "a2-3ea847ee-gb": "/audio/a2/3ea847ee-gb.mp3",
   "a2-3ea847ee-us": "/audio/a2/3ea847ee-us.mp3",
+  "a2-3eea16fc-gb": "/audio/a2/3eea16fc-gb.mp3",
   "a2-3f2902ef-gb": "/audio/a2/3f2902ef-gb.mp3",
+  "a2-3f866a93-gb": "/audio/a2/3f866a93-gb.mp3",
   "a2-40069ae8-gb": "/audio/a2/40069ae8-gb.mp3",
   "a2-40069ae8-us": "/audio/a2/40069ae8-us.mp3",
   "a2-418af74d-gb": "/audio/a2/418af74d-gb.mp3",
   "a2-41d0c56b-us": "/audio/a2/41d0c56b-us.mp3",
+  "a2-428d21f1-gb": "/audio/a2/428d21f1-gb.mp3",
   "a2-4299e5a2-us": "/audio/a2/4299e5a2-us.mp3",
+  "a2-4366b0d9-gb": "/audio/a2/4366b0d9-gb.mp3",
   "a2-442a53c4-gb": "/audio/a2/442a53c4-gb.mp3",
+  "a2-44b36961-gb": "/audio/a2/44b36961-gb.mp3",
   "a2-44e65827-gb": "/audio/a2/44e65827-gb.mp3",
+  "a2-45093f46-gb": "/audio/a2/45093f46-gb.mp3",
   "a2-45499632-us": "/audio/a2/45499632-us.mp3",
   "a2-46676a40-us": "/audio/a2/46676a40-us.mp3",
   "a2-48179d4c-us": "/audio/a2/48179d4c-us.mp3",
   "a2-4a54dcc2-gb": "/audio/a2/4a54dcc2-gb.mp3",
   "a2-4a54dcc2-us": "/audio/a2/4a54dcc2-us.mp3",
+  "a2-4bfcebbc-us": "/audio/a2/4bfcebbc-us.mp3",
   "a2-4ca98d84-gb": "/audio/a2/4ca98d84-gb.mp3",
+  "a2-4ca98d84-us": "/audio/a2/4ca98d84-us.mp3",
+  "a2-4d56d846-us": "/audio/a2/4d56d846-us.mp3",
   "a2-4d9511f7-gb": "/audio/a2/4d9511f7-gb.mp3",
   "a2-4d9511f7-us": "/audio/a2/4d9511f7-us.mp3",
   "a2-4e750a0e-us": "/audio/a2/4e750a0e-us.mp3",
+  "a2-4ef1b3ca-gb": "/audio/a2/4ef1b3ca-gb.mp3",
   "a2-50023a31-gb": "/audio/a2/50023a31-gb.mp3",
   "a2-5063c45f-gb": "/audio/a2/5063c45f-gb.mp3",
   "a2-5063c45f-us": "/audio/a2/5063c45f-us.mp3",
@@ -125,24 +163,37 @@
   "a2-51157d8f-us": "/audio/a2/51157d8f-us.mp3",
   "a2-5140bffa-gb": "/audio/a2/5140bffa-gb.mp3",
   "a2-5145be59-gb": "/audio/a2/5145be59-gb.mp3",
+  "a2-5145be59-us": "/audio/a2/5145be59-us.mp3",
+  "a2-524b1d12-gb": "/audio/a2/524b1d12-gb.mp3",
+  "a2-5416eb20-gb": "/audio/a2/5416eb20-gb.mp3",
   "a2-545911b7-gb": "/audio/a2/545911b7-gb.mp3",
   "a2-548b16df-gb": "/audio/a2/548b16df-gb.mp3",
   "a2-548b16df-us": "/audio/a2/548b16df-us.mp3",
+  "a2-575ad609-gb": "/audio/a2/575ad609-gb.mp3",
   "a2-58b91d1a-gb": "/audio/a2/58b91d1a-gb.mp3",
+  "a2-58c1fbf3-us": "/audio/a2/58c1fbf3-us.mp3",
   "a2-58e61b43-us": "/audio/a2/58e61b43-us.mp3",
   "a2-58fdc702-gb": "/audio/a2/58fdc702-gb.mp3",
   "a2-58fdc702-us": "/audio/a2/58fdc702-us.mp3",
   "a2-5a45cc6a-us": "/audio/a2/5a45cc6a-us.mp3",
+  "a2-5a59b1a1-us": "/audio/a2/5a59b1a1-us.mp3",
   "a2-5aaacd6e-gb": "/audio/a2/5aaacd6e-gb.mp3",
+  "a2-5aaacd6e-us": "/audio/a2/5aaacd6e-us.mp3",
   "a2-5c52217e-us": "/audio/a2/5c52217e-us.mp3",
   "a2-5f7ce9c1-gb": "/audio/a2/5f7ce9c1-gb.mp3",
   "a2-5fa8f182-us": "/audio/a2/5fa8f182-us.mp3",
   "a2-6005c73e-gb": "/audio/a2/6005c73e-gb.mp3",
   "a2-6030b625-gb": "/audio/a2/6030b625-gb.mp3",
+  "a2-607b6a44-gb": "/audio/a2/607b6a44-gb.mp3",
   "a2-609478ec-gb": "/audio/a2/609478ec-gb.mp3",
   "a2-60ff3d19-gb": "/audio/a2/60ff3d19-gb.mp3",
+  "a2-6102f159-gb": "/audio/a2/6102f159-gb.mp3",
   "a2-6105ea12-gb": "/audio/a2/6105ea12-gb.mp3",
+  "a2-61f538cc-us": "/audio/a2/61f538cc-us.mp3",
+  "a2-63533de0-us": "/audio/a2/63533de0-us.mp3",
+  "a2-639aacf1-gb": "/audio/a2/639aacf1-gb.mp3",
   "a2-63ea0393-us": "/audio/a2/63ea0393-us.mp3",
+  "a2-63eac6d8-us": "/audio/a2/63eac6d8-us.mp3",
   "a2-6472bca4-gb": "/audio/a2/6472bca4-gb.mp3",
   "a2-64dea0ae-gb": "/audio/a2/64dea0ae-gb.mp3",
   "a2-6712464d-gb": "/audio/a2/6712464d-gb.mp3",
@@ -150,29 +201,43 @@
   "a2-67d8317a-us": "/audio/a2/67d8317a-us.mp3",
   "a2-6a4b4596-gb": "/audio/a2/6a4b4596-gb.mp3",
   "a2-6a4b4596-us": "/audio/a2/6a4b4596-us.mp3",
+  "a2-6c0fe2e8-gb": "/audio/a2/6c0fe2e8-gb.mp3",
   "a2-6d23cf65-gb": "/audio/a2/6d23cf65-gb.mp3",
   "a2-6d2cea38-gb": "/audio/a2/6d2cea38-gb.mp3",
   "a2-6d2cea38-us": "/audio/a2/6d2cea38-us.mp3",
   "a2-6e4659d9-gb": "/audio/a2/6e4659d9-gb.mp3",
   "a2-6ef6e45e-us": "/audio/a2/6ef6e45e-us.mp3",
   "a2-6f6a7549-us": "/audio/a2/6f6a7549-us.mp3",
+  "a2-711101f6-gb": "/audio/a2/711101f6-gb.mp3",
   "a2-7214c3e2-gb": "/audio/a2/7214c3e2-gb.mp3",
   "a2-7632bf40-gb": "/audio/a2/7632bf40-gb.mp3",
+  "a2-763b1f38-us": "/audio/a2/763b1f38-us.mp3",
   "a2-76c55440-us": "/audio/a2/76c55440-us.mp3",
   "a2-7932f0ca-gb": "/audio/a2/7932f0ca-gb.mp3",
   "a2-7960faa3-gb": "/audio/a2/7960faa3-gb.mp3",
   "a2-796eec92-us": "/audio/a2/796eec92-us.mp3",
+  "a2-7aa9b1a8-us": "/audio/a2/7aa9b1a8-us.mp3",
   "a2-7b41ecdc-gb": "/audio/a2/7b41ecdc-gb.mp3",
   "a2-7b4cc88f-gb": "/audio/a2/7b4cc88f-gb.mp3",
+  "a2-7c267704-us": "/audio/a2/7c267704-us.mp3",
   "a2-7c51d07a-gb": "/audio/a2/7c51d07a-gb.mp3",
   "a2-7c51d07a-us": "/audio/a2/7c51d07a-us.mp3",
+  "a2-7c5f642b-gb": "/audio/a2/7c5f642b-gb.mp3",
+  "a2-7d7f64e1-us": "/audio/a2/7d7f64e1-us.mp3",
   "a2-7ddde7a8-gb": "/audio/a2/7ddde7a8-gb.mp3",
   "a2-7ddde7a8-us": "/audio/a2/7ddde7a8-us.mp3",
+  "a2-7e0c1ded-gb": "/audio/a2/7e0c1ded-gb.mp3",
   "a2-80387159-us": "/audio/a2/80387159-us.mp3",
   "a2-814f7e68-us": "/audio/a2/814f7e68-us.mp3",
   "a2-831d02f4-gb": "/audio/a2/831d02f4-gb.mp3",
+  "a2-8323a97e-gb": "/audio/a2/8323a97e-gb.mp3",
   "a2-838915a3-gb": "/audio/a2/838915a3-gb.mp3",
+  "a2-838dcd51-gb": "/audio/a2/838dcd51-gb.mp3",
+  "a2-85e8183a-gb": "/audio/a2/85e8183a-gb.mp3",
   "a2-88f55846-gb": "/audio/a2/88f55846-gb.mp3",
+  "a2-8c086450-us": "/audio/a2/8c086450-us.mp3",
+  "a2-8cdbd876-us": "/audio/a2/8cdbd876-us.mp3",
+  "a2-8d7656ef-gb": "/audio/a2/8d7656ef-gb.mp3",
   "a2-8d8d4283-gb": "/audio/a2/8d8d4283-gb.mp3",
   "a2-8d8d4283-us": "/audio/a2/8d8d4283-us.mp3",
   "a2-8e9dd366-gb": "/audio/a2/8e9dd366-gb.mp3",
@@ -180,6 +245,7 @@
   "a2-93089312-us": "/audio/a2/93089312-us.mp3",
   "a2-93ae68c7-us": "/audio/a2/93ae68c7-us.mp3",
   "a2-9443c5d9-gb": "/audio/a2/9443c5d9-gb.mp3",
+  "a2-9443c5d9-us": "/audio/a2/9443c5d9-us.mp3",
   "a2-94bea947-gb": "/audio/a2/94bea947-gb.mp3",
   "a2-95bdca78-gb": "/audio/a2/95bdca78-gb.mp3",
   "a2-969b5133-gb": "/audio/a2/969b5133-gb.mp3",
@@ -193,11 +259,15 @@
   "a2-99744262-us": "/audio/a2/99744262-us.mp3",
   "a2-99d85f05-gb": "/audio/a2/99d85f05-gb.mp3",
   "a2-99d85f05-us": "/audio/a2/99d85f05-us.mp3",
+  "a2-9cf5dda2-us": "/audio/a2/9cf5dda2-us.mp3",
   "a2-9d624f72-gb": "/audio/a2/9d624f72-gb.mp3",
   "a2-9d624f72-us": "/audio/a2/9d624f72-us.mp3",
   "a2-9e5c22da-gb": "/audio/a2/9e5c22da-gb.mp3",
   "a2-9e5e715c-gb": "/audio/a2/9e5e715c-gb.mp3",
   "a2-9e5e715c-us": "/audio/a2/9e5e715c-us.mp3",
+  "a2-9e6605ca-us": "/audio/a2/9e6605ca-us.mp3",
+  "a2-9ec582f5-us": "/audio/a2/9ec582f5-us.mp3",
+  "a2-9f4e603b-gb": "/audio/a2/9f4e603b-gb.mp3",
   "a2-9f635557-gb": "/audio/a2/9f635557-gb.mp3",
   "a2-9f635557-us": "/audio/a2/9f635557-us.mp3",
   "a2-a01e36e0-gb": "/audio/a2/a01e36e0-gb.mp3",
@@ -214,13 +284,21 @@
   "a2-a8575ee0-us": "/audio/a2/a8575ee0-us.mp3",
   "a2-a8aa5380-gb": "/audio/a2/a8aa5380-gb.mp3",
   "a2-a9577fe9-gb": "/audio/a2/a9577fe9-gb.mp3",
+  "a2-a9577fe9-us": "/audio/a2/a9577fe9-us.mp3",
   "a2-a9bd7689-gb": "/audio/a2/a9bd7689-gb.mp3",
   "a2-ada762e7-gb": "/audio/a2/ada762e7-gb.mp3",
   "a2-adf1379e-gb": "/audio/a2/adf1379e-gb.mp3",
+  "a2-adf1379e-us": "/audio/a2/adf1379e-us.mp3",
+  "a2-adf88223-gb": "/audio/a2/adf88223-gb.mp3",
   "a2-b027c10c-gb": "/audio/a2/b027c10c-gb.mp3",
   "a2-b027c10c-us": "/audio/a2/b027c10c-us.mp3",
+  "a2-b149d2a0-gb": "/audio/a2/b149d2a0-gb.mp3",
+  "a2-b4a4610b-gb": "/audio/a2/b4a4610b-gb.mp3",
   "a2-b5089cbf-gb": "/audio/a2/b5089cbf-gb.mp3",
   "a2-b526ec40-us": "/audio/a2/b526ec40-us.mp3",
+  "a2-b6cb275e-gb": "/audio/a2/b6cb275e-gb.mp3",
+  "a2-b77bd12a-gb": "/audio/a2/b77bd12a-gb.mp3",
+  "a2-b77e8ad7-gb": "/audio/a2/b77e8ad7-gb.mp3",
   "a2-b7f39c53-gb": "/audio/a2/b7f39c53-gb.mp3",
   "a2-b8762f22-gb": "/audio/a2/b8762f22-gb.mp3",
   "a2-b8ae1983-gb": "/audio/a2/b8ae1983-gb.mp3",
@@ -233,6 +311,7 @@
   "a2-bb2376f2-us": "/audio/a2/bb2376f2-us.mp3",
   "a2-bbeaffa9-us": "/audio/a2/bbeaffa9-us.mp3",
   "a2-bc42a21e-gb": "/audio/a2/bc42a21e-gb.mp3",
+  "a2-bc42a21e-us": "/audio/a2/bc42a21e-us.mp3",
   "a2-bc45c87a-gb": "/audio/a2/bc45c87a-gb.mp3",
   "a2-bc45c87a-us": "/audio/a2/bc45c87a-us.mp3",
   "a2-be04f220-gb": "/audio/a2/be04f220-gb.mp3",
@@ -240,15 +319,22 @@
   "a2-bf79e618-gb": "/audio/a2/bf79e618-gb.mp3",
   "a2-bf79e618-us": "/audio/a2/bf79e618-us.mp3",
   "a2-bfba4877-gb": "/audio/a2/bfba4877-gb.mp3",
+  "a2-bff812b9-gb": "/audio/a2/bff812b9-gb.mp3",
   "a2-c16a8be6-gb": "/audio/a2/c16a8be6-gb.mp3",
   "a2-c16a8be6-us": "/audio/a2/c16a8be6-us.mp3",
+  "a2-c1948a38-us": "/audio/a2/c1948a38-us.mp3",
   "a2-c2f4d296-gb": "/audio/a2/c2f4d296-gb.mp3",
+  "a2-c31ec050-gb": "/audio/a2/c31ec050-gb.mp3",
   "a2-c3289b97-gb": "/audio/a2/c3289b97-gb.mp3",
   "a2-c3289b97-us": "/audio/a2/c3289b97-us.mp3",
   "a2-c3b9643c-us": "/audio/a2/c3b9643c-us.mp3",
   "a2-c3dc8aa0-us": "/audio/a2/c3dc8aa0-us.mp3",
+  "a2-c6aedde8-us": "/audio/a2/c6aedde8-us.mp3",
   "a2-c7eb512c-us": "/audio/a2/c7eb512c-us.mp3",
   "a2-c9b354a6-gb": "/audio/a2/c9b354a6-gb.mp3",
+  "a2-c9b354a6-us": "/audio/a2/c9b354a6-us.mp3",
+  "a2-ca32d500-us": "/audio/a2/ca32d500-us.mp3",
+  "a2-cb18332c-us": "/audio/a2/cb18332c-us.mp3",
   "a2-cb4213a6-gb": "/audio/a2/cb4213a6-gb.mp3",
   "a2-cb4213a6-us": "/audio/a2/cb4213a6-us.mp3",
   "a2-cc8f1f3b-gb": "/audio/a2/cc8f1f3b-gb.mp3",
@@ -258,44 +344,70 @@
   "a2-cdf5c974-us": "/audio/a2/cdf5c974-us.mp3",
   "a2-ceac9572-gb": "/audio/a2/ceac9572-gb.mp3",
   "a2-d104c0e5-gb": "/audio/a2/d104c0e5-gb.mp3",
+  "a2-d152da71-gb": "/audio/a2/d152da71-gb.mp3",
   "a2-d19e8df9-gb": "/audio/a2/d19e8df9-gb.mp3",
   "a2-d19e8df9-us": "/audio/a2/d19e8df9-us.mp3",
   "a2-d1c6316b-gb": "/audio/a2/d1c6316b-gb.mp3",
   "a2-d1cc3611-gb": "/audio/a2/d1cc3611-gb.mp3",
   "a2-d47ffbb1-gb": "/audio/a2/d47ffbb1-gb.mp3",
+  "a2-d4ee4008-us": "/audio/a2/d4ee4008-us.mp3",
+  "a2-d544ec59-gb": "/audio/a2/d544ec59-gb.mp3",
   "a2-d5ac60ed-gb": "/audio/a2/d5ac60ed-gb.mp3",
   "a2-d5ac60ed-us": "/audio/a2/d5ac60ed-us.mp3",
+  "a2-d5d1daba-gb": "/audio/a2/d5d1daba-gb.mp3",
   "a2-d71c946a-us": "/audio/a2/d71c946a-us.mp3",
   "a2-d762953e-us": "/audio/a2/d762953e-us.mp3",
+  "a2-d7dce852-gb": "/audio/a2/d7dce852-gb.mp3",
   "a2-d8b9cf23-us": "/audio/a2/d8b9cf23-us.mp3",
   "a2-d95d12e6-gb": "/audio/a2/d95d12e6-gb.mp3",
+  "a2-d95d12e6-us": "/audio/a2/d95d12e6-us.mp3",
+  "a2-da2bd281-us": "/audio/a2/da2bd281-us.mp3",
+  "a2-db24f534-gb": "/audio/a2/db24f534-gb.mp3",
   "a2-dd1007bd-gb": "/audio/a2/dd1007bd-gb.mp3",
+  "a2-dd1007bd-us": "/audio/a2/dd1007bd-us.mp3",
   "a2-dd72e651-gb": "/audio/a2/dd72e651-gb.mp3",
+  "a2-de299a29-gb": "/audio/a2/de299a29-gb.mp3",
+  "a2-de38baa3-gb": "/audio/a2/de38baa3-gb.mp3",
   "a2-de69d69b-gb": "/audio/a2/de69d69b-gb.mp3",
   "a2-de69d69b-us": "/audio/a2/de69d69b-us.mp3",
   "a2-deb9ec98-gb": "/audio/a2/deb9ec98-gb.mp3",
   "a2-def1398b-gb": "/audio/a2/def1398b-gb.mp3",
   "a2-df497389-gb": "/audio/a2/df497389-gb.mp3",
   "a2-df497389-us": "/audio/a2/df497389-us.mp3",
+  "a2-e0a690fe-gb": "/audio/a2/e0a690fe-gb.mp3",
   "a2-e1be37b2-gb": "/audio/a2/e1be37b2-gb.mp3",
   "a2-e1be37b2-us": "/audio/a2/e1be37b2-us.mp3",
   "a2-e1c8f05f-gb": "/audio/a2/e1c8f05f-gb.mp3",
+  "a2-e1c8f05f-us": "/audio/a2/e1c8f05f-us.mp3",
   "a2-e2a61acc-us": "/audio/a2/e2a61acc-us.mp3",
+  "a2-e2dbdbf4-gb": "/audio/a2/e2dbdbf4-gb.mp3",
   "a2-e41aae5d-gb": "/audio/a2/e41aae5d-gb.mp3",
   "a2-e545f2d4-gb": "/audio/a2/e545f2d4-gb.mp3",
+  "a2-e57a81a8-gb": "/audio/a2/e57a81a8-gb.mp3",
   "a2-e63fb602-gb": "/audio/a2/e63fb602-gb.mp3",
   "a2-e79d3c35-gb": "/audio/a2/e79d3c35-gb.mp3",
+  "a2-e7da0769-gb": "/audio/a2/e7da0769-gb.mp3",
   "a2-e97545cd-gb": "/audio/a2/e97545cd-gb.mp3",
   "a2-e97545cd-us": "/audio/a2/e97545cd-us.mp3",
+  "a2-e99ed6a3-us": "/audio/a2/e99ed6a3-us.mp3",
   "a2-e9e34730-gb": "/audio/a2/e9e34730-gb.mp3",
   "a2-ea28e637-us": "/audio/a2/ea28e637-us.mp3",
+  "a2-eb0b6029-gb": "/audio/a2/eb0b6029-gb.mp3",
+  "a2-ed786bd6-us": "/audio/a2/ed786bd6-us.mp3",
+  "a2-ee5df749-gb": "/audio/a2/ee5df749-gb.mp3",
+  "a2-ef09ee69-us": "/audio/a2/ef09ee69-us.mp3",
   "a2-ef2ae077-gb": "/audio/a2/ef2ae077-gb.mp3",
   "a2-ef3e2929-us": "/audio/a2/ef3e2929-us.mp3",
   "a2-efb4a376-us": "/audio/a2/efb4a376-us.mp3",
+  "a2-f0743965-us": "/audio/a2/f0743965-us.mp3",
+  "a2-f08be821-gb": "/audio/a2/f08be821-gb.mp3",
+  "a2-f1aafc17-us": "/audio/a2/f1aafc17-us.mp3",
   "a2-f1f7196d-gb": "/audio/a2/f1f7196d-gb.mp3",
   "a2-f1f7196d-us": "/audio/a2/f1f7196d-us.mp3",
+  "a2-f206602d-us": "/audio/a2/f206602d-us.mp3",
   "a2-f33bb199-gb": "/audio/a2/f33bb199-gb.mp3",
   "a2-f33bb199-us": "/audio/a2/f33bb199-us.mp3",
+  "a2-f38d12e8-gb": "/audio/a2/f38d12e8-gb.mp3",
   "a2-f4212dd3-gb": "/audio/a2/f4212dd3-gb.mp3",
   "a2-f4212dd3-us": "/audio/a2/f4212dd3-us.mp3",
   "a2-f74bc818-gb": "/audio/a2/f74bc818-gb.mp3",
@@ -304,20 +416,28 @@
   "a2-f7cc1709-us": "/audio/a2/f7cc1709-us.mp3",
   "a2-f85a2759-gb": "/audio/a2/f85a2759-gb.mp3",
   "a2-f8a56cde-us": "/audio/a2/f8a56cde-us.mp3",
+  "a2-f8aa942a-us": "/audio/a2/f8aa942a-us.mp3",
   "a2-f8be90ab-gb": "/audio/a2/f8be90ab-gb.mp3",
   "a2-f8db18ae-us": "/audio/a2/f8db18ae-us.mp3",
   "a2-f936c57b-gb": "/audio/a2/f936c57b-gb.mp3",
+  "a2-f9c0cce8-us": "/audio/a2/f9c0cce8-us.mp3",
   "a2-fa0270f1-gb": "/audio/a2/fa0270f1-gb.mp3",
+  "a2-fa0270f1-us": "/audio/a2/fa0270f1-us.mp3",
   "a2-fa2ed837-gb": "/audio/a2/fa2ed837-gb.mp3",
+  "a2-fa2f3260-us": "/audio/a2/fa2f3260-us.mp3",
   "a2-fa66e011-gb": "/audio/a2/fa66e011-gb.mp3",
+  "a2-fa66e011-us": "/audio/a2/fa66e011-us.mp3",
   "a2-fadc0a04-gb": "/audio/a2/fadc0a04-gb.mp3",
   "a2-fadc0a04-us": "/audio/a2/fadc0a04-us.mp3",
   "a2-fc0f3992-us": "/audio/a2/fc0f3992-us.mp3",
   "a2-fc11403f-gb": "/audio/a2/fc11403f-gb.mp3",
+  "a2-fc11403f-us": "/audio/a2/fc11403f-us.mp3",
   "a2-fc792e18-gb": "/audio/a2/fc792e18-gb.mp3",
   "a2-fd19a794-gb": "/audio/a2/fd19a794-gb.mp3",
+  "a2-fd6ae67b-us": "/audio/a2/fd6ae67b-us.mp3",
   "a2-fe241618-gb": "/audio/a2/fe241618-gb.mp3",
   "a2-fe783d0a-us": "/audio/a2/fe783d0a-us.mp3",
+  "a2-ff16f3c3-gb": "/audio/a2/ff16f3c3-gb.mp3",
   "a2-ff5ded4d-us": "/audio/a2/ff5ded4d-us.mp3"
  },
  "clips": {
@@ -357,12 +477,39 @@
     ]
    }
   },
+  "03b5a9de": {
+   "nova": {
+    "gb": [
+     "a2-03b5a9de-gb",
+     0,
+     2.037551
+    ]
+   }
+  },
+  "060dd554": {
+   "nova": {
+    "gb": [
+     "a2-060dd554-gb",
+     0,
+     2.220408
+    ]
+   }
+  },
   "07b1e3e0": {
    "nova": {
     "gb": [
      "a2-07b1e3e0-gb",
      0,
      2.638367
+    ]
+   }
+  },
+  "07d5b411": {
+   "nova": {
+    "us": [
+     "a2-07d5b411-us",
+     0,
+     0.862041
     ]
    }
   },
@@ -403,6 +550,15 @@
     ]
    }
   },
+  "0ac298c8": {
+   "nova": {
+    "gb": [
+     "a2-0ac298c8-gb",
+     0,
+     1.619592
+    ]
+   }
+  },
   "0b660ffe": {
    "nova": {
     "us": [
@@ -418,6 +574,15 @@
      "a2-0d747d34-gb",
      0,
      1.802449
+    ]
+   }
+  },
+  "0d9e7bd7": {
+   "nova": {
+    "gb": [
+     "a2-0d9e7bd7-gb",
+     0,
+     2.507755
     ]
    }
   },
@@ -458,6 +623,15 @@
     ]
    }
   },
+  "0eeba680": {
+   "nova": {
+    "gb": [
+     "a2-0eeba680-gb",
+     0,
+     1.201633
+    ]
+   }
+  },
   "119c2435": {
    "nova": {
     "gb": [
@@ -481,12 +655,26 @@
     ]
    }
   },
+  "12292130": {
+   "nova": {
+    "gb": [
+     "a2-12292130-gb",
+     0,
+     1.906939
+    ]
+   }
+  },
   "12c28721": {
    "nova": {
     "gb": [
      "a2-12c28721-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-12c28721-us",
+     0,
+     1.933061
     ]
    }
   },
@@ -523,6 +711,11 @@
      "a2-1723dafc-gb",
      0,
      1.750204
+    ],
+    "us": [
+     "a2-1723dafc-us",
+     0,
+     1.515102
     ]
    }
   },
@@ -537,6 +730,15 @@
      "a2-1724d160-us",
      0,
      1.933061
+    ]
+   }
+  },
+  "18451418": {
+   "nova": {
+    "gb": [
+     "a2-18451418-gb",
+     0,
+     2.168163
     ]
    }
   },
@@ -569,6 +771,15 @@
      "a2-1aeb3086-gb",
      0,
      2.742857
+    ]
+   }
+  },
+  "1b2b0b1e": {
+   "nova": {
+    "us": [
+     "a2-1b2b0b1e-us",
+     0,
+     1.149388
     ]
    }
   },
@@ -615,6 +826,11 @@
      "a2-1e4f9a9f-gb",
      0,
      2.272653
+    ],
+    "us": [
+     "a2-1e4f9a9f-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -633,6 +849,24 @@
      "a2-1e73e594-gb",
      0,
      2.220408
+    ]
+   }
+  },
+  "1eab5e32": {
+   "nova": {
+    "us": [
+     "a2-1eab5e32-us",
+     0,
+     1.07102
+    ]
+   }
+  },
+  "1eb4c542": {
+   "nova": {
+    "gb": [
+     "a2-1eb4c542-gb",
+     0,
+     2.690612
     ]
    }
   },
@@ -665,6 +899,24 @@
      "a2-1fd675e5-gb",
      0,
      2.690612
+    ]
+   }
+  },
+  "1ffa4a87": {
+   "nova": {
+    "gb": [
+     "a2-1ffa4a87-gb",
+     0,
+     2.324898
+    ]
+   }
+  },
+  "214b74ff": {
+   "nova": {
+    "gb": [
+     "a2-214b74ff-gb",
+     0,
+     2.168163
     ]
    }
   },
@@ -709,12 +961,30 @@
     ]
    }
   },
+  "2347d87d": {
+   "nova": {
+    "us": [
+     "a2-2347d87d-us",
+     0,
+     1.07102
+    ]
+   }
+  },
   "2409d88e": {
    "nova": {
     "gb": [
      "a2-2409d88e-gb",
      0,
      2.089796
+    ]
+   }
+  },
+  "24639a00": {
+   "nova": {
+    "gb": [
+     "a2-24639a00-gb",
+     0,
+     1.253878
     ]
    }
   },
@@ -764,6 +1034,15 @@
     ]
    }
   },
+  "26f69869": {
+   "nova": {
+    "gb": [
+     "a2-26f69869-gb",
+     0,
+     2.115918
+    ]
+   }
+  },
   "29d03076": {
    "nova": {
     "gb": [
@@ -789,6 +1068,15 @@
      "a2-2a1a0b43-us",
      0,
      1.436735
+    ]
+   }
+  },
+  "2a9b0b7e": {
+   "nova": {
+    "us": [
+     "a2-2a9b0b7e-us",
+     0,
+     1.097143
     ]
    }
   },
@@ -852,6 +1140,15 @@
     ]
    }
   },
+  "2fcab847": {
+   "nova": {
+    "gb": [
+     "a2-2fcab847-gb",
+     0,
+     2.168163
+    ]
+   }
+  },
   "304bd407": {
    "nova": {
     "gb": [
@@ -893,12 +1190,30 @@
     ]
    }
   },
+  "343047e9": {
+   "nova": {
+    "gb": [
+     "a2-343047e9-gb",
+     0,
+     17.998367
+    ]
+   }
+  },
   "34d03e9c": {
    "nova": {
     "us": [
      "a2-34d03e9c-us",
      0,
      0.835918
+    ]
+   }
+  },
+  "3627d9a0": {
+   "nova": {
+    "us": [
+     "a2-3627d9a0-us",
+     0,
+     0.862041
     ]
    }
   },
@@ -917,6 +1232,11 @@
      "a2-399316ad-gb",
      0,
      2.272653
+    ],
+    "us": [
+     "a2-399316ad-us",
+     0,
+     2.35102
     ]
    }
   },
@@ -957,6 +1277,15 @@
     ]
    }
   },
+  "3adea190": {
+   "nova": {
+    "us": [
+     "a2-3adea190-us",
+     0,
+     0.862041
+    ]
+   }
+  },
   "3b7a61c7": {
    "nova": {
     "gb": [
@@ -971,12 +1300,26 @@
     ]
    }
   },
+  "3bfebf05": {
+   "nova": {
+    "gb": [
+     "a2-3bfebf05-gb",
+     0,
+     2.115918
+    ]
+   }
+  },
   "3c54c2ff": {
    "nova": {
     "gb": [
      "a2-3c54c2ff-gb",
      0,
      1.567347
+    ],
+    "us": [
+     "a2-3c54c2ff-us",
+     0,
+     1.332245
     ]
    }
   },
@@ -1009,6 +1352,11 @@
      "a2-3e707dd7-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-3e707dd7-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -1035,12 +1383,30 @@
     ]
    }
   },
+  "3eea16fc": {
+   "nova": {
+    "gb": [
+     "a2-3eea16fc-gb",
+     0,
+     3.578776
+    ]
+   }
+  },
   "3f2902ef": {
    "nova": {
     "gb": [
      "a2-3f2902ef-gb",
      0,
      1.906939
+    ]
+   }
+  },
+  "3f866a93": {
+   "nova": {
+    "gb": [
+     "a2-3f866a93-gb",
+     0,
+     1.38449
     ]
    }
   },
@@ -1076,12 +1442,30 @@
     ]
    }
   },
+  "428d21f1": {
+   "nova": {
+    "gb": [
+     "a2-428d21f1-gb",
+     0,
+     1.07102
+    ]
+   }
+  },
   "4299e5a2": {
    "nova": {
     "us": [
      "a2-4299e5a2-us",
      0,
      1.018776
+    ]
+   }
+  },
+  "4366b0d9": {
+   "nova": {
+    "gb": [
+     "a2-4366b0d9-gb",
+     0,
+     1.149388
     ]
    }
   },
@@ -1094,12 +1478,30 @@
     ]
    }
   },
+  "44b36961": {
+   "nova": {
+    "gb": [
+     "a2-44b36961-gb",
+     0,
+     1.933061
+    ]
+   }
+  },
   "44e65827": {
    "nova": {
     "gb": [
      "a2-44e65827-gb",
      0,
      2.533878
+    ]
+   }
+  },
+  "45093f46": {
+   "nova": {
+    "gb": [
+     "a2-45093f46-gb",
+     0,
+     2.115918
     ]
    }
   },
@@ -1144,12 +1546,35 @@
     ]
    }
   },
+  "4bfcebbc": {
+   "nova": {
+    "us": [
+     "a2-4bfcebbc-us",
+     0,
+     1.253878
+    ]
+   }
+  },
   "4ca98d84": {
    "nova": {
     "gb": [
      "a2-4ca98d84-gb",
      0,
      2.037551
+    ],
+    "us": [
+     "a2-4ca98d84-us",
+     0,
+     1.619592
+    ]
+   }
+  },
+  "4d56d846": {
+   "nova": {
+    "us": [
+     "a2-4d56d846-us",
+     0,
+     1.149388
     ]
    }
   },
@@ -1173,6 +1598,15 @@
      "a2-4e750a0e-us",
      0,
      0.862041
+    ]
+   }
+  },
+  "4ef1b3ca": {
+   "nova": {
+    "gb": [
+     "a2-4ef1b3ca-gb",
+     0,
+     1.933061
     ]
    }
   },
@@ -1237,6 +1671,29 @@
      "a2-5145be59-gb",
      0,
      1.567347
+    ],
+    "us": [
+     "a2-5145be59-us",
+     0,
+     1.28
+    ]
+   }
+  },
+  "524b1d12": {
+   "nova": {
+    "gb": [
+     "a2-524b1d12-gb",
+     0,
+     1.750204
+    ]
+   }
+  },
+  "5416eb20": {
+   "nova": {
+    "gb": [
+     "a2-5416eb20-gb",
+     0,
+     2.403265
     ]
    }
   },
@@ -1263,12 +1720,30 @@
     ]
    }
   },
+  "575ad609": {
+   "nova": {
+    "gb": [
+     "a2-575ad609-gb",
+     0,
+     1.436735
+    ]
+   }
+  },
   "58b91d1a": {
    "nova": {
     "gb": [
      "a2-58b91d1a-gb",
      0,
      1.802449
+    ]
+   }
+  },
+  "58c1fbf3": {
+   "nova": {
+    "us": [
+     "a2-58c1fbf3-us",
+     0,
+     1.253878
     ]
    }
   },
@@ -1304,12 +1779,26 @@
     ]
    }
   },
+  "5a59b1a1": {
+   "nova": {
+    "us": [
+     "a2-5a59b1a1-us",
+     0,
+     0.914286
+    ]
+   }
+  },
   "5aaacd6e": {
    "nova": {
     "gb": [
      "a2-5aaacd6e-gb",
      0,
      1.48898
+    ],
+    "us": [
+     "a2-5aaacd6e-us",
+     0,
+     1.38449
     ]
    }
   },
@@ -1358,6 +1847,15 @@
     ]
    }
   },
+  "607b6a44": {
+   "nova": {
+    "gb": [
+     "a2-607b6a44-gb",
+     0,
+     2.272653
+    ]
+   }
+  },
   "609478ec": {
    "nova": {
     "gb": [
@@ -1376,6 +1874,15 @@
     ]
    }
   },
+  "6102f159": {
+   "nova": {
+    "gb": [
+     "a2-6102f159-gb",
+     0,
+     2.089796
+    ]
+   }
+  },
   "6105ea12": {
    "nova": {
     "gb": [
@@ -1385,12 +1892,48 @@
     ]
    }
   },
+  "61f538cc": {
+   "nova": {
+    "us": [
+     "a2-61f538cc-us",
+     0,
+     1.436735
+    ]
+   }
+  },
+  "63533de0": {
+   "nova": {
+    "us": [
+     "a2-63533de0-us",
+     0,
+     0.835918
+    ]
+   }
+  },
+  "639aacf1": {
+   "nova": {
+    "gb": [
+     "a2-639aacf1-gb",
+     0,
+     1.436735
+    ]
+   }
+  },
   "63ea0393": {
    "nova": {
     "us": [
      "a2-63ea0393-us",
      0,
      0.835918
+    ]
+   }
+  },
+  "63eac6d8": {
+   "nova": {
+    "us": [
+     "a2-63eac6d8-us",
+     0,
+     1.097143
     ]
    }
   },
@@ -1449,6 +1992,15 @@
     ]
    }
   },
+  "6c0fe2e8": {
+   "nova": {
+    "gb": [
+     "a2-6c0fe2e8-gb",
+     0,
+     1.933061
+    ]
+   }
+  },
   "6d23cf65": {
    "nova": {
     "gb": [
@@ -1499,6 +2051,15 @@
     ]
    }
   },
+  "711101f6": {
+   "nova": {
+    "gb": [
+     "a2-711101f6-gb",
+     0,
+     1.07102
+    ]
+   }
+  },
   "7214c3e2": {
    "nova": {
     "gb": [
@@ -1514,6 +2075,15 @@
      "a2-7632bf40-gb",
      0,
      1.854694
+    ]
+   }
+  },
+  "763b1f38": {
+   "nova": {
+    "us": [
+     "a2-763b1f38-us",
+     0,
+     1.332245
     ]
    }
   },
@@ -1553,6 +2123,15 @@
     ]
    }
   },
+  "7aa9b1a8": {
+   "nova": {
+    "us": [
+     "a2-7aa9b1a8-us",
+     0,
+     0.862041
+    ]
+   }
+  },
   "7b41ecdc": {
    "nova": {
     "gb": [
@@ -1571,6 +2150,15 @@
     ]
    }
   },
+  "7c267704": {
+   "nova": {
+    "us": [
+     "a2-7c267704-us",
+     0,
+     0.966531
+    ]
+   }
+  },
   "7c51d07a": {
    "nova": {
     "gb": [
@@ -1585,6 +2173,24 @@
     ]
    }
   },
+  "7c5f642b": {
+   "nova": {
+    "gb": [
+     "a2-7c5f642b-gb",
+     0,
+     1.332245
+    ]
+   }
+  },
+  "7d7f64e1": {
+   "nova": {
+    "us": [
+     "a2-7d7f64e1-us",
+     0,
+     0.914286
+    ]
+   }
+  },
   "7ddde7a8": {
    "nova": {
     "gb": [
@@ -1596,6 +2202,15 @@
      "a2-7ddde7a8-us",
      0,
      1.985306
+    ]
+   }
+  },
+  "7e0c1ded": {
+   "nova": {
+    "gb": [
+     "a2-7e0c1ded-gb",
+     0,
+     1.906939
     ]
    }
   },
@@ -1626,6 +2241,15 @@
     ]
    }
   },
+  "8323a97e": {
+   "nova": {
+    "gb": [
+     "a2-8323a97e-gb",
+     0,
+     1.854694
+    ]
+   }
+  },
   "838915a3": {
    "nova": {
     "gb": [
@@ -1635,12 +2259,57 @@
     ]
    }
   },
+  "838dcd51": {
+   "nova": {
+    "gb": [
+     "a2-838dcd51-gb",
+     0,
+     1.854694
+    ]
+   }
+  },
+  "85e8183a": {
+   "nova": {
+    "gb": [
+     "a2-85e8183a-gb",
+     0,
+     1.253878
+    ]
+   }
+  },
   "88f55846": {
    "nova": {
     "gb": [
      "a2-88f55846-gb",
      0,
      2.089796
+    ]
+   }
+  },
+  "8c086450": {
+   "nova": {
+    "us": [
+     "a2-8c086450-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "8cdbd876": {
+   "nova": {
+    "us": [
+     "a2-8cdbd876-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "8d7656ef": {
+   "nova": {
+    "gb": [
+     "a2-8d7656ef-gb",
+     0,
+     3.578776
     ]
    }
   },
@@ -1696,6 +2365,11 @@
      "a2-9443c5d9-gb",
      0,
      1.906939
+    ],
+    "us": [
+     "a2-9443c5d9-us",
+     0,
+     1.515102
     ]
    }
   },
@@ -1796,6 +2470,15 @@
     ]
    }
   },
+  "9cf5dda2": {
+   "nova": {
+    "us": [
+     "a2-9cf5dda2-us",
+     0,
+     1.097143
+    ]
+   }
+  },
   "9d624f72": {
    "nova": {
     "gb": [
@@ -1830,6 +2513,33 @@
      "a2-9e5e715c-us",
      0,
      1.750204
+    ]
+   }
+  },
+  "9e6605ca": {
+   "nova": {
+    "us": [
+     "a2-9e6605ca-us",
+     0,
+     0.783673
+    ]
+   }
+  },
+  "9ec582f5": {
+   "nova": {
+    "us": [
+     "a2-9ec582f5-us",
+     0,
+     1.07102
+    ]
+   }
+  },
+  "9f4e603b": {
+   "nova": {
+    "gb": [
+     "a2-9f4e603b-gb",
+     0,
+     1.436735
     ]
    }
   },
@@ -1958,6 +2668,11 @@
      "a2-a9577fe9-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-a9577fe9-us",
+     0,
+     1.854694
     ]
    }
   },
@@ -1985,6 +2700,20 @@
      "a2-adf1379e-gb",
      0,
      2.272653
+    ],
+    "us": [
+     "a2-adf1379e-us",
+     0,
+     2.089796
+    ]
+   }
+  },
+  "adf88223": {
+   "nova": {
+    "gb": [
+     "a2-adf88223-gb",
+     0,
+     1.149388
     ]
    }
   },
@@ -1999,6 +2728,24 @@
      "a2-b027c10c-us",
      0,
      1.38449
+    ]
+   }
+  },
+  "b149d2a0": {
+   "nova": {
+    "gb": [
+     "a2-b149d2a0-gb",
+     0,
+     1.253878
+    ]
+   }
+  },
+  "b4a4610b": {
+   "nova": {
+    "gb": [
+     "a2-b4a4610b-gb",
+     0,
+     1.985306
     ]
    }
   },
@@ -2017,6 +2764,33 @@
      "a2-b526ec40-us",
      0,
      0.914286
+    ]
+   }
+  },
+  "b6cb275e": {
+   "nova": {
+    "gb": [
+     "a2-b6cb275e-gb",
+     0,
+     2.037551
+    ]
+   }
+  },
+  "b77bd12a": {
+   "nova": {
+    "gb": [
+     "a2-b77bd12a-gb",
+     0,
+     1.933061
+    ]
+   }
+  },
+  "b77e8ad7": {
+   "nova": {
+    "gb": [
+     "a2-b77e8ad7-gb",
+     0,
+     1.671837
     ]
    }
   },
@@ -2117,6 +2891,11 @@
      "a2-bc42a21e-gb",
      0,
      1.436735
+    ],
+    "us": [
+     "a2-bc42a21e-us",
+     0,
+     1.38449
     ]
    }
   },
@@ -2171,6 +2950,15 @@
     ]
    }
   },
+  "bff812b9": {
+   "nova": {
+    "gb": [
+     "a2-bff812b9-gb",
+     0,
+     1.906939
+    ]
+   }
+  },
   "c16a8be6": {
    "nova": {
     "gb": [
@@ -2185,12 +2973,30 @@
     ]
    }
   },
+  "c1948a38": {
+   "nova": {
+    "us": [
+     "a2-c1948a38-us",
+     0,
+     0.914286
+    ]
+   }
+  },
   "c2f4d296": {
    "nova": {
     "gb": [
      "a2-c2f4d296-gb",
      0,
      2.089796
+    ]
+   }
+  },
+  "c31ec050": {
+   "nova": {
+    "gb": [
+     "a2-c31ec050-gb",
+     0,
+     1.018776
     ]
    }
   },
@@ -2226,6 +3032,15 @@
     ]
    }
   },
+  "c6aedde8": {
+   "nova": {
+    "us": [
+     "a2-c6aedde8-us",
+     0,
+     0.835918
+    ]
+   }
+  },
   "c7eb512c": {
    "nova": {
     "us": [
@@ -2241,6 +3056,29 @@
      "a2-c9b354a6-gb",
      0,
      2.220408
+    ],
+    "us": [
+     "a2-c9b354a6-us",
+     0,
+     2.742857
+    ]
+   }
+  },
+  "ca32d500": {
+   "nova": {
+    "us": [
+     "a2-ca32d500-us",
+     0,
+     0.835918
+    ]
+   }
+  },
+  "cb18332c": {
+   "nova": {
+    "us": [
+     "a2-cb18332c-us",
+     0,
+     0.835918
     ]
    }
   },
@@ -2317,6 +3155,15 @@
     ]
    }
   },
+  "d152da71": {
+   "nova": {
+    "gb": [
+     "a2-d152da71-gb",
+     0,
+     2.168163
+    ]
+   }
+  },
   "d19e8df9": {
    "nova": {
     "gb": [
@@ -2358,6 +3205,24 @@
     ]
    }
   },
+  "d4ee4008": {
+   "nova": {
+    "us": [
+     "a2-d4ee4008-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "d544ec59": {
+   "nova": {
+    "gb": [
+     "a2-d544ec59-gb",
+     0,
+     1.697959
+    ]
+   }
+  },
   "d5ac60ed": {
    "nova": {
     "gb": [
@@ -2369,6 +3234,15 @@
      "a2-d5ac60ed-us",
      0,
      1.750204
+    ]
+   }
+  },
+  "d5d1daba": {
+   "nova": {
+    "gb": [
+     "a2-d5d1daba-gb",
+     0,
+     1.253878
     ]
    }
   },
@@ -2390,6 +3264,15 @@
     ]
    }
   },
+  "d7dce852": {
+   "nova": {
+    "gb": [
+     "a2-d7dce852-gb",
+     0,
+     2.742857
+    ]
+   }
+  },
   "d8b9cf23": {
    "nova": {
     "us": [
@@ -2405,6 +3288,29 @@
      "a2-d95d12e6-gb",
      0,
      2.089796
+    ],
+    "us": [
+     "a2-d95d12e6-us",
+     0,
+     2.324898
+    ]
+   }
+  },
+  "da2bd281": {
+   "nova": {
+    "us": [
+     "a2-da2bd281-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "db24f534": {
+   "nova": {
+    "gb": [
+     "a2-db24f534-gb",
+     0,
+     1.07102
     ]
    }
   },
@@ -2414,6 +3320,11 @@
      "a2-dd1007bd-gb",
      0,
      1.48898
+    ],
+    "us": [
+     "a2-dd1007bd-us",
+     0,
+     1.38449
     ]
    }
   },
@@ -2423,6 +3334,24 @@
      "a2-dd72e651-gb",
      0,
      1.671837
+    ]
+   }
+  },
+  "de299a29": {
+   "nova": {
+    "gb": [
+     "a2-de299a29-gb",
+     0,
+     1.671837
+    ]
+   }
+  },
+  "de38baa3": {
+   "nova": {
+    "gb": [
+     "a2-de38baa3-gb",
+     0,
+     1.802449
     ]
    }
   },
@@ -2472,6 +3401,15 @@
     ]
    }
   },
+  "e0a690fe": {
+   "nova": {
+    "gb": [
+     "a2-e0a690fe-gb",
+     0,
+     2.089796
+    ]
+   }
+  },
   "e1be37b2": {
    "nova": {
     "gb": [
@@ -2492,6 +3430,11 @@
      "a2-e1c8f05f-gb",
      0,
      2.403265
+    ],
+    "us": [
+     "a2-e1c8f05f-us",
+     0,
+     2.324898
     ]
    }
   },
@@ -2501,6 +3444,15 @@
      "a2-e2a61acc-us",
      0,
      1.07102
+    ]
+   }
+  },
+  "e2dbdbf4": {
+   "nova": {
+    "gb": [
+     "a2-e2dbdbf4-gb",
+     0,
+     1.201633
     ]
    }
   },
@@ -2522,6 +3474,15 @@
     ]
    }
   },
+  "e57a81a8": {
+   "nova": {
+    "gb": [
+     "a2-e57a81a8-gb",
+     0,
+     1.854694
+    ]
+   }
+  },
   "e63fb602": {
    "nova": {
     "gb": [
@@ -2540,6 +3501,15 @@
     ]
    }
   },
+  "e7da0769": {
+   "nova": {
+    "gb": [
+     "a2-e7da0769-gb",
+     0,
+     1.906939
+    ]
+   }
+  },
   "e97545cd": {
    "nova": {
     "gb": [
@@ -2551,6 +3521,15 @@
      "a2-e97545cd-us",
      0,
      1.48898
+    ]
+   }
+  },
+  "e99ed6a3": {
+   "nova": {
+    "us": [
+     "a2-e99ed6a3-us",
+     0,
+     1.201633
     ]
    }
   },
@@ -2569,6 +3548,42 @@
      "a2-ea28e637-us",
      0,
      0.966531
+    ]
+   }
+  },
+  "eb0b6029": {
+   "nova": {
+    "gb": [
+     "a2-eb0b6029-gb",
+     0,
+     1.933061
+    ]
+   }
+  },
+  "ed786bd6": {
+   "nova": {
+    "us": [
+     "a2-ed786bd6-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "ee5df749": {
+   "nova": {
+    "gb": [
+     "a2-ee5df749-gb",
+     0,
+     2.168163
+    ]
+   }
+  },
+  "ef09ee69": {
+   "nova": {
+    "us": [
+     "a2-ef09ee69-us",
+     0,
+     0.862041
     ]
    }
   },
@@ -2599,6 +3614,33 @@
     ]
    }
   },
+  "f0743965": {
+   "nova": {
+    "us": [
+     "a2-f0743965-us",
+     0,
+     0.966531
+    ]
+   }
+  },
+  "f08be821": {
+   "nova": {
+    "gb": [
+     "a2-f08be821-gb",
+     0,
+     2.089796
+    ]
+   }
+  },
+  "f1aafc17": {
+   "nova": {
+    "us": [
+     "a2-f1aafc17-us",
+     0,
+     0.966531
+    ]
+   }
+  },
   "f1f7196d": {
    "nova": {
     "gb": [
@@ -2613,6 +3655,15 @@
     ]
    }
   },
+  "f206602d": {
+   "nova": {
+    "us": [
+     "a2-f206602d-us",
+     0,
+     1.149388
+    ]
+   }
+  },
   "f33bb199": {
    "nova": {
     "gb": [
@@ -2624,6 +3675,15 @@
      "a2-f33bb199-us",
      0,
      2.089796
+    ]
+   }
+  },
+  "f38d12e8": {
+   "nova": {
+    "gb": [
+     "a2-f38d12e8-gb",
+     0,
+     2.533878
     ]
    }
   },
@@ -2687,6 +3747,15 @@
     ]
    }
   },
+  "f8aa942a": {
+   "nova": {
+    "us": [
+     "a2-f8aa942a-us",
+     0,
+     0.862041
+    ]
+   }
+  },
   "f8be90ab": {
    "nova": {
     "gb": [
@@ -2714,12 +3783,26 @@
     ]
    }
   },
+  "f9c0cce8": {
+   "nova": {
+    "us": [
+     "a2-f9c0cce8-us",
+     0,
+     1.018776
+    ]
+   }
+  },
   "fa0270f1": {
    "nova": {
     "gb": [
      "a2-fa0270f1-gb",
      0,
      1.48898
+    ],
+    "us": [
+     "a2-fa0270f1-us",
+     0,
+     1.515102
     ]
    }
   },
@@ -2732,10 +3815,24 @@
     ]
    }
   },
+  "fa2f3260": {
+   "nova": {
+    "us": [
+     "a2-fa2f3260-us",
+     0,
+     1.332245
+    ]
+   }
+  },
   "fa66e011": {
    "nova": {
     "gb": [
      "a2-fa66e011-gb",
+     0,
+     2.037551
+    ],
+    "us": [
+     "a2-fa66e011-us",
      0,
      2.037551
     ]
@@ -2770,6 +3867,11 @@
      "a2-fc11403f-gb",
      0,
      3.186939
+    ],
+    "us": [
+     "a2-fc11403f-us",
+     0,
+     2.951837
     ]
    }
   },
@@ -2791,6 +3893,15 @@
     ]
    }
   },
+  "fd6ae67b": {
+   "nova": {
+    "us": [
+     "a2-fd6ae67b-us",
+     0,
+     1.07102
+    ]
+   }
+  },
   "fe241618": {
    "nova": {
     "gb": [
@@ -2809,6 +3920,15 @@
     ]
    }
   },
+  "ff16f3c3": {
+   "nova": {
+    "gb": [
+     "a2-ff16f3c3-gb",
+     0,
+     1.28
+    ]
+   }
+  },
   "ff5ded4d": {
    "nova": {
     "us": [
@@ -2819,5 +3939,5 @@
    }
   }
  },
- "generatedAt": "2026-11-28T00:29:28-05:00"
+ "generatedAt": "2026-11-28T09:48:26-05:00"
 }

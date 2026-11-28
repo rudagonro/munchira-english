@@ -1,4 +1,4 @@
-// A2 piloto: Unidad 0 «Punto de partida» y Unidad 1, sobre la plantilla de A1. Solo el personal las ve.
+// A2 piloto: Unidad 0 «Punto de partida», Unidad 1 y Unidad 2, sobre la plantilla de A1. Solo el personal las ve.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
@@ -15,10 +15,11 @@ const src = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
 
 test('el contenido A2 por pasos es válido y empieza por la Unidad 0 obligatoria', () => {
   assert.deepEqual(validateRepositoryUnits(course, 'A2'), [])
-  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1])
+  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1, 2])
   assert.equal(A2_UNITS[0].title, unit0For('A2').title, 'el mismo nombre que anuncia la lista de espera')
   assert.equal(course.delivery, 'repository-only')
-  assert.equal(getA2Unit('2'), null)
+  assert.equal(getA2Unit('2').title, 'A trip: planes con going to')
+  assert.equal(getA2Unit('3'), null)
   assert.equal(getA2Unit('1x'), null)
 })
 
@@ -35,7 +36,8 @@ test('el cuestionario A2 se corrige en el navegador y no se guarda (sin RPC ni m
   const lesson = loadA2Lesson(1)
   assert.equal(lesson.level, 'A2')
   assert.equal(lesson.quiz.length, 10)
-  assert.equal(lesson.nextPath, null)
+  assert.equal(lesson.nextPath, '/revisor/A2/unidad/2')
+  assert.equal(loadA2Lesson(2).nextPath, null)
   assert.equal(loadA2Lesson(0).nextPath, '/revisor/A2/unidad/1')
   const model = src('src/public/ModelLesson.jsx')
   assert.match(model, /questions=\{lesson\.quiz\} localOnly/)
@@ -94,4 +96,30 @@ test('los módulos antiguos de A2 (content/cycles/A2.json) no cambian', () => {
   assert.equal(legacyA2.level, 'A2')
   assert.equal(legacyA2.modules.length, 4)
   assert.equal(legacyA2.modules[0].title, 'Pasado simple y futuro con going to')
+})
+
+test("la Unidad 0 suma lo que A1 no cubre: can y can't, this/that/these/those y la ropa", () => {
+  const unit = course.modules[0]
+  const l = unit.practice
+  const titles = l.theory.map(rule => rule.title).join(' | ')
+  assert.match(titles, /Can y can't/)
+  assert.match(titles, /This, that, these, those/)
+  for (const word of ['Shirt', 'Trousers', 'Shoes', 'Jacket', 'Dress', 'Swim', 'Drive']) assert.ok(l.vocab.some(v => v.en === word), word)
+  assert.ok(l.explanation.some(p => /Can y can't/.test(p.title)) && l.explanation.some(p => /these/.test(p.title)))
+  assert.ok(l.guided.some(ex => /can/i.test(ex.q ?? ex.sentence ?? ex.answer)) && l.guided.some(ex => ex.opts?.includes('those') || ex.answer === 'that'))
+  assert.ok(unit.quiz.some(q => q.options.includes('cans')) && unit.quiz.some(q => q.options.includes('those')))
+  assert.ok(l.dialogues.some(d => /tienda de ropa/.test(d.title)))
+})
+
+test('la Unidad 2 «A trip»: going to para planes, transporte y preguntas con How long y How much', () => {
+  const unit = course.modules[2]
+  const l = unit.practice
+  assert.equal(unit.quiz.length, 10)
+  const titles = l.theory.map(rule => rule.title).join(' | ')
+  assert.match(titles, /Going to/)
+  assert.match(titles, /by, on foot y take/)
+  assert.match(titles, /How long y How much/)
+  assert.ok(l.mistakes.some(m => /travel in bus/.test(m.wrong)))
+  assert.ok(l.guided.some(ex => ex.answer === 'How long') && l.guided.some(ex => ex.answer === 'How'))
+  assert.equal(new Set(course.modules.flatMap(u => u.practice.dialogues.map(d => d.title))).size, course.modules.reduce((n, u) => n + u.practice.dialogues.length, 0), 'títulos de diálogo únicos en todo A2')
 })
