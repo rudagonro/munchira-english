@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/auth-context'
+import NotificationBell from './NotificationBell'
+import { useNotifications } from '../hooks/useNotifications'
 
 export default function Nav() {
   const { profile, role, signOut } = useAuth()
   const navigate = useNavigate()
   const [open, setOpen] = useState(false)
+  // Buzón y campana solo cuando la base ya tiene sus tablas (migraciones 20261128000100/0200).
+  const { available: inbox } = useNotifications()
 
   useEffect(() => {
     if (!open) return
@@ -35,8 +39,12 @@ export default function Nav() {
         <nav className="nav-links" aria-label="Principal">
           <NavLink to="/cycle">Mi curso</NavLink>
           <NavLink to="/review">Repaso</NavLink>
+          {inbox && <NavLink to="/buzon">Buzón</NavLink>}
           {(role === 'teacher' || role === 'admin') && (
-            <NavLink to="/teacher">Panel docente</NavLink>
+            <NavLink to="/teacher" end>Panel docente</NavLink>
+          )}
+          {(role === 'teacher' || role === 'admin') && (
+            <NavLink to="/teacher/buzon">Buzón docente</NavLink>
           )}
           {(role === 'teacher' || role === 'admin') && (
             <NavLink to="/revisor">Modo revisor</NavLink>
@@ -52,6 +60,7 @@ export default function Nav() {
           </button>
         </div>
         </div>
+        <NotificationBell />
       </div>
     </header>
   )

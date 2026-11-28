@@ -28,6 +28,9 @@ import Account from './pages/Account'
 import CompleteProfile from './pages/CompleteProfile'
 import A1FinalExam, { A1FinalExamReview } from './pages/A1FinalExam'
 import { CourseIndex, CourseLevel } from './public/Curriculum'
+import Inbox from './pages/Inbox'
+import StaffInbox from './pages/StaffInbox'
+import CumulativeReview from './pages/CumulativeReview'
 
 function AppRoutes() {
   const location = useLocation()
@@ -62,6 +65,10 @@ function AppRoutes() {
         {/* Los módulos antiguos solo se consultan desde el revisor (Archivo); el alumno vuelve a «Mi curso». */}
         <Route path="/module/:moduleId" element={<Navigate to="/cycle" replace />} />
         <Route path="/review" element={<ProtectedRoute><Layout><Review /></Layout></ProtectedRoute>} />
+        <Route path="/repaso-acumulado" element={<ProtectedRoute><Layout><CumulativeReview /></Layout></ProtectedRoute>} />
+        <Route path="/buzon" element={<ProtectedRoute><Layout><Inbox /></Layout></ProtectedRoute>} />
+        <Route path="/buzon/:id" element={<ProtectedRoute><Layout><Inbox /></Layout></ProtectedRoute>} />
+        <Route path="/teacher/buzon" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><StaffInbox /></Layout></ProtectedRoute>} />
         <Route path="/teacher" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><TeacherPanel /></Layout></ProtectedRoute>} />
         <Route path="/usuarios" element={<ProtectedRoute allowedRoles={['admin']}><Layout><AdminUsers /></Layout></ProtectedRoute>} />
         <Route path="/revisor" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><ReviewerMode /></Layout></ProtectedRoute>} />
