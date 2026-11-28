@@ -7,6 +7,9 @@ import mascot from '../assets/oruga-transparente.png.asset.json'
 import CurriculumOutline from '../components/CurriculumOutline'
 import { useA1Course } from '../data/useA1Course'
 import { isWaitlisted } from '../data/levelAccess'
+import { useNotifications } from '../hooks/useNotifications'
+import { pendingReview } from '../data/notifications'
+import '../components/notifications.css'
 
 const mediaOrigin = ''
 
@@ -18,6 +21,8 @@ export default function AppHome() {
   const [loading, setLoading] = useState(true)
   const [loadError, setLoadError] = useState('')
   const course = useA1Course()
+  const notifications = useNotifications()
+  const review = pendingReview(notifications.feed, notifications.settings)
 
   useEffect(() => {
     if (!user) return
@@ -83,6 +88,12 @@ export default function AppHome() {
           <div className="dash-mascot"><img src={`${mediaOrigin}${mascot.url}`} alt="" width="443" height="518" /></div>
         )}
       </section>
+      {review && (
+        <div className="cr-banner" role="status">
+          <p><strong>Repaso antes de seguir</strong>{review.body}</p>
+          <Link to="/repaso-acumulado" className="dash-btn">Empezar el repaso</Link>
+        </div>
+      )}
       <div className="dash-stats">
         {a1 ? <>
           <div className="dash-stat"><b>{a1.completed} / {a1.total}</b><span>Unidades completadas</span></div>
@@ -114,6 +125,12 @@ export default function AppHome() {
           <p>{due ? `Tienes ${due} palabras listas para repasar.` : 'Las palabras que aprendas volverán aquí en el momento justo para no olvidarlas.'}</p>
           <span className="go">Ir al repaso →</span>
         </Link>
+        {notifications.available && <Link to="/buzon" className="dash-card">
+          <span className="tag">Buzón</span>
+          <h3>Preguntas y avisos de error</h3>
+          <p>¿Algo no se entiende o ves un error? Escríbele a tu profesor y te responde aquí.</p>
+          <span className="go">Abrir el buzón →</span>
+        </Link>}
       </div>
       {a1 && <CurriculumOutline level="A1" course={a1} />}
       <div className="dash-foot">
