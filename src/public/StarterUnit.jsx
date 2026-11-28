@@ -6,7 +6,7 @@ import { A1_UNIT0, CARD_BANK, CARD_BANK_UNIT, UNIT0, UNIT0_PASS_SCORE, isMissing
 import CardMedia from './CardMedia'
 import FlipCard from './FlipCard'
 import StudyCard from './StudyCard'
-import { calendarSet, numberTopicBlocks, openTopic, unit0QuizTopic, unit0Topics, VOCAB_TOPICS, vocabTopicSet, vocabularyTopicSets, yearsBlock } from './unit0Topics'
+import { calendarSet, isQuizOpen, numberTopicBlocks, openTopic, unit0QuizTopic, unit0Topics, VOCAB_TOPICS, vocabTopicSet, vocabularyTopicSets, yearsBlock } from './unit0Topics'
 import PublicShell from './PublicShell'
 import Seo from './Seo'
 import { QuestionFeedback } from './UnitCompletion'
@@ -23,13 +23,13 @@ import './starter-unit.css'
 
 // Portada por temas: cada tarjeta (incluido cada grupo de palabras) abre su tema con «?tema=…».
 // Los enlaces antiguos («#abecedario», «?tema=vocabulario») siguen sirviendo.
-// El cuestionario queda siempre a la vista, debajo, para que «#cuestionario» funcione como antes.
+// El cuestionario se abre igual, con «#cuestionario» o «?tema=cuestionario», y no se renderiza en la portada.
 
 function Listen({ text, label }) {
   return <AccentSpeakers text={text} label={label ? `«${label}»` : undefined} />
 }
 
-function TopicCover({ open }) {
+function TopicCover({ open, quizOpen }) {
   const topics = unit0Topics()
   const quiz = unit0QuizTopic()
   return <nav className="su-cover" aria-label="Temas de la Unidad 0">
@@ -45,7 +45,7 @@ function TopicCover({ open }) {
         </Link>
       </li>)}
       <li>
-        <a className="su-topic su-topic-quiz" href="#cuestionario" data-topic={quiz.id}>
+        <a className="su-topic su-topic-quiz" href="#cuestionario" aria-current={quizOpen ? 'true' : undefined} data-topic={quiz.id}>
           <CardMedia fallback={quiz.emoji} variant="topic" />
           <span className="su-topic-text"><strong>{quiz.title}</strong><span>{quiz.summary}</span></span>
         </a>
@@ -56,7 +56,7 @@ function TopicCover({ open }) {
 
 function TopicPanel({ id, title, children }) {
   return <section id={id} className="su-section su-panel" aria-labelledby={`su-${id}-title`} tabIndex={-1}>
-    <p className="su-back"><Link to={{ search: '' }} className="mp-text-link">← Volver a la portada</Link></p>
+    <p className="su-back"><Link to={{ search: '', hash: '' }} className="mp-text-link">← Volver a la portada</Link></p>
     <h2 id={`su-${id}-title`}>{title}</h2>
     {children}
   </section>
@@ -230,7 +230,8 @@ function StarterQuiz({ onPassed }) {
     finally { setBusy(false) }
   }
   const passed = result ? result.score >= UNIT0_PASS_SCORE : false
-  return <section id="cuestionario" className="su-section" aria-labelledby="su-quiz-title">
+  return <section id="cuestionario" className="su-section su-panel" aria-labelledby="su-quiz-title" tabIndex={-1}>
+    <p className="su-back"><Link to={{ search: '', hash: '' }} className="mp-text-link">← Volver a la portada</Link></p>
     <h2 id="su-quiz-title">Cuestionario de la Unidad 0</h2>
     <p>{questions.length} preguntas. Con {UNIT0_PASS_SCORE}% o más se abre la Unidad 1. Puedes repetirlo las veces que quieras; tu mejor resultado se conserva.</p>
     {progress?.completed_at && <p className="ml-feedback ml-ok" role="status">Unidad 0 aprobada · Mejor resultado: {progress.best_score}% · Guardado en tu cuenta.</p>}
@@ -266,17 +267,18 @@ export default function StarterUnit() {
   useEffect(() => () => stopLessonAudio(), [])
   const markPassed = useState(() => () => setPassed(true))[0]
   const { hash, search } = useLocation()
+  const quizOpen = isQuizOpen(search, hash)
   const topic = openTopic(search, hash)
   const Panel = topic ? TOPIC_PANELS[topic] : null
-  // Al abrir un tema (o con enlaces como «#cuestionario») se baja hasta él: el enrutador no lo hace solo.
+  // Al abrir un tema o el cuestionario se baja hasta él: el enrutador no lo hace solo.
   useEffect(() => {
-    const target = hash ? decodeURIComponent(hash.slice(1)) : topic
+    const target = quizOpen ? 'cuestionario' : hash ? decodeURIComponent(hash.slice(1)) : topic
     const node = target && document.getElementById(target)
     if (!node) return
     const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
     node.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
-    if (!hash && topic) node.focus({ preventScroll: true })
-  }, [hash, topic])
+    if (quizOpen || (!hash && topic)) node.focus({ preventScroll: true })
+  }, [hash, topic, quizOpen])
   return <PublicShell>
     <Seo title={`A1 · ${A1_UNIT0.label}`} description="Unidad 0 de inglés A1 en Munchira: el abecedario, los números y tus primeras palabras con tarjetas, audio americano y británico y un cuestionario." path={A1_UNIT0.path} noindex />
     <div className="mp-wrap ml-page su-page">
@@ -289,9 +291,9 @@ export default function StarterUnit() {
         <div className="ml-head-row">
         </div>
       </header>
-      <TopicCover open={topic} />
+      <TopicCover open={topic} quizOpen={quizOpen} />
       {Panel && <Panel key={topic} />}
-      <StarterQuiz onPassed={markPassed} />
+      {quizOpen && <StarterQuiz onPassed={markPassed} />}
       <div className="su-next">
         {passed
           ? <Link className="mp-button mp-button-dark" to={review ? '/revisor/A1/unidad/1' : '/cursos/A1/unidad/1'}>Empezar la Unidad 1 →</Link>

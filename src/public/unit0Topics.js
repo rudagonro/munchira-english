@@ -79,7 +79,7 @@ export const UNIT0_TOPIC_IDS = Object.freeze(unit0Topics().map(topic => topic.id
 /** Temas que se pueden abrir, incluido «?tema=vocabulario» (enlace antiguo, con pestañas). */
 export const UNIT0_OPEN_IDS = Object.freeze([...UNIT0_TOPIC_IDS, 'vocabulario'])
 
-/** Tarjeta del cuestionario: no es un tema que se abre, baja hasta el cuestionario (siempre visible). */
+/** Tarjeta del cuestionario: se abre como los demás temas, con «#cuestionario» o «?tema=cuestionario». */
 export function unit0QuizTopic() {
   return { id: 'cuestionario', title: 'Cuestionario', summary: `${count(UNIT0.quiz.length, 'pregunta', 'preguntas')} · meta: ${UNIT0_PASS_SCORE}%`, emoji: '✅' }
 }
@@ -94,10 +94,22 @@ function resolveTopicId(value) {
  * Tema abierto según la dirección: «?tema=numeros» o «?tema=colores», o un enlace antiguo con ancla
  * («#abecedario», «#vocabulario»). Devuelve null (solo la portada) si no hay tema o no existe.
  */
+function fromHash(hash = '') {
+  try { return decodeURIComponent(hash.replace(/^#/, '')) } catch { return '' }
+}
+
+/**
+ * El cuestionario se abre como los demás temas: «#cuestionario» (enlace de la tarjeta y de «quizPath»)
+ * o «?tema=cuestionario». No es un tema de UNIT0_OPEN_IDS.
+ */
+export function isQuizOpen(search = '', hash = '') {
+  if (new URLSearchParams(search).get('tema') === 'cuestionario') return true
+  return fromHash(hash) === 'cuestionario'
+}
+
 export function openTopic(search = '', hash = '') {
+  if (isQuizOpen(search, hash)) return null
   const fromQuery = new URLSearchParams(search).get('tema')
   if (fromQuery) return resolveTopicId(fromQuery)
-  let fromHash
-  try { fromHash = decodeURIComponent(hash.replace(/^#/, '')) } catch { fromHash = '' }
-  return resolveTopicId(fromHash)
+  return resolveTopicId(fromHash(hash))
 }

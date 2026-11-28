@@ -78,7 +78,7 @@ test('una unidad en el revisor: todos los pasos abiertos, respuestas a la vista 
 
 test('la Unidad 0 en el revisor: respuestas visibles, Unidad 1 abierta y sin guardar el aprobado', async () => {
   const { default: StarterUnit } = await load('/src/public/StarterUnit.jsx')
-  const reviewHtml = render(h(StarterUnit), { url: '/revisor/A1/unidad/0', review: true })
+  const reviewHtml = render(h(StarterUnit), { url: '/revisor/A1/unidad/0#cuestionario', review: true })
   assert.match(reviewHtml, /class="rv-answer"/)
   assert.match(reviewHtml, /Comprobar \(no se guarda\)/)
   assert.match(reviewHtml, /href="\/revisor\/A1\/unidad\/1"/)
