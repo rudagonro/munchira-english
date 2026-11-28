@@ -8,7 +8,7 @@ import { MemoryRouter, Route, Routes } from 'react-router-dom'
 import { createServer } from 'vite'
 import unit0 from '../content/a1/unit0.json' with { type: 'json' }
 import { UNIT0_PASS_SCORE, unit0VocabularySets } from '../src/data/a1Starter.js'
-import { UNIT0_TOPIC_IDS, openTopic, unit0QuizTopic, unit0Topics, vocabularyTopicSets, numberTopicBlocks, yearsBlock } from '../src/public/unit0Topics.js'
+import { UNIT0_TOPIC_IDS, UNIT0_OPEN_IDS, VOCAB_TOPICS, openTopic, unit0QuizTopic, unit0Topics, vocabularyTopicSets, numberTopicBlocks, yearsBlock } from '../src/public/unit0Topics.js'
 
 // Sin red: el cliente de Supabase se crea con valores falsos y nunca se llama durante el render.
 process.env.VITE_SUPABASE_URL = 'http://127.0.0.1:9'
@@ -32,13 +32,17 @@ function render(element, url = '/cursos/A1/unidad/0') {
 const cardsOf = html => html.match(/<li class="fc[ "][\s\S]*?<\/li>/g) ?? []
 
 test('temas de la portada: solo reorganizan el contenido existente, sin perder ni repetir nada', () => {
-  assert.deepEqual(UNIT0_TOPIC_IDS, ['abecedario', 'numeros', 'dias', 'meses', 'anos', 'vocabulario'])
+  assert.deepEqual(UNIT0_TOPIC_IDS, ['abecedario', 'numeros', 'dias', 'meses', 'anos', 'colores', 'cuerpo', 'casa', 'transporte', 'saludos', 'familia', 'ropa', 'comida'])
+  assert.deepEqual(UNIT0_OPEN_IDS, [...UNIT0_TOPIC_IDS, 'vocabulario'])
   const topics = unit0Topics()
   for (const topic of topics) { assert.ok(topic.emoji, `${topic.id}: respaldo sin imagen`); assert.equal(topic.image, null, 'sin imágenes nuevas todavía') }
-  // Días y meses salen de Vocabulario a su propio tema; los años, de Números. Nada se pierde.
+  assert.equal(topics.length, 13)
+  assert.ok(!topics.some(topic => topic.id === 'vocabulario'), '«Tus primeras palabras» no es una tarjeta contenedora')
+  // Días y meses salen de Vocabulario a su propio tema; los años, de Números. Cada grupo restante es una tarjeta.
   const vocab = vocabularyTopicSets().map(set => set.key)
   assert.ok(!vocab.includes('days') && !vocab.includes('months'))
   assert.equal(vocab.length + 2, unit0VocabularySets().length)
+  assert.deepEqual(vocab, VOCAB_TOPICS.map(topic => topic.key))
   assert.equal(yearsBlock().id, 'years')
   assert.equal(numberTopicBlocks().length + 1, unit0.numbers.blocks.length)
   assert.match(unit0QuizTopic().summary, new RegExp(`${unit0.quiz.length} preguntas · meta: ${UNIT0_PASS_SCORE}%`))
@@ -46,26 +50,40 @@ test('temas de la portada: solo reorganizan el contenido existente, sin perder n
 
 test('qué tema se abre: «?tema=…», enlaces antiguos con ancla y valores desconocidos', () => {
   assert.equal(openTopic('?tema=numeros', ''), 'numeros')
+  assert.equal(openTopic('?tema=colores', ''), 'colores')
+  assert.equal(openTopic('?tema=colors', ''), 'colores', 'la clave del banco también abre el grupo')
   assert.equal(openTopic('', '#abecedario'), 'abecedario')
   assert.equal(openTopic('', '#vocabulario'), 'vocabulario')
+  assert.equal(openTopic('?tema=vocabulario', ''), 'vocabulario', 'el enlace antiguo con pestañas sigue abierto')
   assert.equal(openTopic('', '#cuestionario'), null, 'el cuestionario siempre está a la vista; no es un tema')
   assert.equal(openTopic('?tema=b2', ''), null)
   assert.equal(openTopic('', '#%E0%A4%A'), null, 'un ancla mal codificada no rompe la página')
   assert.equal(openTopic('', ''), null)
 })
 
-test('portada: tarjetas por tema, cuestionario con la meta del 70% y ningún tema abierto', () => {
+test('portada: cuadrícula uniforme de tarjetas compactas, sin contenedor de vocabulario', () => {
   const html = render(h(StarterUnit))
   const links = [...html.matchAll(/class="su-topic"[^>]*data-topic="([a-z]+)"[^>]*href="\/cursos\/A1\/unidad\/0\?tema=\1"/g)].map(m => m[1])
   assert.deepEqual(links, UNIT0_TOPIC_IDS)
   assert.match(html, /href="#cuestionario" data-topic="cuestionario"/)
   assert.match(html, /meta: 70%/)
   assert.match(html, /<span class="fc-media fc-media-topic" aria-hidden="true">/, 'espacio de imagen con respaldo')
+  assert.doesNotMatch(html, /su-topic-wide/, 'ninguna tarjeta ocupa todo el ancho')
+  assert.doesNotMatch(html, /su-topic-groups/, 'sin menú de chips')
+  assert.doesNotMatch(html, /su-topic-cue/, 'sin «Toca para abrir», para ahorrar espacio')
+  assert.equal((html.match(/class="su-topic(?:\s|")/g) ?? []).length, UNIT0_TOPIC_IDS.length + 1, 'temas más el cuestionario, todos del mismo tipo')
   assert.doesNotMatch(html, /aria-current="true"/)
   assert.doesNotMatch(html, /su-panel/)
   assert.equal(cardsOf(html).length, 0)
   assert.match(html, /id="cuestionario"/)
   assert.match(html, /Comprobar mis respuestas/, 'el cuestionario y su lógica siguen igual')
+  const css = src('public/starter-unit.css')
+  assert.match(css, /\.su-topics \{[^}]*grid-template-columns: repeat\(3, minmax\(0, 1fr\)\)/)
+  assert.match(css, /@media \(min-width: 400px\) \{ \.su-topics \{ grid-template-columns: repeat\(4, minmax\(0, 1fr\)\)/)
+  assert.match(css, /\.su-topic \{[^}]*min-height: 44px/)
+  assert.match(css, /\.fc-media-topic \{ width: 36px/)
+  assert.match(css, /\.su-topic-text strong \{[^}]*font-size: 14px/)
+  assert.match(css, /\.su-topic:focus-visible/)
 })
 
 test('Números: tocar la tarjeta la voltea y el altavoz aparte la reproduce (accesible con teclado)', () => {
@@ -142,6 +160,21 @@ test('Días, meses y años abren su tema con tarjetas', () => {
   assert.equal(cardsOf(render(h(StarterUnit), '/cursos/A1/unidad/0?tema=dias')).length, 7)
   assert.equal(cardsOf(render(h(StarterUnit), '/cursos/A1/unidad/0?tema=meses')).length, 12)
   assert.equal(cardsOf(render(h(StarterUnit), '/cursos/A1/unidad/0?tema=anos')).length, yearsBlock().items.length)
+})
+
+test('cada grupo de palabras abre sus tarjetas; el enlace antiguo a Vocabulario sigue con pestañas', () => {
+  for (const topic of VOCAB_TOPICS) {
+    const set = vocabularyTopicSets().find(item => item.key === topic.key)
+    const html = render(h(StarterUnit), `/cursos/A1/unidad/0?tema=${topic.id}`)
+    assert.match(html, /Volver a la portada/)
+    assert.match(html, new RegExp(`id="${topic.id}"`))
+    const cards = cardsOf(html)
+    assert.equal(cards.length, set.cards.length, `${topic.id}: ${cards.length} ≠ ${set.cards.length}`)
+  }
+  const html = render(h(StarterUnit), '/cursos/A1/unidad/0?tema=vocabulario')
+  assert.match(html, /id="vocabulario"/)
+  assert.match(html, /role="tablist"/)
+  assert.doesNotMatch(html, /su-tab-days|su-tab-months/)
 })
 
 test('volteo y audio son acciones separadas; el giro respeta «reducir movimiento»', () => {

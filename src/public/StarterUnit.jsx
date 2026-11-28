@@ -6,7 +6,7 @@ import { A1_UNIT0, CARD_BANK, CARD_BANK_UNIT, UNIT0, UNIT0_PASS_SCORE, isMissing
 import CardMedia from './CardMedia'
 import FlipCard from './FlipCard'
 import StudyCard from './StudyCard'
-import { calendarSet, numberTopicBlocks, openTopic, unit0QuizTopic, unit0Topics, vocabularyTopicSets, yearsBlock } from './unit0Topics'
+import { calendarSet, numberTopicBlocks, openTopic, unit0QuizTopic, unit0Topics, VOCAB_TOPICS, vocabTopicSet, vocabularyTopicSets, yearsBlock } from './unit0Topics'
 import PublicShell from './PublicShell'
 import Seo from './Seo'
 import { QuestionFeedback } from './UnitCompletion'
@@ -21,7 +21,8 @@ import './model-lesson.css'
 import './unit-quiz.css'
 import './starter-unit.css'
 
-// Portada por temas: cada tarjeta abre su tema con «?tema=…» (los enlaces antiguos con ancla siguen sirviendo).
+// Portada por temas: cada tarjeta (incluido cada grupo de palabras) abre su tema con «?tema=…».
+// Los enlaces antiguos («#abecedario», «?tema=vocabulario») siguen sirviendo.
 // El cuestionario queda siempre a la vista, debajo, para que «#cuestionario» funcione como antes.
 
 function Listen({ text, label }) {
@@ -32,23 +33,21 @@ function TopicCover({ open }) {
   const topics = unit0Topics()
   const quiz = unit0QuizTopic()
   return <nav className="su-cover" aria-label="Temas de la Unidad 0">
-    <p className="su-cover-help">Toca un tema para abrirlo. En cada tarjeta, tocarla la voltea; las bocinas 🇺🇸 (americano) y 🇬🇧 (británico), aparte, reproducen el inglés.</p>
+    <p className="su-cover-help">Toca un tema para abrirlo. En las tarjetas, tócalas para voltearlas; las bocinas 🇺🇸 (americano) y 🇬🇧 (británico), aparte, reproducen el inglés.</p>
     <ul className="su-topics">
-      {topics.map(topic => <li key={topic.id} className={topic.id === 'vocabulario' ? 'su-topic-wide' : undefined}>
+      {topics.map(topic => <li key={topic.id}>
         <Link className="su-topic" to={`?tema=${topic.id}`} aria-current={open === topic.id ? 'true' : undefined} data-topic={topic.id}>
           <CardMedia image={topic.image} fallback={topic.emoji} variant="topic" />
           <span className="su-topic-text">
             <strong>{topic.title}</strong>
             <span>{topic.summary}</span>
-            {topic.groups && <span className="su-topic-groups">{topic.groups.map(group => <span key={group}>{group}</span>)}</span>}
-            <span className="su-topic-cue">{open === topic.id ? 'Abierto' : 'Toca para abrir'}</span>
           </span>
         </Link>
       </li>)}
-      <li className="su-topic-wide">
+      <li>
         <a className="su-topic su-topic-quiz" href="#cuestionario" data-topic={quiz.id}>
           <CardMedia fallback={quiz.emoji} variant="topic" />
-          <span className="su-topic-text"><strong>{quiz.title}</strong><span>{quiz.summary}</span><span className="su-topic-cue">Ir al cuestionario</span></span>
+          <span className="su-topic-text"><strong>{quiz.title}</strong><span>{quiz.summary}</span></span>
         </a>
       </li>
     </ul>
@@ -158,12 +157,19 @@ function CardSet({ set, front, setFront }) {
   </>
 }
 
-function Calendar({ topic }) {
-  const set = calendarSet(topic)
+function WordSet({ id, set }) {
   const [front, setFront] = useState('en')
-  return <TopicPanel id={topic} title={set.title}>
+  return <TopicPanel id={id} title={set.title}>
     <CardSet set={set} front={front} setFront={setFront} />
   </TopicPanel>
+}
+
+function Calendar({ topic }) {
+  return <WordSet id={topic} set={calendarSet(topic)} />
+}
+
+function VocabGroup({ topic }) {
+  return <WordSet id={topic} set={vocabTopicSet(topic)} />
 }
 
 function Vocabulary() {
@@ -249,6 +255,7 @@ const TOPIC_PANELS = {
   meses: props => <Calendar topic="meses" {...props} />,
   anos: Years,
   vocabulario: Vocabulary,
+  ...Object.fromEntries(VOCAB_TOPICS.map(({ id }) => [id, () => <VocabGroup topic={id} />])),
 }
 
 export default function StarterUnit() {

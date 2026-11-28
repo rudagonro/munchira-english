@@ -6,23 +6,19 @@
 .su-section h3 { font-size: 19px; margin: 24px 0 8px; }
 .su-section > p { max-width: 760px; color: var(--mp-muted); }
 
-/* Portada por temas */
-.su-cover { margin-top: 24px; }
-.su-cover-help { margin: 0 0 12px; max-width: 760px; color: var(--mp-muted); }
-.su-topics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-@media (min-width: 760px) { .su-topics { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } }
-@media (min-width: 1000px) { .su-topics { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
-.su-topic-wide { grid-column: 1 / -1; }
-.su-topic { height: 100%; display: grid; align-content: start; justify-items: start; gap: 8px; padding: 14px; border: 1px solid var(--mp-border); border-radius: 12px; background: var(--mp-paper); color: var(--mp-ink); text-decoration: none; box-shadow: 0 1px 2px oklch(.3 .03 180 / .06); }
+/* Portada: cuadrícula uniforme de tarjetas compactas (3 en el móvil, 4 desde 400px, más en escritorio). */
+.su-cover { margin-top: 20px; }
+.su-cover-help { margin: 0 0 10px; max-width: 760px; color: var(--mp-muted); font-size: 14px; }
+.su-topics { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (min-width: 400px) { .su-topics { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 760px) { .su-topics { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; } }
+@media (min-width: 1100px) { .su-topics { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.su-topic { box-sizing: border-box; height: 100%; min-height: 44px; min-width: 0; display: grid; align-content: start; justify-items: start; gap: 6px; padding: 8px; border: 1px solid var(--mp-border); border-radius: 10px; background: var(--mp-paper); color: var(--mp-ink); text-decoration: none; box-shadow: 0 1px 2px oklch(.3 .03 180 / .06); }
 .su-topic:hover, .su-topic:focus-visible { border-color: var(--mp-teal); }
 .su-topic[aria-current="true"] { background: var(--mp-mint); border-color: var(--mp-teal); }
-.su-topic-wide .su-topic { grid-template-columns: auto 1fr; align-items: center; gap: 14px; }
-.su-topic-text { display: grid; gap: 4px; min-width: 0; }
-.su-topic-text strong { font-size: 17px; line-height: 1.2; }
-.su-topic-text > span { font-size: 13px; color: var(--mp-muted); }
-.su-topic-text > .su-topic-cue { font-size: 12px; font-weight: 700; color: var(--mp-teal); }
-.su-topic-groups { display: flex; flex-wrap: wrap; gap: 6px; }
-.su-topic-groups span { padding: 3px 8px; border: 1px solid var(--mp-border); border-radius: 99px; background: var(--mp-soft); font-size: 12px; color: var(--mp-ink); }
+.su-topic-text { display: grid; gap: 2px; min-width: 0; width: 100%; }
+.su-topic-text strong { font-size: 14px; font-weight: 700; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.su-topic-text > span { font-size: 11px; line-height: 1.25; color: var(--mp-muted); }
 .su-topic-quiz { background: var(--mp-editorial); }
 .su-panel:focus { outline: none; }
 .su-back { margin: 0 0 8px; }
@@ -38,9 +34,9 @@
 .fc-media-swatch { background: transparent; border: 0; }
 .fc-swatch { width: 82%; height: 82%; border-radius: 10px; border: 1px solid oklch(.3 .02 180 / .28); box-shadow: inset 0 0 0 1px oklch(1 0 0 / .35); }
 @media (forced-colors: active) { .fc-swatch { forced-color-adjust: none; border-color: CanvasText; } }
-.fc-media-topic { width: 56px; max-width: none; }
-.fc-media-topic .fc-media-fallback { font-size: 28px; }
-.su-topic-wide .fc-media-topic { width: 64px; }
+.fc-media-topic { width: 36px; max-width: none; }
+.fc-media-topic .fc-media-fallback { font-size: 20px; }
+@media (min-width: 400px) { .fc-media-topic { width: 40px; } .fc-media-topic .fc-media-fallback { font-size: 22px; } }
 
 /* Tarjetas de letras y números: tocar voltea, el altavoz reproduce */
 .fc-study-grid { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
