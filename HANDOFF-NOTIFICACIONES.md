@@ -1,5 +1,7 @@
 # Handoff: avisos en la app, buzón y repaso acumulado
 
+> **Actualización 29-nov-2026:** el PR #71 se fusionó y las dos migraciones **ya están aplicadas en producción** (`student_notifications` e `student_inbox`, 28-nov-2026). Donde este documento dice «NO aplicadas», está desactualizado. Sigue sin probarse el flujo con cuentas reales de alumno y docente.
+
 PR: https://github.com/rudagonro/munchira-english/pull/71 (rama `avisos-buzon-repaso`). **No fusionar sin el OK de Rubén.** Nunca hacer push a `main`.
 
 ## Estado

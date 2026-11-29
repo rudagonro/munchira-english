@@ -24,10 +24,10 @@ El cambio actualiza el nombre en navegación, acceso, registro, diagnóstico, mo
 
 ### Pendiente tras conectar los dominios
 
-1. **Supabase Auth** (aplicado el 21 de noviembre de 2026): Site URL = `https://munchira.com` y Redirect URLs = `https://munchira.com/**`, `https://www.munchira.com/**`, `https://munchira.app/**` y `https://nivelo-english.vercel.app/**` (la antigua se conserva). Comprobado: el inicio de sesión con correo y contraseña funciona y rechaza credenciales incorrectas. **No verificado:** el retorno real de Google a `munchira.com` (requiere un inicio de sesión con Google en el navegador), las URI autorizadas y la pantalla de consentimiento de Google Cloud, y los correos de confirmación (las plantillas de Supabase siguen con el texto por defecto en inglés).
+1. **Supabase Auth** (aplicado el 21 de noviembre de 2026): Site URL = `https://munchira.com` y Redirect URLs = `https://munchira.com/**`, `https://www.munchira.com/**`, `https://munchira.app/**` y `https://nivelo-english.vercel.app/**`. Los correos de Auth ya se envían con Resend, en español y con código de 6 dígitos (ver `CLAUDE.md`). **No verificado:** el retorno real de Google a `munchira.com`, las URI autorizadas y la pantalla de consentimiento de Google Cloud, y la entrega a Hotmail/Outlook.
 2. El código no tiene URLs fijas del dominio antiguo: el acceso con Google usa `window.location.origin` y `TTS_ALLOWED_ORIGIN` no está definido (la función de audio acepta cualquier origen). Si se define, debe ser `https://munchira.com`.
 3. Probar en `https://munchira.com/login` el acceso con correo y con Google, el diagnóstico, los módulos y el audio antes de retirar accesos antiguos.
-4. Revisar recuperación de contraseña: el acceso actual no tiene enlace visible y no se implementó un flujo nuevo.
+4. La recuperación de contraseña (`/recuperar`, `/restablecer`) y «Mi cuenta» (`/cuenta`) ya existen.
 5. Retirar o recortar el token de Cloudflare usado para esta configuración (permitía ver zonas ajenas a Munchira) y el token de Vercel.
 
 URL de transición: https://nivelo-english.vercel.app. El proyecto de Vercel se renombró a `munchira-english`; falta renombrar el repositorio de GitHub (lo hace Rubén en Settings → General).
