@@ -41,7 +41,7 @@ Sin verificar de punta a punta: acceso con Google en `munchira.com` (consola de 
 
 `npm run build` = `vite build` + `scripts/prerender-public.mjs`: genera HTML real con título, descripción, canonical, Open Graph y JSON-LD para las rutas públicas (`src/prerender/entry-server.jsx`, `PUBLIC_PAGES`), más `sitemap.xml` (sin las páginas `noindex`). Las rutas privadas sirven `app-shell.html` (`vercel.json`). `public/robots.txt` bloquea las zonas privadas. **Al añadir una ruta pública en `src/App.jsx`, añádela también a `PUBLIC_PAGES`.** Prueba: `tests/seo-prerender.test.js`. Verificado en producción el 28–29-nov-2026 (26 URL en el sitemap, todas 200, sin `noindex` ni redirecciones).
 
-**Google Search Console**: propiedad de dominio `munchira.com` verificada por Rubén y sitemap enviado el 26-nov-2026. Pendiente que Google indexe (días o semanas) y una imagen para compartir de 1200×630 en JPG (hoy es `public/brand/og-munchira-english.png`, 352×192).
+**Google Search Console**: propiedad de dominio `munchira.com` verificada por Rubén y sitemap enviado el 26-nov-2026. Pendiente que Google indexe (días o semanas). La imagen para compartir es `public/brand/og-munchira-english.jpg` (1200×630: oruga aprobada + «MUNCHIRA English», sin cambiar el diseño); si se cambia, cambiar también su URL para que WhatsApp y Facebook no sirvan la copia en caché.
 
 ## Base de datos y seguridad
 
