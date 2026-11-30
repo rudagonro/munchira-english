@@ -3,7 +3,7 @@ import { supabase } from '../lib/supabase'
 import { AuthContext } from './auth-context'
 import { flushActiveDrafts } from '../lib/a1Draft'
 import { recoveryRedirect } from '../lib/accountRules'
-import { attachLessonProgress } from '../data/moduleLessonProgress'
+import { createSharedLoader, loadActiveCycleData } from '../lib/cycleData'
 import { bannedFromRedirect, isBannedError, isSuspendedStatus } from '../lib/accountSuspension'
 
 export function AuthProvider({ children }) {
@@ -19,10 +19,13 @@ export function AuthProvider({ children }) {
   // el token y repite SIGNED_IN/TOKEN_REFRESHED: si es el mismo usuario no hay que
   // volver a mostrar «Cargando…» ni recargar las pantallas.
   const loadedUserId = useRef(null)
+  // El panel y el resumen de A1 piden el ciclo a la vez: se hace una sola consulta y los dos reciben su copia.
+  const cycleLoader = useRef(createSharedLoader(loadActiveCycleData))
 
   useEffect(() => {
     let active = true
     let version = 0
+    let syncingUserId = null
 
     // Si el servidor dice que la cuenta está suspendida, se cierra la sesión solo en este navegador
     // (sin guardar borradores: el servidor ya rechaza sus escrituras). Un fallo de lectura no bloquea.
@@ -39,29 +42,40 @@ export function AuthProvider({ children }) {
     }
 
     async function syncSession(newSession, event) {
-      const sameUser = newSession?.user?.id && newSession.user.id === loadedUserId.current
+      const userId = newSession?.user?.id ?? null
+      const sameUser = userId && userId === loadedUserId.current
       if (sameUser) {
         if (event === 'USER_UPDATED') setSession(newSession)
         if (event === 'TOKEN_REFRESHED') void checkSuspension()
         return
       }
+      // Al cargar, getSession y el evento INITIAL_SESSION llegan casi a la vez con la misma sesión: se carga una sola vez.
+      if (userId && userId === syncingUserId) {
+        if (event === 'USER_UPDATED') setSession(newSession)
+        return
+      }
       const request = ++version
+      syncingUserId = userId
       setSession(newSession)
       setProfile(null)
       setLoading(true)
       try {
         if (newSession?.user) {
-          const { data, error } = await supabase.from('profiles')
-            .select('id, full_name, role, created_at').eq('id', newSession.user.id).single()
-          if (error) throw error
-          if (await checkSuspension()) return
-          if (active && request === version) { setProfile(data); loadedUserId.current = newSession.user.id }
+          // El perfil y el estado de la cuenta no dependen uno del otro: se piden a la vez.
+          const [profileRes, isSuspended] = await Promise.all([
+            supabase.from('profiles').select('id, full_name, role, created_at').eq('id', newSession.user.id).single(),
+            checkSuspension(),
+          ])
+          if (profileRes.error) throw profileRes.error
+          if (isSuspended) return
+          if (active && request === version) { setProfile(profileRes.data); loadedUserId.current = newSession.user.id }
         } else {
           loadedUserId.current = null
         }
       } catch (error) {
         console.error('Error cargando perfil:', error.message)
       } finally {
+        if (syncingUserId === userId && request === version) syncingUserId = null
         if (active && request === version) setLoading(false)
       }
     }
@@ -205,68 +219,9 @@ export function AuthProvider({ children }) {
    * ciclo, el progreso de cada módulo, y los checkpoints del ciclo. Es la
    * consulta central que alimenta la pantalla de navegación de módulos.
    */
-  const getActiveCycleData = useCallback(async () => {
+  const getActiveCycleData = useCallback(() => {
     const currentUser = session?.user
-    if (!currentUser) return { data: null, error: new Error('No hay sesión activa') }
-
-    const { data: enrollment, error: enrollError } = await supabase
-      .from('enrollments')
-      .select('id, cycle_id, status, cycles(cefr_level, title, duration_weeks_min, duration_weeks_max)')
-      .eq('user_id', currentUser.id)
-      .eq('status', 'active')
-      .order('started_at', { ascending: false })
-      .limit(1)
-      .maybeSingle()
-
-    if (enrollError) return { data: null, error: enrollError }
-    if (!enrollment) return { data: null, error: null } // sin inscripción activa, no es un error
-
-    const { data: modules, error: modulesError } = await supabase
-      .from('modules')
-      .select('id, order_index, title, skill_type')
-      .eq('cycle_id', enrollment.cycle_id)
-      .order('order_index')
-
-    if (modulesError) return { data: null, error: modulesError }
-
-    const { data: progress, error: progressError } = await supabase
-      .from('module_progress')
-      .select('module_id, status, quiz_score, completed_at')
-      .eq('enrollment_id', enrollment.id)
-
-    if (progressError) return { data: null, error: progressError }
-
-    const { data: checkpoints, error: checkpointsError } = await supabase
-      .from('checkpoints')
-      .select('id, after_module_order, title, min_score_to_pass')
-      .eq('cycle_id', enrollment.cycle_id)
-      .order('after_module_order')
-
-    if (checkpointsError) return { data: null, error: checkpointsError }
-
-    const { data: checkpointAttempts, error: attemptsError } = await supabase
-      .from('checkpoint_attempts')
-      .select('checkpoint_id, score, passed, attempted_at')
-      .eq('enrollment_id', enrollment.id)
-      .order('attempted_at', { ascending: false })
-
-    if (attemptsError) return { data: null, error: attemptsError }
-
-    const moduleIds = modules.map(module => module.id)
-    const lessonRes = moduleIds.length
-      ? await supabase.from('lessons').select('id,module_id,order_index').in('module_id', moduleIds)
-      : { data: [], error: null }
-    if (lessonRes.error) return { data: null, error: lessonRes.error }
-    const lessonIds = lessonRes.data.map(lesson => lesson.id)
-    const savedRes = lessonIds.length
-      ? await supabase.from('lesson_progress').select('lesson_id').eq('user_id', currentUser.id).in('lesson_id', lessonIds)
-      : { data: [], error: null }
-    if (savedRes.error) return { data: null, error: savedRes.error }
-    const modulesWithLessons = attachLessonProgress(modules, lessonRes.data, savedRes.data.map(row => row.lesson_id))
-    return {
-      data: { enrollment, modules: modulesWithLessons, progress, checkpoints, checkpointAttempts, lessons: lessonRes.data, completedLessonIds: savedRes.data.map(row => row.lesson_id) },
-      error: null,
-    }
+    return cycleLoader.current(currentUser?.id ?? 'sin-sesion', supabase, currentUser)
   }, [session?.user])
 
   /**
