@@ -13,7 +13,7 @@ import { build } from 'vite'
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 export const SITE = 'https://munchira.com'
 const NAME = 'Munchira English'
-const DEFAULT_IMAGE = { url: `${SITE}/brand/og-munchira-english.png`, width: 352, height: 192, alt: 'Munchira English: la oruga con auriculares que saluda' }
+const DEFAULT_IMAGE = { url: `${SITE}/brand/og-munchira-english.jpg`, width: 1200, height: 630, alt: 'Munchira English: la oruga con auriculares que saluda' }
 // Páginas públicas que no declaran <Seo> en la app.
 const FALLBACK_SEO = {
   '/privacidad': { title: 'Política de privacidad', description: 'Cómo Munchira English trata tus datos: qué recogemos, para qué, con quién los compartimos y cuáles son tus derechos.' },
@@ -26,7 +26,9 @@ const abs = (value) => (/^https?:\/\//.test(value) ? value : `${SITE}${value.sta
 function headFor(path, seo, extra) {
   const title = seo.title.includes(NAME) ? seo.title : `${seo.title} — ${NAME}`
   const url = `${SITE}${path === '/' ? '/' : path}`
-  const image = seo.image ? { url: abs(seo.image), width: null, height: null, alt: title } : DEFAULT_IMAGE
+  const declared = seo.image ? { url: abs(seo.image), width: null, height: null, alt: title } : null
+  // WhatsApp y Facebook no siempre leen WebP/AVIF y usan la primera og:image: si la página declara otro formato, la tarjeta es el JPG.
+  const image = declared && /\.(png|jpe?g)$/i.test(declared.url) ? declared : DEFAULT_IMAGE
   const robots = seo.noindex ? 'noindex, follow' : 'index, follow'
   const meta = (attr, key, content) => `    <meta ${attr}="${key}" content="${esc(content)}" />`
   const lines = [
@@ -43,8 +45,6 @@ function headFor(path, seo, extra) {
     meta('property', 'og:image', image.url),
     ...(image.width ? [meta('property', 'og:image:width', image.width), meta('property', 'og:image:height', image.height)] : []),
     meta('property', 'og:image:alt', image.alt),
-    // Respaldo en PNG: WhatsApp y Facebook no siempre leen WebP/AVIF.
-    ...(image.url === DEFAULT_IMAGE.url || /\.(png|jpe?g)$/i.test(image.url) ? [] : [meta('property', 'og:image', DEFAULT_IMAGE.url), meta('property', 'og:image:width', DEFAULT_IMAGE.width), meta('property', 'og:image:height', DEFAULT_IMAGE.height)]),
     meta('name', 'twitter:card', 'summary_large_image'),
     meta('name', 'twitter:title', title),
     meta('name', 'twitter:description', seo.description),
@@ -56,7 +56,7 @@ function headFor(path, seo, extra) {
     graph.push({ '@type': 'WebSite', name: NAME, url: `${SITE}/`, inLanguage: 'es' })
   }
   if (seo.article) {
-    graph.push({ '@type': 'Article', headline: seo.title, description: seo.description, url, inLanguage: 'es', image: image.url,
+    graph.push({ '@type': 'Article', headline: seo.title, description: seo.description, url, inLanguage: 'es', image: (declared ?? image).url,
       ...(extra?.date ? { datePublished: extra.date } : {}), publisher: { '@type': 'Organization', name: NAME, url: `${SITE}/` } })
   }
   if (graph.length) lines.push(`    <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`)

@@ -50,6 +50,17 @@ test('cada página pública se genera con un único h1 y sin etiquetas duplicada
   }
 })
 
+test('la primera og:image de cada página es PNG o JPG (WhatsApp y Facebook no leen siempre WebP)', () => {
+  for (const { path } of result.written) {
+    const file = path === '/' ? 'index.html' : `${path.slice(1)}/index.html`
+    const html = read(file)
+    const first = html.match(/<meta property="og:image" content="([^"]+)"/)?.[1]
+    assert.match(first ?? '', /^https:\/\/munchira\.com\/.+\.(png|jpe?g)$/, `${path}: og:image primaria ${first}`)
+    assert.equal((html.match(/property="og:image"/g) ?? []).length, 1, `${path}: una sola og:image`)
+    assert.match(html, /name="twitter:image" content="https:\/\/munchira\.com\/.+\.(png|jpe?g)"/, `${path}: twitter:image`)
+  }
+})
+
 test('las rutas privadas nunca se prerrenderizan ni aparecen en el sitemap', () => {
   for (const path of ['app', 'login', 'register', 'cuenta', 'teacher', 'usuarios', 'revisor', 'diagnostic', 'completar-datos']) {
     assert.equal(existsSync(join(dist, path, 'index.html')), false, `${path} no debe tener HTML prerrenderizado`)
