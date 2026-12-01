@@ -9,13 +9,18 @@ const EMPTY = summarizeA1Course()
 
 // A placement test that moves a learner out of A1 and back creates a new enrollment, so quizzes
 // passed under earlier A1 enrollments are read too (never rewritten).
-export async function previousA1Progress(userId, current, client = supabase) {
-  // Una sola consulta: las matrículas anteriores de A1 con su progreso de módulos incluido.
+export async function readEnrollmentProgress(userId, client = supabase) {
+  // Una sola consulta de nivel de usuario (no depende de la matrícula activa): se pide a la vez que lo demás.
   const result = await client.from('enrollments')
-    .select('id, module_progress(module_id, status, quiz_score, completed_at)')
-    .eq('user_id', userId).eq('cycle_id', current.cycle_id).neq('id', current.id)
-  if (result.error) return { rows: [], error: result.error }
-  return { rows: (result.data ?? []).flatMap(enrollment => enrollment.module_progress ?? []), error: null }
+    .select('id, cycle_id, module_progress(module_id, status, quiz_score, completed_at)')
+    .eq('user_id', userId)
+  return { rows: result.data ?? [], error: result.error ?? null }
+}
+
+/** Progreso de las matrículas anteriores del mismo ciclo (nunca la activa). */
+export function previousA1Progress(all, current) {
+  if (all.error) return { rows: [], error: all.error }
+  return { rows: all.rows.filter(enrollment => enrollment.cycle_id === current.cycle_id && enrollment.id !== current.id).flatMap(enrollment => enrollment.module_progress ?? []), error: null }
 }
 
 /**
@@ -49,10 +54,11 @@ export function useA1Course() {
       readA1UnitRows(user.id),
       supabase.from('a1_learning_drafts').select('lesson_key,fields').eq('user_id', user.id),
       getActiveCycleData(),
-    ]).then(async ([{ units, starter }, drafts, cycle]) => {
+      readEnrollmentProgress(user.id),
+    ]).then(([{ units, starter }, drafts, cycle, enrollments]) => {
       const data = cycle.data
       const isA1 = data?.enrollment?.cycles?.cefr_level === 'A1'
-      const history = isA1 ? await previousA1Progress(user.id, data.enrollment) : { rows: [], error: null }
+      const history = isA1 ? previousA1Progress(enrollments, data.enrollment) : { rows: [], error: null }
       if (!active) return
       const legacy = isA1
         ? legacyUnitCredit({ modules: data.modules, lessons: data.lessons, completedLessonIds: data.completedLessonIds, moduleProgress: [...data.progress, ...history.rows] })

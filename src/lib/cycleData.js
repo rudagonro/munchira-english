@@ -2,9 +2,9 @@ import { attachLessonProgress } from '../data/moduleLessonProgress'
 
 /**
  * Datos del ciclo activo del alumno: matrícula, módulos con sus lecciones, progreso, checkpoints y lecciones
- * guardadas. Devuelve exactamente lo mismo que la versión secuencial anterior, pero en 3 «capas» en vez de 7
- * consultas una tras otra: (1) matrícula; (2) módulos con sus lecciones, progreso de módulos, checkpoints e
- * intentos, a la vez; (3) lecciones guardadas. Solo lectura.
+ * guardadas. Devuelve exactamente lo mismo que la versión secuencial anterior, pero en 2 «capas» en vez de 7
+ * consultas una tras otra: (1) matrícula; (2) módulos con sus lecciones, progreso de módulos, checkpoints, intentos
+ * y lecciones guardadas del ciclo, todo a la vez. Solo lectura.
  */
 export async function loadActiveCycleData(client, user) {
   if (!user) return { data: null, error: new Error('No hay sesión activa') }
@@ -21,7 +21,7 @@ export async function loadActiveCycleData(client, user) {
   if (enrollError) return { data: null, error: enrollError }
   if (!enrollment) return { data: null, error: null } // sin inscripción activa, no es un error
 
-  const [modulesRes, progressRes, checkpointsRes, attemptsRes] = await Promise.all([
+  const [modulesRes, progressRes, checkpointsRes, attemptsRes, savedRes] = await Promise.all([
     client.from('modules')
       .select('id, order_index, title, skill_type, lessons(id, order_index)')
       .eq('cycle_id', enrollment.cycle_id)
@@ -38,19 +38,20 @@ export async function loadActiveCycleData(client, user) {
       .select('checkpoint_id, score, passed, attempted_at')
       .eq('enrollment_id', enrollment.id)
       .order('attempted_at', { ascending: false }),
+    // Las lecciones guardadas de ESTE ciclo, filtradas en la base (así no hay que esperar a conocer los módulos).
+    client.from('lesson_progress')
+      .select('lesson_id, lessons!inner(module_id, modules!inner(cycle_id))')
+      .eq('user_id', user.id)
+      .eq('lessons.modules.cycle_id', enrollment.cycle_id),
   ])
   if (modulesRes.error) return { data: null, error: modulesRes.error }
   if (progressRes.error) return { data: null, error: progressRes.error }
   if (checkpointsRes.error) return { data: null, error: checkpointsRes.error }
   if (attemptsRes.error) return { data: null, error: attemptsRes.error }
+  if (savedRes.error) return { data: null, error: savedRes.error }
 
   const modules = (modulesRes.data ?? []).map(({ id, order_index, title, skill_type }) => ({ id, order_index, title, skill_type }))
   const lessons = (modulesRes.data ?? []).flatMap(module => (module.lessons ?? []).map(lesson => ({ id: lesson.id, module_id: module.id, order_index: lesson.order_index })))
-  const lessonIds = lessons.map(lesson => lesson.id)
-  const savedRes = lessonIds.length
-    ? await client.from('lesson_progress').select('lesson_id').eq('user_id', user.id).in('lesson_id', lessonIds)
-    : { data: [], error: null }
-  if (savedRes.error) return { data: null, error: savedRes.error }
 
   const completedLessonIds = savedRes.data.map(row => row.lesson_id)
   return {

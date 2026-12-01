@@ -68,6 +68,7 @@ npm run lint && npm test && npm run build && npm run content:validate && npm run
 ## Pendiente (decide Rubén)
 
 - Política de crédito del progreso antiguo y revisión de las 16 reglas de teoría.
+- Carga por partes (1-dic-2026): `src/App.jsx` carga cada pantalla bajo demanda (`lazyPage`) y descarga en paralelo, mientras se carga el perfil, el menú y la pantalla de la ruta si ya hay sesión. **No importes contenido pesado (A1.json, card-bank, etc.) desde `main.jsx`, `Layout`, `Nav` ni nada que se cargue siempre**: `tests/code-splitting.test.js` lo vigila. Medido con 4G lento y móvil modesto: portada 4,4 s → 2,9 s; alumno al entrar 5,3 s → 3,1 s. Lo que queda: separar de `A1.json` el esquema pequeño que usa el panel del contenido de las lecciones, y servir la fuente Inter desde el propio sitio.
 - Rendimiento del panel (29-nov-2026): el ciclo activo se carga con `src/lib/cycleData.js` en 3 capas y una sola consulta compartida; perfil y estado de cuenta van a la vez. Medido contra producción: alumno al entrar 7,7 s → 4,5 s (27 → 19 peticiones), al recargar 5,0 s → 2,8 s. No volver a encadenar consultas independientes ni pedir el ciclo dos veces. Prueba: `tests/panel-performance.test.js`.
 - Recorrido autenticado completo en producción (lección, examen final, buzón, panel docente) con cuenta de prueba autorizada; prueba de Google; reautenticar Vercel.
 - Revisar y fusionar el PR #68 cuando haya audio completo; abrir A2 requiere migración aditiva, rutas públicas y Repaso A2.
