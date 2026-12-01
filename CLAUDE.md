@@ -34,6 +34,7 @@ Sin verificar de punta a punta: acceso con Google en `munchira.com` (consola de 
 - **A2–C2 en lista de espera** (`OPEN_LEVELS = ['A1']`). Los JSON A2–C2 tienen 81 lecciones válidas, pero «ready» no significa publicado ni revisado. El PR #68 (borrador, no fusionar) añade una vista previa de A2 Unidades 0–1 solo para revisor y docente, sin guardar nada.
 - **Cuentas**: registro con nombre, apellido, fecha de nacimiento (≥ 14 años) y país; recuperación de contraseña (`/recuperar`, `/restablecer`), «Mi cuenta» (`/cuenta`), completar datos de cuentas de Google (`/completar-datos`, RPC `complete_my_profile`). La fecha de nacimiento NO es legible por la API; usar columnas explícitas en `profiles` (un `select *` da «permission denied»). Administración puede suspender, reactivar y eliminar cuentas (Edge Functions; la regla vive en SQL: admin activo, nunca a sí mismo ni a otro admin, siempre queda un admin).
 - **Roles**: solo `profiles.role` (`student`, `teacher`, `admin`; «revisor» no es un rol: el Modo revisor lo usan docentes y administradores). Administradoras actuales: `munchira.english@gmail.com` y `auditor@munchira.com`. `auditor@munchira.com` y `test.nivelo.e2e@gmail.com` son cuentas de prueba conservadas.
+- **Inicio por rol**: alumnos ven su panel; docentes y administradores ven su propio inicio (`src/pages/StaffHome.jsx`), sin «Elige cómo empezar».
 - **Aprendizaje**: repaso espaciado de vocabulario, **repaso acumulado** (`/repaso-acumulado`), borradores por lección con control de revisión entre dispositivos, **campana de avisos** y **buzón** del alumno (`/buzon`) y del personal (`/teacher/buzon`), panel docente con avance por unidades (`/cycle`, `/teacher`), Modo revisor (`/revisor`, ve unidades y examen abiertos, sin guardar). Detalle en `HANDOFF-NOTIFICACIONES.md`.
 - **Páginas públicas**: portada, `/cursos`, `/cursos/:nivel`, `/blog`, `/gramatica`, privacidad y términos. El contenido editorial son Markdown en `content/blog` y `content/grammar`.
 
@@ -62,7 +63,8 @@ npm run lint && npm test && npm run build && npm run content:validate && npm run
 
 ## Pendiente (decide Rubén)
 
-- Política de crédito del progreso antiguo, rendimiento del panel docente (≈21 peticiones encadenadas, la mitad duplicadas) y revisión de las 16 reglas de teoría.
+- Política de crédito del progreso antiguo y revisión de las 16 reglas de teoría.
+- Rendimiento del panel (29-nov-2026): el ciclo activo se carga con `src/lib/cycleData.js` en 3 capas y una sola consulta compartida; perfil y estado de cuenta van a la vez. Medido contra producción: alumno al entrar 7,7 s → 4,5 s (27 → 19 peticiones), al recargar 5,0 s → 2,8 s. No volver a encadenar consultas independientes ni pedir el ciclo dos veces. Prueba: `tests/panel-performance.test.js`.
 - Recorrido autenticado completo en producción (lección, examen final, buzón, panel docente) con cuenta de prueba autorizada; prueba de Google; reautenticar Vercel.
 - Revisar y fusionar el PR #68 cuando haya audio completo; abrir A2 requiere migración aditiva, rutas públicas y Repaso A2.
 - Antes de conversación o pronunciación: acordar costes, proveedor, límites y privacidad. No activar servicios de pago ni enviar grabaciones sin acordarlo.

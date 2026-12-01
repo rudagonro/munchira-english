@@ -87,7 +87,9 @@ test('panel docente: con el paso de cada borrador, un borrador sin avanzar no cu
 
 test('panel docente: lee el avance antiguo y el paso de los borradores sin escribir nada', () => {
   const service = src('services/teacherService.js')
-  for (const table of ['cycles', 'modules', 'lessons', 'lesson_progress', 'module_progress']) assert.match(service, new RegExp(`from\\('${table}'\\)\\.select\\(`))
+  // Módulos y lecciones vienen dentro de la consulta de ciclos (menos consultas encadenadas); el progreso se lee aparte.
+  for (const table of ['cycles', 'lesson_progress', 'module_progress']) assert.match(service, new RegExp(`from\\('${table}'\\)\\.select\\(`))
+  assert.match(service, /select\('id, modules\(id, order_index, lessons\(id, order_index\)\)'\)/)
   assert.doesNotMatch(service, /\.(insert|update|upsert|delete)\(/)
   assert.match(service, /rpc\('teacher_course_drafts'\)/)
   assert.match(src('pages/TeacherPanel.jsx'), /\{u\.label \?\? UNIT_STATUS_LABELS\[u\.status\]\}/)

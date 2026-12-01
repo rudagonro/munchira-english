@@ -30,25 +30,24 @@ export async function fetchContentStatus() {
  * Avance de los módulos antiguos A1 de los alumnos visibles (la RLS ya limita a los del docente; todos si es
  * admin). Solo lectura. Si algo falla devuelve un mapa vacío: el panel sigue, sin reconocimiento extra.
  */
-export async function fetchLegacyA1Progress() {
+export async function fetchLegacyA1Progress(client = supabase) {
   try {
-    const cycles = await supabase.from('cycles').select('id').eq('cefr_level', 'A1')
-    if (cycles.error) throw cycles.error
-    const modules = await supabase.from('modules').select('id,order_index').in('cycle_id', cycles.data.map(row => row.id))
-    if (modules.error) throw modules.error
-    const moduleIds = modules.data.map(row => row.id)
+    // Capa 1: ciclos A1 con sus módulos y lecciones en una sola consulta. Capa 2: los dos progresos, a la vez.
+    const tree = await client.from('cycles').select('id, modules(id, order_index, lessons(id, order_index))').eq('cefr_level', 'A1')
+    if (tree.error) throw tree.error
+    const modules = (tree.data ?? []).flatMap(cycle => cycle.modules ?? []).map(({ id, order_index }) => ({ id, order_index }))
+    const moduleIds = modules.map(row => row.id)
     if (!moduleIds.length) return { data: new Map(), error: null }
-    const lessons = await supabase.from('lessons').select('id,module_id,order_index').in('module_id', moduleIds)
-    if (lessons.error) throw lessons.error
+    const lessons = (tree.data ?? []).flatMap(cycle => (cycle.modules ?? []).flatMap(module => (module.lessons ?? []).map(lesson => ({ id: lesson.id, module_id: module.id, order_index: lesson.order_index }))))
     const [lessonRows, moduleRows] = await Promise.all([
-      supabase.from('lesson_progress').select('user_id,lesson_id').in('lesson_id', lessons.data.map(row => row.id)),
-      supabase.from('module_progress').select('module_id,status,quiz_score,enrollments!inner(user_id)').in('module_id', moduleIds),
+      client.from('lesson_progress').select('user_id,lesson_id').in('lesson_id', lessons.map(row => row.id)),
+      client.from('module_progress').select('module_id,status,quiz_score,enrollments!inner(user_id)').in('module_id', moduleIds),
     ])
     if (lessonRows.error) throw lessonRows.error
     if (moduleRows.error) throw moduleRows.error
     return {
       data: legacyCreditByStudent({
-        modules: modules.data, lessons: lessons.data, lessonRows: lessonRows.data,
+        modules, lessons, lessonRows: lessonRows.data,
         moduleRows: moduleRows.data.map(row => ({ ...row, user_id: row.enrollments?.user_id })),
       }),
       error: null,

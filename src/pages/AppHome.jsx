@@ -9,11 +9,19 @@ import { useA1Course } from '../data/useA1Course'
 import { isWaitlisted } from '../data/levelAccess'
 import { useNotifications } from '../hooks/useNotifications'
 import { pendingReview } from '../data/notifications'
+import { isStaffRole } from '../contexts/review-mode-context'
+import StaffHome from './StaffHome'
 import '../components/notifications.css'
 
 const mediaOrigin = ''
 
+/** Docentes y administradores tienen su propio inicio; así no se piden datos de alumno que no usan. */
 export default function AppHome() {
+  const { role } = useAuth()
+  return isStaffRole(role) ? <StaffHome /> : <StudentHome />
+}
+
+function StudentHome() {
   const { profile, signOut, user, getActiveCycleData, getDueVocab } = useAuth()
   const [diag, setDiag] = useState(null)
   const [cycle, setCycle] = useState(null)

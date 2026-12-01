@@ -9,13 +9,13 @@ const EMPTY = summarizeA1Course()
 
 // A placement test that moves a learner out of A1 and back creates a new enrollment, so quizzes
 // passed under earlier A1 enrollments are read too (never rewritten).
-async function previousA1Progress(userId, current) {
-  const enrollments = await supabase.from('enrollments').select('id').eq('user_id', userId).eq('cycle_id', current.cycle_id).neq('id', current.id)
-  if (enrollments.error) return { rows: [], error: enrollments.error }
-  const ids = enrollments.data.map(row => row.id)
-  if (!ids.length) return { rows: [], error: null }
-  const progress = await supabase.from('module_progress').select('module_id, status, quiz_score, completed_at').in('enrollment_id', ids)
-  return { rows: progress.data ?? [], error: progress.error }
+export async function previousA1Progress(userId, current, client = supabase) {
+  // Una sola consulta: las matrículas anteriores de A1 con su progreso de módulos incluido.
+  const result = await client.from('enrollments')
+    .select('id, module_progress(module_id, status, quiz_score, completed_at)')
+    .eq('user_id', userId).eq('cycle_id', current.cycle_id).neq('id', current.id)
+  if (result.error) return { rows: [], error: result.error }
+  return { rows: (result.data ?? []).flatMap(enrollment => enrollment.module_progress ?? []), error: null }
 }
 
 /**
