@@ -1,3 +1,4 @@
+import { lazy, Suspense, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom'
 import LegacyRedirect from './components/LegacyRedirect'
 import { AuthProvider } from './contexts/AuthContext'
@@ -5,77 +6,128 @@ import { useAuth } from './contexts/auth-context'
 import AccountSuspended from './pages/AccountSuspended'
 import { ProtectedRoute } from './components/ProtectedRoute'
 import ErrorBoundary from './components/ErrorBoundary'
-import Layout from './components/Layout'
 import LoginPanel from './public/LoginPanel'
 import Register from './pages/Register'
 import PublicHome from './pages/PublicHome'
-import { BlogIndex, BlogArticle } from './public/Blog'
-import { GrammarIndex, GrammarArticle } from './public/Grammar'
-import CurriculumLesson from './public/CurriculumLesson'
-import AppHome from './pages/AppHome'
-import TeacherPanel from './pages/TeacherPanel'
-import Diagnostic from './pages/Diagnostic'
-import CycleModules from './pages/CycleModules'
-import ModuleView from './pages/ModuleView'
-import Review from './pages/Review'
-import { Privacy, Terms } from './pages/Legal'
-import ReviewerMode from './pages/ReviewerMode'
-import ReviewerUnit from './pages/ReviewerUnit'
-import AdminUsers from './pages/AdminUsers'
-import ForgotPassword from './pages/ForgotPassword'
-import ResetPassword from './pages/ResetPassword'
-import Account from './pages/Account'
-import CompleteProfile from './pages/CompleteProfile'
-import A1FinalExam, { A1FinalExamReview } from './pages/A1FinalExam'
-import { CourseIndex, CourseLevel } from './public/Curriculum'
-import Inbox from './pages/Inbox'
-import StaffInbox from './pages/StaffInbox'
-import CumulativeReview from './pages/CumulativeReview'
+
+// Cada pantalla se descarga solo cuando se visita: la portada y el acceso ya no cargan las lecciones, el panel docente ni el examen.
+// Tras publicar una versión nueva, una pestaña vieja puede pedir un archivo que ya no existe: se recarga una sola vez.
+function lazyPage(loader, key = 'default') {
+  return lazy(() => loader().then(module => {
+    try { sessionStorage.removeItem('munchira-chunk-reload') } catch { /* sin almacenamiento */ }
+    return { default: module[key] }
+  }).catch(error => {
+    let reloaded = true
+    try { reloaded = sessionStorage.getItem('munchira-chunk-reload') === '1'; if (!reloaded) sessionStorage.setItem('munchira-chunk-reload', '1') } catch { /* sin almacenamiento */ }
+    if (!reloaded) { window.location.reload(); return new Promise(() => {}) }
+    throw error
+  }))
+}
+const Layout = lazyPage(() => import('./components/Layout'))
+const CurriculumLesson = lazyPage(() => import('./public/CurriculumLesson'))
+const AppHome = lazyPage(() => import('./pages/AppHome'))
+const TeacherPanel = lazyPage(() => import('./pages/TeacherPanel'))
+const Diagnostic = lazyPage(() => import('./pages/Diagnostic'))
+const CycleModules = lazyPage(() => import('./pages/CycleModules'))
+const ModuleView = lazyPage(() => import('./pages/ModuleView'))
+const Review = lazyPage(() => import('./pages/Review'))
+const ReviewerMode = lazyPage(() => import('./pages/ReviewerMode'))
+const ReviewerUnit = lazyPage(() => import('./pages/ReviewerUnit'))
+const AdminUsers = lazyPage(() => import('./pages/AdminUsers'))
+const ForgotPassword = lazyPage(() => import('./pages/ForgotPassword'))
+const ResetPassword = lazyPage(() => import('./pages/ResetPassword'))
+const Account = lazyPage(() => import('./pages/Account'))
+const CompleteProfile = lazyPage(() => import('./pages/CompleteProfile'))
+const Inbox = lazyPage(() => import('./pages/Inbox'))
+const StaffInbox = lazyPage(() => import('./pages/StaffInbox'))
+const CumulativeReview = lazyPage(() => import('./pages/CumulativeReview'))
+const A1FinalExam = lazyPage(() => import('./pages/A1FinalExam'))
+const BlogIndex = lazyPage(() => import('./public/Blog'), 'BlogIndex')
+const BlogArticle = lazyPage(() => import('./public/Blog'), 'BlogArticle')
+const GrammarIndex = lazyPage(() => import('./public/Grammar'), 'GrammarIndex')
+const GrammarArticle = lazyPage(() => import('./public/Grammar'), 'GrammarArticle')
+const CourseIndex = lazyPage(() => import('./public/Curriculum'), 'CourseIndex')
+const CourseLevel = lazyPage(() => import('./public/Curriculum'), 'CourseLevel')
+const Privacy = lazyPage(() => import('./pages/Legal'), 'Privacy')
+const Terms = lazyPage(() => import('./pages/Legal'), 'Terms')
+const A1FinalExamReview = lazyPage(() => import('./pages/A1FinalExam'), 'A1FinalExamReview')
+
+// Mientras alguien está en el acceso o el registro, se descargan en segundo plano las partes que verá al entrar (el menú
+// con sus avisos y el panel), para que entrar no espere esa descarga.
+const WARM_UP = [() => import('./components/Layout'), () => import('./pages/AppHome'), () => import('./pages/CycleModules')]
+// Si alguien ya tiene sesión y entra directo a una pantalla privada, sus partes se bajan a la vez que se carga su perfil
+// (no una detrás de otra): el menú y la pantalla de esa ruta.
+const ROUTE_PARTS = [
+  [/^\/app(\/|$)/, () => import('./pages/AppHome')], [/^\/cycle(\/|$)/, () => import('./pages/CycleModules')],
+  [/^\/teacher\/buzon/, () => import('./pages/StaffInbox')], [/^\/teacher(\/|$)/, () => import('./pages/TeacherPanel')],
+  [/^\/buzon/, () => import('./pages/Inbox')], [/^\/review(\/|$)/, () => import('./pages/Review')],
+  [/^\/cursos\/A1\/unidad\//, () => import('./public/CurriculumLesson')], [/^\/cursos\/A1\/examen-final/, () => import('./pages/A1FinalExam')],
+]
+function hasStoredSession() {
+  try { return Object.keys(localStorage).some(key => /^sb-.+-auth-token$/.test(key)) } catch { return false }
+}
+if (typeof window !== 'undefined' && hasStoredSession()) {
+  const parts = ROUTE_PARTS.find(([pattern]) => pattern.test(window.location.pathname))
+  if (parts) for (const load of [() => import('./components/Layout'), parts[1]]) load().catch(() => {})
+}
+function useWarmUp(pathname) {
+  useEffect(() => {
+    if (pathname !== '/login' && pathname !== '/register') return undefined
+    const timer = setTimeout(() => { for (const load of WARM_UP) load().catch(() => {}) }, 1200)
+    return () => clearTimeout(timer)
+  }, [pathname])
+}
+
+/** Pantalla de carga mientras llega la parte de la web que se visita; el menú y el resto de la página no desaparecen. */
+function Pg({ children }) {
+  return <Suspense fallback={<div className="screen-center"><p className="loading-text">Cargando...</p></div>}>{children}</Suspense>
+}
 
 function AppRoutes() {
   const location = useLocation()
   const { suspended } = useAuth()
+  useWarmUp(location.pathname)
   if (suspended) return <AccountSuspended />
   const background = location.pathname === '/login' ? location.state?.backgroundLocation : null
   return (
     <ErrorBoundary resetKey={location.pathname}>
       <Routes location={background || location}>
         <Route path="/" element={<PublicHome />} />
-        <Route path="/cursos" element={<CourseIndex />} />
-        <Route path="/cursos/A1/unidad/:number" element={<CurriculumLesson />} />
-        <Route path="/cursos/A1/examen-final" element={<ProtectedRoute><Layout><A1FinalExam /></Layout></ProtectedRoute>} />
-        <Route path="/cursos/:level" element={<CourseLevel />} />
-        <Route path="/blog" element={<BlogIndex />} />
-        <Route path="/blog/:slug" element={<BlogArticle />} />
-        <Route path="/gramatica" element={<GrammarIndex />} />
-        <Route path="/gramatica/:slug" element={<GrammarArticle />} />
+        <Route path="/cursos" element={<Pg><CourseIndex /></Pg>} />
+        <Route path="/cursos/A1/unidad/:number" element={<Pg><CurriculumLesson /></Pg>} />
+        <Route path="/cursos/A1/examen-final" element={<ProtectedRoute><Pg><Layout><Pg><A1FinalExam /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/cursos/:level" element={<Pg><CourseLevel /></Pg>} />
+        <Route path="/blog" element={<Pg><BlogIndex /></Pg>} />
+        <Route path="/blog/:slug" element={<Pg><BlogArticle /></Pg>} />
+        <Route path="/gramatica" element={<Pg><GrammarIndex /></Pg>} />
+        <Route path="/gramatica/:slug" element={<Pg><GrammarArticle /></Pg>} />
         {/* La antigua «lección de muestra» es la Unidad 1 de A1: una sola dirección por unidad. */}
         <Route path="/leccion-modelo" element={<LegacyRedirect to="/cursos/A1/unidad/1" />} />
         <Route path="/login" element={<><PublicHome /><LoginPanel /></>} />
         <Route path="/register" element={<Register />} />
-        <Route path="/recuperar" element={<ForgotPassword />} />
-        <Route path="/restablecer" element={<ResetPassword />} />
-        <Route path="/privacidad" element={<Privacy />} />
-        <Route path="/terminos" element={<Terms />} />
-        <Route path="/app" element={<ProtectedRoute><Layout><AppHome /></Layout></ProtectedRoute>} />
-        <Route path="/cuenta" element={<ProtectedRoute><Layout><Account /></Layout></ProtectedRoute>} />
-        <Route path="/completar-datos" element={<ProtectedRoute><CompleteProfile /></ProtectedRoute>} />
-        <Route path="/diagnostic" element={<ProtectedRoute><Diagnostic /></ProtectedRoute>} />
-        <Route path="/cycle" element={<ProtectedRoute><Layout><CycleModules /></Layout></ProtectedRoute>} />
+        <Route path="/recuperar" element={<Pg><ForgotPassword /></Pg>} />
+        <Route path="/restablecer" element={<Pg><ResetPassword /></Pg>} />
+        <Route path="/privacidad" element={<Pg><Privacy /></Pg>} />
+        <Route path="/terminos" element={<Pg><Terms /></Pg>} />
+        <Route path="/app" element={<ProtectedRoute><Pg><Layout><Pg><AppHome /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/cuenta" element={<ProtectedRoute><Pg><Layout><Pg><Account /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/completar-datos" element={<ProtectedRoute><Pg><CompleteProfile /></Pg></ProtectedRoute>} />
+        <Route path="/diagnostic" element={<ProtectedRoute><Pg><Diagnostic /></Pg></ProtectedRoute>} />
+        <Route path="/cycle" element={<ProtectedRoute><Pg><Layout><Pg><CycleModules /></Pg></Layout></Pg></ProtectedRoute>} />
         {/* Los módulos antiguos solo se consultan desde el revisor (Archivo); el alumno vuelve a «Mi curso». */}
         <Route path="/module/:moduleId" element={<Navigate to="/cycle" replace />} />
-        <Route path="/review" element={<ProtectedRoute><Layout><Review /></Layout></ProtectedRoute>} />
-        <Route path="/repaso-acumulado" element={<ProtectedRoute><Layout><CumulativeReview /></Layout></ProtectedRoute>} />
-        <Route path="/buzon" element={<ProtectedRoute><Layout><Inbox /></Layout></ProtectedRoute>} />
-        <Route path="/buzon/:id" element={<ProtectedRoute><Layout><Inbox /></Layout></ProtectedRoute>} />
-        <Route path="/teacher/buzon" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><StaffInbox /></Layout></ProtectedRoute>} />
-        <Route path="/teacher" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><TeacherPanel /></Layout></ProtectedRoute>} />
-        <Route path="/usuarios" element={<ProtectedRoute allowedRoles={['admin']}><Layout><AdminUsers /></Layout></ProtectedRoute>} />
-        <Route path="/revisor" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><ReviewerMode /></Layout></ProtectedRoute>} />
-        <Route path="/revisor/modulo/:moduleId" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><ModuleView preview /></Layout></ProtectedRoute>} />
-        <Route path="/revisor/A1/examen-final" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><A1FinalExamReview /></Layout></ProtectedRoute>} />
-        <Route path="/revisor/A1/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Layout><ReviewerUnit /></Layout></ProtectedRoute>} />
-        <Route path="/revisor/diagnostico" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Diagnostic preview /></ProtectedRoute>} />
+        <Route path="/review" element={<ProtectedRoute><Pg><Layout><Pg><Review /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/repaso-acumulado" element={<ProtectedRoute><Pg><Layout><Pg><CumulativeReview /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/buzon" element={<ProtectedRoute><Pg><Layout><Pg><Inbox /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/buzon/:id" element={<ProtectedRoute><Pg><Layout><Pg><Inbox /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/teacher/buzon" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><StaffInbox /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/teacher" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><TeacherPanel /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/usuarios" element={<ProtectedRoute allowedRoles={['admin']}><Pg><Layout><Pg><AdminUsers /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerMode /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/modulo/:moduleId" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ModuleView preview /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/A1/examen-final" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><A1FinalExamReview /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/A1/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerUnit /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/diagnostico" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Diagnostic preview /></Pg></ProtectedRoute>} />
         <Route path="*" element={<Navigate to="/cycle" replace />} />
       </Routes>
       {background && <LoginPanel />}

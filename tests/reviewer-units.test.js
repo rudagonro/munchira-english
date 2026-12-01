@@ -38,7 +38,7 @@ test('el revisor lista la Unidad 0 y las Unidades 1–8, en el orden del alumno'
 
 test('la ruta del revisor de unidades es solo para docentes y administradores', () => {
   const app = src('App.jsx')
-  assert.match(app, /path="\/revisor\/A1\/unidad\/:number" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}><Layout><ReviewerUnit \/><\/Layout>/, 'con la navegación de la app, como /revisor')
+  assert.match(app, /path="\/revisor\/A1\/unidad\/:number" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}><Pg><Layout><Pg><ReviewerUnit \/><\/Pg><\/Layout>/, 'con la navegación de la app, como /revisor')
   assert.match(app, /path="\/revisor\/modulo\/:moduleId"/, 'el Archivo sigue abriendo los módulos antiguos')
 })
 

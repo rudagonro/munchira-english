@@ -74,7 +74,7 @@ test('una sola dirección por unidad: /leccion-modelo redirige a la Unidad 1 (ap
 test('los módulos antiguos no se abren desde la cuenta del alumno: /module/:id vuelve a «Mi curso»', () => {
   const app = src('App.jsx')
   assert.match(app, /path="\/module\/:moduleId" element=\{<Navigate to="\/cycle" replace \/>\}/)
-  assert.match(app, /path="\/revisor\/modulo\/:moduleId" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}><Layout><ModuleView preview \/>/)
+  assert.match(app, /path="\/revisor\/modulo\/:moduleId" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}><Pg><Layout><Pg><ModuleView preview \/>/)
   for (const file of ['pages/AppHome.jsx', 'pages/CycleModules.jsx']) {
     assert.doesNotMatch(src(file), /\/module\/|computeModuleAvailability|ModuleCard/, `${file} ya no lista módulos`)
   }

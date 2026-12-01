@@ -182,7 +182,7 @@ test('en el revisor la unidad va sin la cabecera ni el pie públicos', async () 
   assert.match(inReview, /class="mp-home mp-public rv-embedded"><p>contenido<\/p>/)
   const publicPage = render(h(PublicShell, null, h('p', null, 'contenido')), { auth: account('student') })
   assert.match(publicPage, /mp-public-header/)
-  assert.match(src('App.jsx'), /<Layout><ReviewerUnit \/><\/Layout>/)
+  assert.match(src('App.jsx'), /<Pg><Layout><Pg><ReviewerUnit \/><\/Pg><\/Layout><\/Pg>/)
 })
 
 // ---- Migración 20261126000500: solo agrega una función de lectura ------------------------------------

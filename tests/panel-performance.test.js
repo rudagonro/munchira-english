@@ -13,7 +13,7 @@ after(() => server.close())
 const load = path => server.ssrLoadModule(path)
 const { loadActiveCycleData, createSharedLoader } = await load('/src/lib/cycleData.js')
 const { attachLessonProgress } = await load('/src/data/moduleLessonProgress.js')
-const { previousA1Progress } = await load('/src/data/useA1Course.js')
+const { previousA1Progress, readEnrollmentProgress } = await load('/src/data/useA1Course.js')
 const { fetchLegacyA1Progress } = await load('/src/services/teacherService.js')
 const { legacyCreditByStudent } = await load('/src/data/courseProgress.js')
 const { AuthContext } = await load('/src/contexts/auth-context.js')
@@ -85,14 +85,13 @@ test('el ciclo activo devuelve exactamente lo mismo que la versión secuencial a
   assert.deepEqual(nuevo.data.completedLessonIds, ['l1'])
 })
 
-test('el ciclo activo corre en 3 capas: la capa de módulos, progreso, checkpoints e intentos va a la vez', async () => {
+test('el ciclo activo corre en 2 capas: módulos, progreso, checkpoints, intentos y lecciones guardadas van a la vez', async () => {
   const client = fakeClient()
   await loadActiveCycleData(client, user)
   assert.deepEqual(client.calls.slice(0, 1), ['enrollments'])
-  assert.deepEqual([...client.calls.slice(1, 5)].sort(), ['checkpoint_attempts', 'checkpoints', 'modules', 'module_progress'].sort())
-  assert.equal(client.calls.at(-1), 'lesson_progress')
-  assert.equal(client.calls.length, 6, 'ya no se pide la tabla lessons aparte')
-  assert.equal(client.maxActive, 4)
+  assert.deepEqual([...client.calls.slice(1)].sort(), ['checkpoint_attempts', 'checkpoints', 'lesson_progress', 'modules', 'module_progress'].sort())
+  assert.equal(client.calls.length, 6, 'ya no se pide la tabla lessons aparte ni las lecciones guardadas después')
+  assert.equal(client.maxActive, 5)
 })
 
 test('el ciclo activo: sin sesión, sin matrícula y errores', async () => {
@@ -102,7 +101,11 @@ test('el ciclo activo: sin sesión, sin matrícula y errores', async () => {
   assert.equal((await loadActiveCycleData(fakeClient({ enrollments: () => ({ data: null, error: boom }) }), user)).error, boom)
   const client = fakeClient({ checkpoints: () => ({ data: null, error: boom }) })
   assert.equal((await loadActiveCycleData(client, user)).error, boom)
-  assert.ok(!client.calls.includes('lesson_progress'), 'si falla una capa no se pide la siguiente')
+  const failedLessons = fakeClient({ lesson_progress: () => ({ data: null, error: boom }) })
+  assert.equal((await loadActiveCycleData(failedLessons, user)).error, boom)
+  const noEnrollment = fakeClient({ enrollments: () => ({ data: null, error: boom }) })
+  await loadActiveCycleData(noEnrollment, user)
+  assert.deepEqual(noEnrollment.calls, ['enrollments'], 'sin matrícula no se pide nada más')
   const noLessons = await loadActiveCycleData(fakeClient({ modules: () => ({ data: [], error: null }) }), user)
   assert.deepEqual(noLessons.data.lessons, [])
 })
@@ -122,13 +125,15 @@ test('la consulta compartida: dos peticiones a la vez hacen una sola consulta y 
   assert.equal((await failing('u1')).error.message, 'x')
 })
 
-test('progreso de matrículas anteriores de A1: una sola consulta con el progreso incluido', async () => {
-  const client = fakeClient()
-  const { rows, error } = await previousA1Progress('u1', { id: 'e1', cycle_id: 'c1' }, client)
-  assert.equal(error, null)
-  assert.deepEqual(rows, PROGRESS)
+test('progreso de matrículas anteriores de A1: una consulta de usuario y el filtro se hace después', async () => {
+  const todas = [{ id: 'e1', cycle_id: 'c1', module_progress: [{ module_id: 'activa' }] }, { id: 'e0', cycle_id: 'c1', module_progress: PROGRESS }, { id: 'e9', cycle_id: 'c1', module_progress: [] }, { id: 'ex', cycle_id: 'c2', module_progress: [{ module_id: 'otro-ciclo' }] }]
+  const client = fakeClient({ enrollments: () => ({ data: todas, error: null }) })
+  const all = await readEnrollmentProgress('u1', client)
   assert.deepEqual(client.calls, ['enrollments'])
-  const failing = await previousA1Progress('u1', { id: 'e1', cycle_id: 'c1' }, fakeClient({ enrollments: () => ({ data: null, error: new Error('no') }) }))
+  const { rows, error } = previousA1Progress(all, { id: 'e1', cycle_id: 'c1' })
+  assert.equal(error, null)
+  assert.deepEqual(rows, PROGRESS, 'solo matrículas anteriores del mismo ciclo: ni la activa ni las de otros ciclos')
+  const failing = previousA1Progress(await readEnrollmentProgress('u1', fakeClient({ enrollments: () => ({ data: null, error: new Error('no') }) })), { id: 'e1', cycle_id: 'c1' })
   assert.deepEqual(failing.rows, []); assert.equal(failing.error.message, 'no')
 })
 
