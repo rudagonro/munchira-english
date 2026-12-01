@@ -111,7 +111,7 @@ export default function TeacherPanel() {
       </header>
 
       {state.error && <div className="error-banner" role="alert">{state.error}</div>}
-      {state.courseMissing && <div className="error-banner" role="status">El avance por unidades todavía no está habilitado en la base de datos (migración de la fase 2 pendiente). Mientras tanto se muestra el avance del curso anterior.</div>}
+      {state.courseMissing && <div className="error-banner" role="status">No se pudo cargar el avance por unidades. Vuelve a intentarlo en unos minutos.</div>}
 
       {!state.error && rows.length === 0 && (
         <div className="tp-empty">
@@ -344,7 +344,7 @@ function StudentDetail({ studentId, course, waitlisted, finalExam, now, onClose 
 
       {state.loading && <p className="loading-text">Cargando detalle…</p>}
       {state.error && <div className="error-banner" role="alert">{state.error}</div>}
-      {state.courseMissing && <div className="error-banner" role="status">El avance por unidades todavía no está habilitado en la base de datos (migración de la fase 2 pendiente). Mientras tanto se muestra el avance del curso anterior.</div>}
+      {state.courseMissing && <div className="error-banner" role="status">No se pudo cargar el avance por unidades. Vuelve a intentarlo en unos minutos.</div>}
 
       {d && (
         <div className="tp-detail-grid">
@@ -381,9 +381,9 @@ function StudentDetail({ studentId, course, waitlisted, finalExam, now, onClose 
               <p className="tp-hint">{course.wordsStudied} palabras de {course.level} estudiadas · {course.wordsDue} por repasar hoy</p>
             </>}
             {(finalExam || course?.level === 'A1') && <FinalExamLine row={finalExam} course={course} />}
-            {waitlisted && <p className="tp-hint">Su nivel está en preparación: está en la lista de espera. Su avance anterior se conserva.</p>}
-            <details open={!course && !waitlisted}>
-            <summary><h3 style={{ display: 'inline' }}>Curso anterior (módulos)</h3></summary>
+            {waitlisted && <p className="tp-hint">Su nivel está en preparación: está en la lista de espera. Su avance se conserva.</p>}
+            {!course && <details open={!waitlisted}>
+            <summary><h3 style={{ display: 'inline' }}>Módulos</h3></summary>
             {d.modules.length === 0 ? <p className="tp-hint">Sin módulos.</p> : (
               <ol className="tp-list">
                 {d.modules.map((m) => (
@@ -398,7 +398,7 @@ function StudentDetail({ studentId, course, waitlisted, finalExam, now, onClose 
             )}
             {d.checkpoints.length > 0 && (
               <>
-                <h3>Exámenes intermedios del curso anterior</h3>
+                <h3>Exámenes intermedios</h3>
                 <ul className="tp-list">
                   {d.checkpoints.map((c) => {
                     const passed = c.attempts.some((a) => a.passed)
@@ -414,17 +414,17 @@ function StudentDetail({ studentId, course, waitlisted, finalExam, now, onClose 
                 </ul>
               </>
             )}
-            </details>
+            </details>}
           </div>
 
           <div className="tp-panel">
-            <h3>Habilidades (curso anterior)</h3>
-            {d.skills.length === 0 ? <p className="tp-hint">Sin cuestionarios del curso anterior.</p> : (
+            <h3>Habilidades</h3>
+            {d.skills.length === 0 ? <p className="tp-hint">Sin cuestionarios todavía.</p> : (
               d.skills.map((s, i) => (
                 <MiniBar key={s.skill_type} label={`${SKILL_LABELS[s.skill_type] ?? s.skill_type}${i === 0 && d.skills.length > 1 ? ' · punto débil' : ''}`} pct={Number(s.avg_score)} />
               ))
             )}
-            <h3>Vocabulario{course ? ' (curso anterior)' : ''}</h3>
+            <h3>Vocabulario</h3>
             {vocab && Number(vocab.studied) > 0 ? (
               <ul className="tp-stats">
                 <li><strong>{vocab.studied}</strong> palabras estudiadas</li>
@@ -495,7 +495,7 @@ function ContentStatus() {
             <li key={row.cefr_level}>
               <div className="tp-content-row">
                 <strong>{row.cefr_level}</strong>
-                <span className="tp-hint">{row.cefr_level === 'A1' ? 'Curso por unidades publicado (Unidad 0 y 1–8) · ' : 'Nivel en preparación (lista de espera) · '}{row.published_modules} de {row.total_modules} módulos anteriores</span>
+                <span className="tp-hint">{row.cefr_level === 'A1' ? 'Curso por unidades publicado (Unidad 0 y 1–8)' : 'Nivel en preparación (lista de espera)'}</span>
                 <span className={`tp-badge ${tone}`}>{label}</span>
               </div>
               {!live && row.problems.length > 0 && (

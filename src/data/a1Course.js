@@ -148,14 +148,14 @@ export function nextAction(next, total = A1_UNIT_COUNT) {
   if (!next) return { text: `Completaste las ${total} unidades de A1: te falta el Examen final de A1`, cta: 'Hacer el examen final de A1', path: A1_FINAL_EXAM_PATH }
   // Explicit quiz entry: the player opens the final quiz even if a review left an earlier step saved.
   const quizPath = `${next.path}?${A1_QUIZ_PARAM}`
-  if (next.status === 'quiz-pending' && next.fromLegacy) return { text: `Tu teoría de la Unidad ${next.number} está reconocida: solo te falta su cuestionario final`, cta: `Hacer el cuestionario de la Unidad ${next.number}`, path: quizPath }
+  if (next.status === 'quiz-pending' && next.fromLegacy) return { text: `Ya estudiaste la teoría de la Unidad ${next.number}: solo te falta su cuestionario final`, cta: `Hacer el cuestionario de la Unidad ${next.number}`, path: quizPath }
   if (next.status === 'quiz-pending') return { text: `Te falta el cuestionario final de la Unidad ${next.number}`, cta: `Hacer el cuestionario de la Unidad ${next.number}`, path: quizPath }
   if (next.status === 'in-progress') return { text: `Vas por la ${next.label}`, cta: `Continuar Unidad ${next.number}`, path: next.path }
   return { text: `Tu siguiente paso es la ${next.label}`, cta: `Empezar Unidad ${next.number}`, path: next.path }
 }
 
 export const A1_QUIZ_PARAM = 'paso=cuestionario'
-export const A1_LEGACY_LABEL = 'Reconocido de tu avance anterior'
+export const A1_LEGACY_LABEL = 'Teoría ya estudiada'
 const A1_STATUS = { completed: 'Completada', 'quiz-pending': 'Falta el cuestionario final', 'in-progress': 'En curso', 'not-started': 'Sin empezar' }
 
 const A1_UNIT0_STATUS = { completed: 'Completada', recognized: 'Reconocida por tu avance A1', 'quiz-pending': 'Falta aprobar el cuestionario', 'not-started': 'Obligatoria antes de la Unidad 1' }
@@ -163,7 +163,7 @@ export function unit0StatusText(unit0) { return A1_UNIT0_STATUS[unit0?.status] ?
 
 /** Text shown for a unit in the course outline. */
 export function unitStatusText(unit) {
-  if (unit.status === 'quiz-pending' && unit.fromLegacy) return 'Teoría reconocida · lista para el cuestionario'
-  if (unit.status === 'in-progress' && unit.legacyRules?.length) return `En curso · teoría reconocida: ${unit.legacyRules.length} de ${unit.theoryRules} reglas`
+  if (unit.status === 'quiz-pending' && unit.fromLegacy) return 'Teoría estudiada · lista para el cuestionario'
+  if (unit.status === 'in-progress' && unit.legacyRules?.length) return `En curso · teoría estudiada: ${unit.legacyRules.length} de ${unit.theoryRules} reglas`
   return A1_STATUS[unit.status] ?? ''
 }

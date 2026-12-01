@@ -50,7 +50,7 @@ test('la portada del revisor: unidades primero, A2–C2 en espera y los módulos
   assert.match(html, /Curso A1: las unidades que ve el alumno/)
   assert.match(html, /lista de espera/)
   assert.match(html, /Punto de partida/)
-  assert.match(html, /<details class="rv-archive"><summary id="rv-mod">Archivo: módulos anteriores/)
+  assert.match(html, /<details class="rv-archive"><summary id="rv-mod">Módulos de todos los niveles/)
   assert.doesNotMatch(html, /<details class="rv-archive" open/)
   assert.match(html, /Preparar el audio de los módulos A2–C2/)
   const code = src('pages/ReviewerMode.jsx')

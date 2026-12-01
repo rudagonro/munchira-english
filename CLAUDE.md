@@ -51,6 +51,10 @@ Sin verificar de punta a punta: acceso con Google en `munchira.com` (consola de 
 - Abierto: la **protección contra contraseñas filtradas** de Supabase Auth está desactivada (se activa en Auth → Passwords; suele requerir plan de pago). Decisión de Rubén.
 - Nunca guardar contraseñas, sesiones, tokens ni claves privadas en documentación, código o commits. Una clave `service_role` jamás va al navegador.
 
+## Regla de contenido en pantalla
+
+**La web no cuenta su historia.** Ninguna pantalla (alumno, docente, revisor ni páginas públicas) menciona «módulos anteriores», «curso anterior» ni de dónde salió el avance de alguien. Los niveles son A1, A2, B1, B2, C1 y C2, y cada nivel se organiza en unidades. El historial de cómo se hizo vive solo en los documentos (README, `A1_UNIFICACION.md`, etc.). Lo vigila `tests/no-history-copy.test.js`: si un texto nuevo lo incumple, la prueba falla.
+
 ## Cómo trabajar con los otros agentes
 
 Lovable (diseño y páginas públicas), Devin (unificación de A1), Drew (agente Grok: revisa textos y retroalimentación de escritura) y Claude trabajan en ramas y PR pequeños; **Rubén fusiona**. No hay documento propio de Drew en el repositorio: su contexto es este archivo y `AGENTS.md`. No toques DNS de correo, calificaciones, almacenamiento, autenticación ni roles sin una petición aparte, ni el contenido A2–C2 sin acuerdo. Antes de cada push:
