@@ -16,7 +16,7 @@ export default function LevelWaitlist({ level, passedA1Score = null }) {
     <div className="dash-actions waitlist-box" role="status">
       <p><strong>Estás en la lista de espera de {level}.</strong> Te avisaremos cuando el curso esté listo.</p>
       <p>Lo estamos construyendo por unidades, igual que A1: una Unidad 0 «Punto de partida», obligatoria para todos, y las Unidades 1 a 8, cada una con sus pasos y un cuestionario al final.</p>
-      <p>Tu inscripción, tu prueba de nivel y tu avance anterior se conservan.</p>
+      <p>Tu inscripción, tu prueba de nivel y tu avance se conservan.</p>
     </div>
     <h2 className="dash-section-title">Mientras tanto (opcional)</h2>
     <p>Puedes practicar con el curso A1. No cambia tu nivel ni tu lugar en la lista.</p>

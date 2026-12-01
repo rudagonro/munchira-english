@@ -18,7 +18,7 @@ export const STATUS = {
 export const STATUS_LABELS = {
   [STATUS.ACTIVE]: 'Al día',
   [STATUS.AT_RISK]: 'En riesgo',
-  [STATUS.BLOCKED]: 'Examen pendiente (curso anterior)',
+  [STATUS.BLOCKED]: 'Examen intermedio pendiente',
   [STATUS.WAITLIST]: 'Lista de espera',
   [STATUS.NO_DIAGNOSTIC]: 'Sin nivel',
 }
@@ -26,8 +26,8 @@ export const STATUS_LABELS = {
 export const STATUS_HELP = {
   [STATUS.ACTIVE]: `Tuvo actividad en los últimos ${INACTIVE_DAYS} días.`,
   [STATUS.AT_RISK]: `Sin actividad en ${INACTIVE_DAYS} días o más (o nunca ha estudiado).`,
-  [STATUS.BLOCKED]: 'Solo con el avance anterior (sin la fase 2 aplicada): reprobó un examen intermedio del curso anterior.',
-  [STATUS.WAITLIST]: 'Su nivel (A2–C2) está en preparación: espera el nuevo curso por unidades. Su avance anterior se conserva.',
+  [STATUS.BLOCKED]: 'Reprobó un examen intermedio.',
+  [STATUS.WAITLIST]: 'Su nivel (A2–C2) está en preparación: espera el nuevo curso por unidades. Su avance se conserva.',
   [STATUS.NO_DIAGNOSTIC]: 'Todavía no empezó: no eligió A1 ni hizo la prueba de nivel.',
 }
 
@@ -58,7 +58,7 @@ export function progressPct(row) {
 export function progressLabel(row) {
   if (row.waitlisted) return 'En lista de espera'
   if (row.course) return `${row.course.completed} de ${row.course.total} unidades`
-  return `${row.modules_completed} de ${row.modules_total} módulos (curso anterior)`
+  return `${row.modules_completed} de ${row.modules_total} módulos`
 }
 
 export function statusOf(row, now = new Date()) {

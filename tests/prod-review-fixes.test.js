@@ -62,7 +62,7 @@ test('panel docente: cada unidad dice exactamente lo mismo que /cycle', () => {
   assert.deepEqual(row.course.units.slice(1).map(unit => unit.label), cycleView.units.map(unitStatusText))
   assert.deepEqual(row.course.units.slice(1).map(unit => unit.status), cycleView.units.map(unit => unit.status))
   // La Unidad 8 está «en curso» de verdad: hay un borrador en el paso 7 y teoría antigua reconocida (lección 3.5).
-  assert.equal(row.course.units[8].label, 'En curso · teoría reconocida: 1 de 2 reglas')
+  assert.equal(row.course.units[8].label, 'En curso · teoría estudiada: 1 de 2 reglas')
   assert.equal(row.course.units[2].status, 'in-progress')
   assert.equal(row.course.units[6].status, 'not-started')
 })

@@ -12,11 +12,11 @@ function Listen({ text, voice }) {
   return <AccentSpeakers text={text} voice={voice} slow className="ml-listen" />
 }
 
-export function ExtraVocab({ lesson, legacy = false }) {
+export function ExtraVocab({ lesson }) {
   if (!lesson.extraVocab?.length) return null
   return <>
     <h3>Más palabras útiles</h3>
-    <p className="ml-tip">{legacy ? 'Vienen del curso anterior. ' : ''}También aparecen en las tarjetas y entran en «Repaso».</p>
+    <p className="ml-tip">También aparecen en las tarjetas y entran en «Repaso».</p>
     <ul className="ml-vocab">{lesson.extraVocab.map(v => <li key={v.en}><strong>{v.en}</strong><span>{displayForm(v.es)}</span><em>«{v.say}»</em>{v.example && <span>{v.example} <Listen text={v.example} /></span>}<Listen text={v.en} /></li>)}</ul>
   </>
 }
@@ -28,13 +28,13 @@ export function ExtraTables({ lesson }) {
     <tbody>{table.rows.map(r => <tr key={r[0]}>{r.map((cell, i) => i === 0 ? <th key={i} scope="row">{cell}</th> : <td key={i}><SpokenCell text={cell} /></td>)}</tr>)}</tbody></table></div>)
 }
 
-export function ExtraGuided({ lesson, legacy = false }) {
+export function ExtraGuided({ lesson }) {
   // Mounted only on demand: its inputs autofocus and must not pull the learner away from required practice.
   const [open, setOpen] = useDraftState('extraGuided.open', false)
   if (!lesson.extraGuided?.length) return null
   return <>
     <h3>Práctica extra (opcional)</h3>
-    <p>{lesson.extraGuided.length} ejercicios {legacy ? 'del curso anterior ' : ''}para reforzar lo mismo. No cuentan para la nota.</p>
+    <p>{lesson.extraGuided.length} ejercicios para reforzar lo mismo. No cuentan para la nota.</p>
     {open ? <ExerciseBlock speakOptions draftKey="extraGuided" exercises={lesson.extraGuided} /> : <button type="button" className="mp-button" onClick={() => setOpen(true)}>Abrir la práctica extra</button>}
   </>
 }

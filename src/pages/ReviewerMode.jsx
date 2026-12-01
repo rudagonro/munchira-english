@@ -94,7 +94,7 @@ export default function ReviewerMode() {
         <p className="rv-waitlist">
           Estos niveles se están rehaciendo por unidades. Sus alumnos ven una pantalla de <strong>lista de espera</strong> y
           conservan su inscripción y su avance. Cada nivel empezará con una Unidad 0 «Punto de partida» obligatoria para todos.
-          Sus módulos antiguos siguen abajo, en el Archivo.
+          Sus módulos están abajo.
         </p>
       </section>
 
@@ -110,7 +110,7 @@ export default function ReviewerMode() {
       </section>
 
       <section className="rv-section" aria-labelledby="rv-audio">
-        <h2 id="rv-audio">Audio de los diálogos (A2 a C2, Archivo)</h2>
+        <h2 id="rv-audio">Audio de los diálogos (A2 a C2)</h2>
         <p className="au-help">
           Genera el audio una sola vez y lo guarda como archivo fijo. Después los alumnos lo oyen al instante, sin esperar y sin gastar
           créditos de ElevenLabs. Hazlo cuando el texto de los diálogos esté definitivo; si cambias una frase, solo esa se vuelve a generar.
@@ -130,7 +130,7 @@ export default function ReviewerMode() {
       </section>
 
       <details className="rv-archive">
-        <summary id="rv-mod">Archivo: módulos anteriores de todos los niveles</summary>
+        <summary id="rv-mod">Módulos de todos los niveles</summary>
         <p className="au-help">El contenido anterior a las unidades. Los alumnos ya no lo ven: A1 usa las unidades y A2–C2 está en lista de espera. Su avance se conserva.</p>
         {error && <div className="error-banner" role="alert">{error}</div>}
         {!tree && !error && <p className="loading-text">Cargando contenido…</p>}

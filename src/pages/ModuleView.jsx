@@ -509,7 +509,7 @@ function ModuleContent({ preview, draftEnabled }) {
           <div className={checkpointResult.passed ? 'success-banner' : 'error-banner'} style={{ display: 'inline-block', marginBottom: 16 }}>
             {checkpointResult.passed
               ? `Aprobaste "${checkpointResult.checkpoint.title}" — puedes continuar.`
-              : `No alcanzaste el mínimo de "${checkpointResult.checkpoint.title}" (necesitas ${checkpointResult.checkpoint.min_score_to_pass}%). Repasa los módulos anteriores e inténtalo de nuevo.`}
+              : `No alcanzaste el mínimo de "${checkpointResult.checkpoint.title}" (necesitas ${checkpointResult.checkpoint.min_score_to_pass}%). Repasa los módulos de este nivel e inténtalo de nuevo.`}
           </div>
         )}
 

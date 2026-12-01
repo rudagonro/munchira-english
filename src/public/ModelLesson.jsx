@@ -300,7 +300,7 @@ function TheoryRule({ rule, index, recognised = false, showLegacy = false }) {
     {checked === true && <p className="ml-feedback ml-ok" role="status">¡Bien construida! {rule.apply.answer} <ListenButtons text={rule.apply.answer} /></p>}
     {checked === false && <p className="ml-feedback ml-bad" role="status">Todavía no. Revisa el orden: {rule.form}.</p>}
     {shown && !checked && <p className="ml-example">{rule.apply.answer} <ListenButtons text={rule.apply.answer} /></p>}
-    {showLegacy && rule.source.some(line => line.includes(' · Lección ')) && <p className="ml-tip">{recognised && <strong>✓ Reconocido de tu avance anterior · </strong>}Antes en: {rule.source.join(' · ')}</p>}
+    {showLegacy && recognised && <p className="ml-tip"><strong>✓ Ya la estudiaste</strong></p>}
   </section>
 }
 
@@ -335,8 +335,8 @@ function ModelLessonContent({ lesson, legacyTheory, legacyRules }) {
       <header className="ml-head">
         <p className="mp-eyebrow">{lesson.number ? `Curso ${lesson.level} · ${lesson.module}` : `Curso ${lesson.level} · ${lesson.module}`}</p>
         <h1>{lesson.number ? `Unidad ${lesson.number}: ${lesson.title}` : lesson.title}</h1>
-        {!legacyTheory && legacyRules.length > 0 && <p className="ml-tip" role="status">Reconocimos {legacyRules.length} de {lesson.theory?.length ?? 0} reglas de teoría por tu avance anterior (marcadas con ✓ en «Explicación»). Completa el resto de la unidad y su cuestionario final.</p>}
-        {legacyTheory && <p className="ml-tip" role="status">Teoría reconocida de tu avance anterior: para completar la unidad aprueba su cuestionario final (70%). Puedes ir directo o repasar cualquier paso.</p>}
+        {!legacyTheory && legacyRules.length > 0 && <p className="ml-tip" role="status">Ya estudiaste {legacyRules.length} de {lesson.theory?.length ?? 0} reglas de teoría (marcadas con ✓ en «Explicación»). Completa el resto de la unidad y su cuestionario final.</p>}
+        {legacyTheory && <p className="ml-tip" role="status">Ya estudiaste la teoría de esta unidad: para completarla aprueba su cuestionario final (70%). Puedes ir directo o repasar cualquier paso.</p>}
         <div className="ml-progress" role="progressbar" aria-valuemin={0} aria-valuemax={steps.length} aria-valuenow={completed.size} aria-label="Avance de la unidad"><span style={{ width: `${(completed.size / steps.length) * 100}%` }} /></div>
         <div className="ml-head-row">
           <p>Paso {step + 1} de {steps.length}: <strong>{current.label}</strong></p>

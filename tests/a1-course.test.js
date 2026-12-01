@@ -59,9 +59,9 @@ test('el progreso antiguo se reconoce pero nunca completa una unidad: queda list
   const summary = summarizeA1Course({ legacy })
   assert.equal(summary.completed, 0)
   assert.ok(summary.units.every(unit => unit.status === 'quiz-pending' && unit.fromLegacy && unit.legacyTheory))
-  assert.ok(summary.units.every(unit => unitStatusText(unit) === 'Teoría reconocida · lista para el cuestionario'))
-  assert.equal(A1_LEGACY_LABEL, 'Reconocido de tu avance anterior')
-  assert.equal(summary.nextAction.text, 'Tu teoría de la Unidad 1 está reconocida: solo te falta su cuestionario final')
+  assert.ok(summary.units.every(unit => unitStatusText(unit) === 'Teoría estudiada · lista para el cuestionario'))
+  assert.equal(A1_LEGACY_LABEL, 'Teoría ya estudiada')
+  assert.equal(summary.nextAction.text, 'Ya estudiaste la teoría de la Unidad 1: solo te falta su cuestionario final')
   assert.equal(summary.nextAction.path, '/cursos/A1/unidad/1?paso=cuestionario')
 })
 
@@ -168,7 +168,7 @@ test('con parte de las lecciones antiguas se reconocen solo las reglas cuyas fue
   const unit1 = summarizeA1Course({ legacy: partial }).units[0]
   assert.equal(unit1.status, 'in-progress')
   assert.deepEqual(unit1.legacyRules, [0])
-  assert.equal(unitStatusText(unit1), 'En curso · teoría reconocida: 1 de 3 reglas')
+  assert.equal(unitStatusText(unit1), 'En curso · teoría estudiada: 1 de 3 reglas')
   assert.equal(unit1.legacyTheory, false)
   // Módulo 4 aprobado: cubre las lecciones 4.1 y 4.2; con 3.1 hecha, la regla 2 también queda reconocida
   const withModule = legacyUnitCredit({ modules, lessons, completedLessonIds: ['l1.1', 'l3.1'], moduleProgress: [{ module_id: 'm4', status: 'completed', quiz_score: 80 }] })
