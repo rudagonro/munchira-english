@@ -181,3 +181,23 @@
 }
 @media (max-width: 370px) { .mp-title-row h1 { font-size: 38px; } .mp-mascot { width: 64px; height: 64px; } .mp-actions { gap: 16px; } }
 @media (prefers-reduced-motion: reduce) { .mp-home *, .mp-home *::before, .mp-home *::after { transition: none !important; animation: none !important; } }
+
+/* Artículos de gramática y blog en la portada */
+.mp-articles-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 8px; }
+.mp-articles-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.mp-articles-col h3 { font-size: 24px; line-height: 1.25; }
+.mp-articles-col > p { color: var(--mp-muted); }
+.mp-articles-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.mp-articles-col li { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px; border: 1px solid var(--mp-border); border-radius: 8px; background: #fff; }
+.mp-articles-col li a { text-decoration: none; font-size: 17px; }
+.mp-articles-col li a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mp-articles-col li span { color: var(--mp-muted); font-size: 14px; overflow-wrap: anywhere; }
+.mp-articles-col li .mp-articles-meta { font-size: 12px; font-weight: 600; color: var(--mp-teal); }
+.mp-articles-col > .mp-text-link { align-self: flex-start; margin-top: 4px; }
+.mp-footer-top { flex-wrap: wrap; }
+.mp-footer-top nav { flex-wrap: wrap; }
+.mp-footer-levels { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 18px 0; font-size: 13px; }
+.mp-footer-levels a { text-decoration: none; color: var(--mp-muted); }
+.mp-footer-levels a:hover { color: var(--mp-teal); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 800px) { .mp-articles-grid { grid-template-columns: 1fr; gap: 32px; } }
+
