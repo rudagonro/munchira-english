@@ -39,6 +39,17 @@ test('la portada trae texto real, título, descripción, canonical y etiquetas s
   assert.equal((html.match(/property="og:title"/g) ?? []).length, 1, 'no se duplican etiquetas del cascarón')
 })
 
+test('la portada enlaza a Blog, Gramática, sus últimos artículos y los seis niveles (también en el pie)', () => {
+  const html = read('index.html')
+  const body = html.slice(html.indexOf('<body'))
+  const nav = body.match(/<nav aria-label="Navegación principal".*?<\/nav>/s)[0]
+  assert.match(nav, /href="\/gramatica"/); assert.match(nav, /href="\/blog"/)
+  assert.equal(new Set(body.match(/href="\/blog\/[^"]+"/g)).size, 3, '3 artículos del blog en la portada')
+  assert.equal(new Set(body.match(/href="\/gramatica\/[^"]+"/g)).size, 3, '3 artículos de gramática en la portada')
+  for (const code of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) assert.ok(body.includes(`href="/cursos/${code}"`), code)
+  assert.ok(body.slice(body.indexOf('<footer')).includes('href="/gramatica"'), 'el pie enlaza a Gramática')
+})
+
 test('cada página pública se genera con un único h1 y sin etiquetas duplicadas', () => {
   for (const path of ['cursos/index.html', 'cursos/A1/index.html', 'privacidad/index.html', 'terminos/index.html', 'blog/index.html', 'gramatica/index.html']) {
     assert.ok(existsSync(join(dist, path)), `falta ${path}`)
