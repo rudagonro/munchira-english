@@ -27,7 +27,7 @@ test('A2 sigue en lista de espera para los alumnos: solo el revisor abre estas u
   assert.deepEqual([...OPEN_LEVELS], ['A1'])
   assert.equal(isWaitlisted('A2'), true)
   const app = src('src/App.jsx')
-  assert.match(app, /path="\/revisor\/A2\/unidad\/:number" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}><Layout><ReviewerUnit level="A2" \/>/)
+  assert.match(app, /path="\/revisor\/A2\/unidad\/:number" element=\{<ProtectedRoute allowedRoles=\{\['teacher', 'admin'\]\}>(?:<Pg>)?<Layout>(?:<Pg>)?<ReviewerUnit level="A2" \/>/)
   assert.doesNotMatch(app, /path="\/cursos\/A2\/unidad/, 'no hay ruta pública de A2 todavía')
   assert.match(src('src/pages/ReviewerMode.jsx'), /Curso A2: vista previa/)
 })
