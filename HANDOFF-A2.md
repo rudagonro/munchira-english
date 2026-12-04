@@ -1,6 +1,6 @@
 # HANDOFF A2 · Munchira English (para Claude Code)
 
-Estado al 28 nov 2026 (~10:00 hora de Bogotá, UTC-5). Trabajo pausado porque Rubén se quedó sin créditos de Grok (t196u). Esta guía permite seguir en la misma línea.
+Estado al 4 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos; rama rebasada sobre main (#72–#78). Esta guía permite seguir en la misma línea.
 
 ## 1. Temario A2 aprobado (Rubén, t193u)
 
@@ -24,17 +24,17 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 - Vista solo para personal (teacher/admin): `/revisor/A2/unidad/0`, `/1`, `/2` (`src/App.jsx`, `ReviewerUnit level="A2"`).
 - `OPEN_LEVELS = ['A1']` en `src/data/levelAccess.js`. **No añadir 'A2' hasta que Rubén lo apruebe.** A2 sigue detrás de la lista de espera.
 - Cuestionario A2 calificado solo en local (`localOnly`), no guarda nada.
-- Audio: 429 MP3 en `public/audio/a2/` (manifiesto `src/data/modelLessons/a2-units.audio.json`).
+- Audio: 881 MP3 en `public/audio/a2/` (manifiesto `src/data/modelLessons/a2-units.audio.json`), US y UK para cada texto; `npm run audio:check -- --strict` pasa sin faltantes y sin huérfanos.
 
 ## 3. Qué falta exactamente
 
-1. **Audio pendiente de las unidades 0–2: 452 clips** (349 textos, 14 820 caracteres), según `npm run audio:check -- --strict` (zonas `a2-leccion` y `a2-cuestionario`). Por eso `audio:check --strict` hoy falla (sale con 1); lint, test, build y content:validate pasan.
+1. Audio de las unidades 0–2: ✅ completo (lint, test, build, content:validate y audio:check --strict pasan).
 2. Unidades 3–8 (contenido + audio + tests).
 3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`), Repaso A2, examen final A2.
-4. Limpieza opcional: algunos MP3 de `public/audio/a2` quedaron huérfanos (textos viejos de la Unidad 0 que cambiaron).
+4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.
 
-Estado detallado de la generación: `tools/a2-build/progress.json` (último lote hecho: 22; lote 23 preparado pero no ejecutado). Créditos ElevenLabs en A2: ≈10 020 en total (`tools/a2-build/credits-log.txt`).
+Estado detallado de la generación: `tools/a2-build/progress.json` (45 lotes, todos hechos). Créditos ElevenLabs en A2: ≈24 818 en total (`tools/a2-build/credits-log.txt`).
 
 ## 4. Estructura y patrones a copiar
 
