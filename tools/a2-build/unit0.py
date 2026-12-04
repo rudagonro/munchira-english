@@ -105,11 +105,11 @@ UNIT0 = {
   "reading": {"title": "El perfil de Camila", "text": "Hi! My name is Camila. I'm twenty-four and I'm from Medellín, but now I live in Bogotá. I work in a bakery near my house. I usually get up at five because the bakery opens at six. I'm always busy in the morning. In the afternoon I study English at a language school. My classmates are very friendly. I don't work on Sunday. I sometimes visit my family, and I always enjoy cooking with my mother. There are two parks in my neighbourhood, so I often go running there.",
    "translation": "¡Hola! Me llamo Camila. Tengo veinticuatro años y soy de Medellín, pero ahora vivo en Bogotá. Trabajo en una panadería cerca de mi casa. Normalmente me levanto a las cinco porque la panadería abre a las seis. Siempre estoy ocupada por la mañana. Por la tarde estudio inglés en una escuela de idiomas. Mis compañeros de clase son muy amables. Los domingos no trabajo. A veces visito a mi familia y siempre disfruto cocinar con mi mamá. Hay dos parques en mi barrio, así que a menudo voy a correr allí.",
    "questions": [
-    {"q": "¿Dónde vive Camila ahora?", "opts": ["En Medellín", "En Bogotá", "En Cali"], "correct": 1, "why": "Dice: now I live in Bogotá."},
-    {"q": "¿Por qué se levanta a las cinco?", "opts": ["Porque estudia temprano", "Porque la panadería abre a las seis", "Porque va a correr"], "correct": 1, "why": "Dice: because the bakery opens at six."},
-    {"q": "¿Qué hace por la tarde?", "opts": ["Estudia inglés", "Trabaja en la panadería", "Visita a su familia"], "correct": 0, "why": "Dice: In the afternoon I study English."},
-    {"q": "¿Qué hace los domingos?", "opts": ["Trabaja todo el día", "No trabaja y a veces visita a su familia", "Siempre va al cine"], "correct": 1, "why": "Dice: I don't work on Sunday. I sometimes visit my family."},
-    {"q": "¿Qué disfruta hacer con su mamá?", "opts": ["Salir a correr", "Cocinar con ella", "Estudiar inglés"], "correct": 1, "why": "Dice: I always enjoy cooking with my mother."}
+    {"q": "¿Dónde vive Camila ahora?", "opts": ["En Medellín", "En Bogotá", "En Cali"], "correct": 1, "why": "Dice: «now I live in Bogotá.»"},
+    {"q": "¿Por qué se levanta a las cinco?", "opts": ["Porque estudia temprano", "Porque la panadería abre a las seis", "Porque va a correr"], "correct": 1, "why": "Dice: «because the bakery opens at six.»"},
+    {"q": "¿Qué hace por la tarde?", "opts": ["Estudia inglés", "Trabaja en la panadería", "Visita a su familia"], "correct": 0, "why": "Dice: «In the afternoon I study English.»"},
+    {"q": "¿Qué hace los domingos?", "opts": ["Trabaja todo el día", "No trabaja y a veces visita a su familia", "Siempre va al cine"], "correct": 1, "why": "Dice: «I don't work on Sunday. I sometimes visit my family.»"},
+    {"q": "¿Qué disfruta hacer con su mamá?", "opts": ["Salir a correr", "Cocinar con ella", "Estudiar inglés"], "correct": 1, "why": "Dice: «I always enjoy cooking with my mother.»"}
    ]},
   "dialogues": [
    {"title": "A2 · Diálogo 1 · Camila y Andrés", "lines": [

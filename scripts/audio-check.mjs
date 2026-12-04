@@ -143,7 +143,8 @@ for (const module of a2Course.modules) {
   collectExercises(l.guided, ctx)
   ;(l.translations ?? []).forEach(t => add(displayForm(t.en), ctx))
   if (l.reading) add(l.reading.text, { ...ctx, voice: l.reading.voice ?? 'nova' })
-  options((l.reading?.questions ?? []).flatMap(q => q.opts ?? []), ctx)
+  // Preguntas de lectura: enunciado, opciones y la explicación de la corrección (SpokenBits pone bocinas en sus citas).
+  collectExercises(l.reading?.questions, ctx)
   ;(l.dialogues ?? []).forEach(d => d.lines.forEach(t => add(t.text, { ...ctx, voice: t.voice ?? 'nova' })))
   ;(l.dictation ?? []).forEach(t => add(t, ctx))
   ;(l.pronunciation ?? []).forEach(p => add(p.en, ctx))

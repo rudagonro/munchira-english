@@ -110,11 +110,11 @@ UNIT1 = {
   "reading": {"title": "Un fin de semana en la finca", "text": "Last weekend I went to my uncle's farm near Villa de Leyva with my family. We left Bogotá early on Saturday morning and we arrived at ten. The weather was great. In the afternoon my cousins and I rode horses and my mother cooked a big lunch. In the evening we sat outside and talked for hours. On Sunday it rained, so we didn't go for a walk. We stayed inside and played cards. I was a little sad when we left, but it was a fun trip.",
    "translation": "El fin de semana pasado fui a la finca de mi tío cerca de Villa de Leyva con mi familia. Salimos de Bogotá temprano el sábado por la mañana y llegamos a las diez. El clima estuvo muy bueno. Por la tarde mis primos y yo montamos a caballo y mi mamá cocinó un gran almuerzo. Por la noche nos sentamos afuera y hablamos durante horas. El domingo llovió, así que no salimos a caminar. Nos quedamos adentro y jugamos cartas. Estaba un poco triste cuando nos fuimos, pero fue un paseo divertido.",
    "questions": [
-    {"q": "¿A dónde fue el fin de semana pasado?", "opts": ["A la playa", "A la finca de su tío", "A un hotel en Bogotá"], "correct": 1, "why": "Dice: I went to my uncle's farm."},
-    {"q": "¿A qué hora llegaron?", "opts": ["A las diez", "Por la noche", "El domingo"], "correct": 0, "why": "Dice: we arrived at ten."},
-    {"q": "¿Qué hicieron el sábado por la tarde?", "opts": ["Jugaron a las cartas", "Se montaron a caballo", "Salieron a caminar"], "correct": 1, "why": "Dice: my cousins and I rode horses."},
-    {"q": "¿Por qué no salieron a caminar el domingo?", "opts": ["Porque llovió", "Porque estaban cansados", "Porque volvieron temprano"], "correct": 0, "why": "Dice: On Sunday it rained, so we didn't go for a walk."},
-    {"q": "¿Cómo fue el paseo?", "opts": ["Muy aburrido", "Muy divertido", "Muy largo"], "correct": 1, "why": "Dice: it was a fun trip."}
+    {"q": "¿A dónde fue el fin de semana pasado?", "opts": ["A la playa", "A la finca de su tío", "A un hotel en Bogotá"], "correct": 1, "why": "Dice: «I went to my uncle's farm.»"},
+    {"q": "¿A qué hora llegaron?", "opts": ["A las diez", "Por la noche", "El domingo"], "correct": 0, "why": "Dice: «we arrived at ten.»"},
+    {"q": "¿Qué hicieron el sábado por la tarde?", "opts": ["Jugaron a las cartas", "Se montaron a caballo", "Salieron a caminar"], "correct": 1, "why": "Dice: «my cousins and I rode horses.»"},
+    {"q": "¿Por qué no salieron a caminar el domingo?", "opts": ["Porque llovió", "Porque estaban cansados", "Porque volvieron temprano"], "correct": 0, "why": "Dice: «On Sunday it rained, so we didn't go for a walk.»"},
+    {"q": "¿Cómo fue el paseo?", "opts": ["Muy aburrido", "Muy divertido", "Muy largo"], "correct": 1, "why": "Dice: «it was a fun trip.»"}
    ]},
   "dialogues": [
    {"title": "A2 · Diálogo 1 · Valentina y Santiago", "lines": [

@@ -109,11 +109,11 @@ UNIT2 = {
   "reading": {"title": "Las vacaciones de Daniela", "text": "Next month I'm going to travel to Santa Marta with my best friend, Paula. We aren't going to fly because the plane tickets are expensive. We're going to take a night bus from Bogotá. It takes about sixteen hours, but it's cheap. We're going to stay at a small hotel near the beach for five days. On the first day we're going to swim and rest. Then we're going to visit Tayrona Park on foot. Paula wants to see Minca too, so we're going to go there by taxi. I'm going to pack my suitcase this weekend. I can't wait!",
    "translation": "El próximo mes voy a viajar a Santa Marta con mi mejor amiga, Paula. No vamos a ir en avión porque los tiquetes son caros. Vamos a tomar un bus de noche desde Bogotá. Son unas dieciséis horas, pero es barato. Nos vamos a quedar en un hotel pequeño cerca de la playa cinco días. El primer día vamos a nadar y descansar. Después vamos a recorrer a pie el Parque Tayrona. Paula también quiere conocer Minca, así que vamos a ir en taxi. Voy a empacar mi maleta este fin de semana. ¡Ya quiero que llegue el día!",
    "questions": [
-    {"q": "¿Cómo van a viajar a Santa Marta?", "opts": ["En avión", "En un bus de noche", "En carro particular"], "correct": 1, "why": "Dice: We're going to take a night bus."},
-    {"q": "¿Por qué no van a viajar en avión?", "opts": ["Porque los tiquetes son caros", "Porque les da miedo volar", "Porque no hay vuelos"], "correct": 0, "why": "Dice: the plane tickets are expensive."},
-    {"q": "¿Cuánto dura el viaje en bus?", "opts": ["Unas seis horas", "Unas dieciséis horas", "Cinco días"], "correct": 1, "why": "Dice: It takes about sixteen hours."},
-    {"q": "¿Dónde se van a quedar?", "opts": ["En la casa de Paula", "En un hotel pequeño cerca de la playa", "En un camping dentro del parque"], "correct": 1, "why": "Dice: a small hotel near the beach."},
-    {"q": "¿Cómo van a recorrer el Parque Tayrona?", "opts": ["Caminando, a pie", "En un taxi", "En el bus de noche"], "correct": 0, "why": "Dice: visit Tayrona Park on foot."}
+    {"q": "¿Cómo van a viajar a Santa Marta?", "opts": ["En avión", "En un bus de noche", "En carro particular"], "correct": 1, "why": "Dice: «We're going to take a night bus.»"},
+    {"q": "¿Por qué no van a viajar en avión?", "opts": ["Porque los tiquetes son caros", "Porque les da miedo volar", "Porque no hay vuelos"], "correct": 0, "why": "Dice: «the plane tickets are expensive.»"},
+    {"q": "¿Cuánto dura el viaje en bus?", "opts": ["Unas seis horas", "Unas dieciséis horas", "Cinco días"], "correct": 1, "why": "Dice: «It takes about sixteen hours.»"},
+    {"q": "¿Dónde se van a quedar?", "opts": ["En la casa de Paula", "En un hotel pequeño cerca de la playa", "En un camping dentro del parque"], "correct": 1, "why": "Dice: «a small hotel near the beach.»"},
+    {"q": "¿Cómo van a recorrer el Parque Tayrona?", "opts": ["Caminando, a pie", "En un taxi", "En el bus de noche"], "correct": 0, "why": "Dice: «visit Tayrona Park on foot.»"}
    ]},
   "dialogues": [
    {"title": "A2 · Unidad 2 · Diálogo 1 · Paula y Julián", "lines": [

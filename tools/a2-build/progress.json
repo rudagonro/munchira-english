@@ -12,8 +12,8 @@
   "audio": "src/data/modelLessons/a2-units.audio.json + public/audio/a2/{key}-{us|gb}.mp3; reutiliza clips A1 idénticos"
  },
  "audio": {
-  "generated_clips": 881,
-  "credits": 24817.9,
+  "generated_clips": 907,
+  "credits": 25645.8,
   "batches_done": [
    1,
    2,
@@ -59,7 +59,9 @@
    42,
    43,
    44,
-   45
+   45,
+   46,
+   47
   ],
   "clips_done": 309,
   "clips_total": 498,
@@ -68,7 +70,7 @@
   "resume": "After the rolling 24h window reopens: apply batch17-updates.json, run batch17-pending.json node_ids, sess.py 17, status, ./step.sh 17 ...; repeat until 0 missing; commit public/audio/a2 + a2-units.audio.json to a2-unidades-0-1, push, mark PR ready.",
   "batch16_note": "partial 9/20, rest 429"
  },
- "updated": "2026-12-04T09:05:47-05:00",
+ "updated": "2026-12-04T09:16:44-05:00",
  "pr": "https://github.com/rudagonro/munchira-english/pull/68 (draft, not merged)",
  "commit": "a57caad on a2-unidades-0-1",
  "checks": {

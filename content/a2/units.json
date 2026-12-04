@@ -904,7 +904,7 @@
         "En Cali"
        ],
        "correct": 1,
-       "why": "Dice: now I live in Bogotá."
+       "why": "Dice: «now I live in Bogotá.»"
       },
       {
        "q": "¿Por qué se levanta a las cinco?",
@@ -914,7 +914,7 @@
         "Porque va a correr"
        ],
        "correct": 1,
-       "why": "Dice: because the bakery opens at six."
+       "why": "Dice: «because the bakery opens at six.»"
       },
       {
        "q": "¿Qué hace por la tarde?",
@@ -924,7 +924,7 @@
         "Visita a su familia"
        ],
        "correct": 0,
-       "why": "Dice: In the afternoon I study English."
+       "why": "Dice: «In the afternoon I study English.»"
       },
       {
        "q": "¿Qué hace los domingos?",
@@ -934,7 +934,7 @@
         "Siempre va al cine"
        ],
        "correct": 1,
-       "why": "Dice: I don't work on Sunday. I sometimes visit my family."
+       "why": "Dice: «I don't work on Sunday. I sometimes visit my family.»"
       },
       {
        "q": "¿Qué disfruta hacer con su mamá?",
@@ -944,7 +944,7 @@
         "Estudiar inglés"
        ],
        "correct": 1,
-       "why": "Dice: I always enjoy cooking with my mother."
+       "why": "Dice: «I always enjoy cooking with my mother.»"
       }
      ]
     },
@@ -1912,7 +1912,7 @@
         "A un hotel en Bogotá"
        ],
        "correct": 1,
-       "why": "Dice: I went to my uncle's farm."
+       "why": "Dice: «I went to my uncle's farm.»"
       },
       {
        "q": "¿A qué hora llegaron?",
@@ -1922,7 +1922,7 @@
         "El domingo"
        ],
        "correct": 0,
-       "why": "Dice: we arrived at ten."
+       "why": "Dice: «we arrived at ten.»"
       },
       {
        "q": "¿Qué hicieron el sábado por la tarde?",
@@ -1932,7 +1932,7 @@
         "Salieron a caminar"
        ],
        "correct": 1,
-       "why": "Dice: my cousins and I rode horses."
+       "why": "Dice: «my cousins and I rode horses.»"
       },
       {
        "q": "¿Por qué no salieron a caminar el domingo?",
@@ -1942,7 +1942,7 @@
         "Porque volvieron temprano"
        ],
        "correct": 0,
-       "why": "Dice: On Sunday it rained, so we didn't go for a walk."
+       "why": "Dice: «On Sunday it rained, so we didn't go for a walk.»"
       },
       {
        "q": "¿Cómo fue el paseo?",
@@ -1952,7 +1952,7 @@
         "Muy largo"
        ],
        "correct": 1,
-       "why": "Dice: it was a fun trip."
+       "why": "Dice: «it was a fun trip.»"
       }
      ]
     },
@@ -2837,7 +2837,7 @@
         "En carro particular"
        ],
        "correct": 1,
-       "why": "Dice: We're going to take a night bus."
+       "why": "Dice: «We're going to take a night bus.»"
       },
       {
        "q": "¿Por qué no van a viajar en avión?",
@@ -2847,7 +2847,7 @@
         "Porque no hay vuelos"
        ],
        "correct": 0,
-       "why": "Dice: the plane tickets are expensive."
+       "why": "Dice: «the plane tickets are expensive.»"
       },
       {
        "q": "¿Cuánto dura el viaje en bus?",
@@ -2857,7 +2857,7 @@
         "Cinco días"
        ],
        "correct": 1,
-       "why": "Dice: It takes about sixteen hours."
+       "why": "Dice: «It takes about sixteen hours.»"
       },
       {
        "q": "¿Dónde se van a quedar?",
@@ -2867,7 +2867,7 @@
         "En un camping dentro del parque"
        ],
        "correct": 1,
-       "why": "Dice: a small hotel near the beach."
+       "why": "Dice: «a small hotel near the beach.»"
       },
       {
        "q": "¿Cómo van a recorrer el Parque Tayrona?",
@@ -2877,7 +2877,7 @@
         "En el bus de noche"
        ],
        "correct": 0,
-       "why": "Dice: visit Tayrona Park on foot."
+       "why": "Dice: «visit Tayrona Park on foot.»"
       }
      ]
     },

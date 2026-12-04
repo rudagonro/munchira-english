@@ -24,7 +24,7 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 - Vista solo para personal (teacher/admin): `/revisor/A2/unidad/0`, `/1`, `/2` (`src/App.jsx`, `ReviewerUnit level="A2"`).
 - `OPEN_LEVELS = ['A1']` en `src/data/levelAccess.js`. **No añadir 'A2' hasta que Rubén lo apruebe.** A2 sigue detrás de la lista de espera.
 - Cuestionario A2 calificado solo en local (`localOnly`), no guarda nada.
-- Audio: 881 MP3 en `public/audio/a2/` (manifiesto `src/data/modelLessons/a2-units.audio.json`), US y UK para cada texto; `npm run audio:check -- --strict` pasa sin faltantes y sin huérfanos.
+- Audio: 907 MP3 en `public/audio/a2/` (manifiesto `src/data/modelLessons/a2-units.audio.json`), US y UK para cada texto; `npm run audio:check -- --strict` pasa sin faltantes y sin huérfanos.
 
 ## 3. Qué falta exactamente
 
@@ -34,7 +34,7 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.
 
-Estado detallado de la generación: `tools/a2-build/progress.json` (45 lotes, todos hechos). Créditos ElevenLabs en A2: ≈24 818 en total (`tools/a2-build/credits-log.txt`).
+Estado detallado de la generación: `tools/a2-build/progress.json` (47 lotes, todos hechos). Créditos ElevenLabs en A2: ≈25646 en total (`tools/a2-build/credits-log.txt`).
 
 ## 4. Estructura y patrones a copiar
 
