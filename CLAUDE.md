@@ -1,6 +1,6 @@
 # Contexto para Claude — Munchira English
 
-Última actualización: 29 de noviembre de 2026. Léelo completo antes de tocar nada; luego lee `AGENTS.md` (reglas de ingeniería), `README.md` y, según la tarea, `A1_UNIFICACION.md`, `HANDOFF-NOTIFICACIONES.md` y `MUNCHIRA_NEXT_STEPS.md`. Los `MUNCHIRA_*_AUDIT/ROADMAP` y `REVIEW_*` son antecedentes: no prueban el estado actual.
+Última actualización: 2 de diciembre de 2026. Léelo completo antes de tocar nada; luego lee `AGENTS.md` (reglas de ingeniería), `README.md` y, según la tarea, `A1_UNIFICACION.md`, `HANDOFF-NOTIFICACIONES.md` y `MUNCHIRA_NEXT_STEPS.md`. Los `MUNCHIRA_*_AUDIT/ROADMAP` y `REVIEW_*` son antecedentes: no prueban el estado actual.
 
 Propietario: **Rubén González**. Responde en español, directo y por pasos. No añadas avisos que no pidió.
 
@@ -28,7 +28,7 @@ La app se llamaba NIVelo English. Rubén eligió **Munchira English** porque exi
 
 Sin verificar de punta a punta: acceso con Google en `munchira.com` (consola de Google Cloud: URI autorizadas y pantalla de consentimiento), CORS de audio (`*`) y entrega de correos a Hotmail/Outlook.
 
-## Estado del producto (29-nov-2026)
+## Estado del producto (2-dic-2026)
 
 - **A1: un solo curso de 8 unidades** (`content/cycles/A1.json`), más la **Unidad 0 «Primeros pasos»** (`content/a1/unit0.json`) que abre la Unidad 1 y un **examen final de A1** (`/cursos/A1/examen-final`). Los 4 módulos antiguos de Supabase no se borran ni se modifican: solo se leen. Una unidad se completa solo aprobando su cuestionario con **70 % o más**, calificado en el servidor (`a1_unit_progress`). Detalle y reglas de crédito en `A1_UNIFICACION.md`. Nunca bloquear a quien ya tiene avance A1 ni por un fallo de lectura.
 - **A2–C2 en lista de espera** (`OPEN_LEVELS = ['A1']`). Los JSON A2–C2 tienen 81 lecciones válidas, pero «ready» no significa publicado ni revisado. El PR #68 (borrador, no fusionar) añade una vista previa de A2 Unidades 0–1 solo para revisor y docente, sin guardar nada.
@@ -68,10 +68,13 @@ npm run lint && npm test && npm run build && npm run content:validate && npm run
 ## Pendiente (decide Rubén)
 
 - Política de crédito del progreso antiguo y revisión de las 16 reglas de teoría.
-- Carga por partes (1-dic-2026): `src/App.jsx` carga cada pantalla bajo demanda (`lazyPage`) y descarga en paralelo, mientras se carga el perfil, el menú y la pantalla de la ruta si ya hay sesión. **No importes contenido pesado (A1.json, card-bank, etc.) desde `main.jsx`, `Layout`, `Nav` ni nada que se cargue siempre**: `tests/code-splitting.test.js` lo vigila. Medido con 4G lento y móvil modesto: portada 4,4 s → 2,9 s; alumno al entrar 5,3 s → 3,1 s. Lo que queda: separar de `A1.json` el esquema pequeño que usa el panel del contenido de las lecciones, y servir la fuente Inter desde el propio sitio.
+- Carga por partes (1-dic-2026): `src/App.jsx` carga cada pantalla bajo demanda (`lazyPage`) y descarga en paralelo, mientras se carga el perfil, el menú y la pantalla de la ruta si ya hay sesión. **No importes contenido pesado (A1.json, card-bank, etc.) desde `main.jsx`, `Layout`, `Nav` ni nada que se cargue siempre**: `tests/code-splitting.test.js` lo vigila. Medido con 4G lento y móvil modesto: portada 4,4 s → 2,9 s; alumno al entrar 5,3 s → 3,1 s. La fuente Inter se sirve desde `public/fonts` (licencia OFL); la portada usa su propia tipografía y las pantallas de la app descargan Inter solo al usarla. **No vuelvas a enlazar Google Fonts** (`tests/own-font.test.js`). Lo que queda: separar de `A1.json` el esquema pequeño que usa el panel del contenido de las lecciones.
 - Rendimiento del panel (29-nov-2026): el ciclo activo se carga con `src/lib/cycleData.js` en 3 capas y una sola consulta compartida; perfil y estado de cuenta van a la vez. Medido contra producción: alumno al entrar 7,7 s → 4,5 s (27 → 19 peticiones), al recargar 5,0 s → 2,8 s. No volver a encadenar consultas independientes ni pedir el ciclo dos veces. Prueba: `tests/panel-performance.test.js`.
-- Recorrido autenticado completo en producción (lección, examen final, buzón, panel docente) con cuenta de prueba autorizada; prueba de Google; reautenticar Vercel.
-- Revisar y fusionar el PR #68 cuando haya audio completo; abrir A2 requiere migración aditiva, rutas públicas y Repaso A2.
+- Recorrido autenticado en producción: hecho el 29-nov y el 1-dic-2026 con cuentas desechables (registro, Unidad 0, lecciones, cuestionarios, examen final, buzón, panel docente; todas borradas después). Sigue sin probarse el acceso con Google; reautenticar Vercel (la API pide SAML).
+- Terminología: en pantalla se usa «niveles» (A1–C2) y «unidades» (Unidad 0 y 1–8). Rubén habla de «lecciones»: **pendiente que confirme** si las unidades deben llamarse así en pantalla (es solo cambiar textos).
+- Panel de A1: separar de `A1.json` el esquema pequeño (títulos, reglas de teoría) del contenido completo de las lecciones. Tocaría `a1Course.js`, `a1Starter.js` y `a1Review.js`, que alimentan avisos y repaso acumulado: hacerlo con supervisión y con prueba de equivalencia (hoy el ahorro medido es ~0,3 s).
+- Contraseñas filtradas (HaveIBeenPwned) en Supabase Auth: decisión de Rubén; si se activa, revisar que el registro muestre en español el rechazo.
+- Revisar y fusionar el PR #68 cuando haya audio completo (faltaban ~189 de 498 MP3 por el límite diario de ElevenLabs el 28-nov; las Unidades 2–8 de A2 siguen sin escribir); abrir A2 requiere migración aditiva, rutas públicas y Repaso A2.
 - Antes de conversación o pronunciación: acordar costes, proveedor, límites y privacidad. No activar servicios de pago ni enviar grabaciones sin acordarlo.
 - Activar 2FA de GitHub (plazo del 5-ene-2027), pantalla de consentimiento de Google con la marca nueva y retirar los tokens de Cloudflare y Vercel que se usaron en la configuración.
 - Ramas ya fusionadas sin borrar en GitHub (la sesión en la nube no puede borrarlas); Rubén las elimina desde su equipo.
