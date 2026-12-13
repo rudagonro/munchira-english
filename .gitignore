@@ -30,3 +30,6 @@ dist-ssr
 .repo-review/
 # Local third-party reference downloads
 Cursos de inglés gratis online*
+
+# Python
+__pycache__/

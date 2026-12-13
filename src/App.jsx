@@ -127,6 +127,7 @@ function AppRoutes() {
         <Route path="/revisor/modulo/:moduleId" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ModuleView preview /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/A1/examen-final" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><A1FinalExamReview /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/A1/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerUnit /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/A2/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerUnit level="A2" /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/diagnostico" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Diagnostic preview /></Pg></ProtectedRoute>} />
         <Route path="*" element={<Navigate to="/cycle" replace />} />
       </Routes>
