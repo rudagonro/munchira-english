@@ -3752,7 +3752,7 @@
     "translations": [
      {
       "es": "Necesitamos arroz y huevos.",
-      "en": "We need some rice and some eggs. | We need some rice and eggs. | We need rice and eggs."
+      "en": "We need some rice and some eggs. | We need some rice and eggs. | We need rice and some eggs. | We need rice and eggs."
      },
      {
       "es": "No hay leche.",
@@ -4018,13 +4018,13 @@
     {
      "question": "Are there ___ bananas in the kitchen?",
      "options": [
-      "some",
+      "one",
       "a",
       "any",
       "much"
      ],
      "correct_idx": 2,
-     "why": "Pregunta: any."
+     "why": "Pregunta con plural contable: any. Con bananas no van one, a ni much."
     },
     {
      "question": "___ eggs do you need?",
@@ -4043,7 +4043,7 @@
       "How many",
       "How much",
       "How long",
-      "Which"
+      "How often"
      ],
      "correct_idx": 1,
      "why": "Sugar es incontable: How much."
