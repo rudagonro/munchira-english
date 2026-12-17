@@ -1,6 +1,6 @@
 # HANDOFF A2 · Munchira English (para Claude Code)
 
-Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos (en main desde #68); Unidades 3 y 4 en main con contenido y sin audio (#79, #80); Unidades 5, 6 y 7 en sus PR. El audio de las Unidades 3 a 8 se genera en un solo lote cuando Rubén apruebe el contenido. Esta guía permite seguir en la misma línea.
+Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos (en main desde #68); Unidades 3 y 4 en main con contenido y sin audio (#79, #80); Unidades 5 a 8 en sus PR. El audio de las Unidades 3 a 8 se genera en un solo lote cuando Rubén apruebe el contenido. Esta guía permite seguir en la misma línea.
 
 ## 1. Temario A2 aprobado (Rubén, t193u)
 
@@ -14,7 +14,7 @@ Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y a
 | 5 | Work and study | Presente continuo vs simple, can/could (habilidad) (+ pasado continuo con when/while) | Día de trabajo/estudio | ✅ contenido · audio pendiente (150 textos, 300 MP3) |
 | 6 | Free time & experiences | Superlativos, like + -ing, intro presente perfecto (Have you ever / I've never) (+ adverbios de modo) | Encuesta | ✅ contenido · audio pendiente (161 textos, 322 MP3) |
 | 7 | Future plans | Will vs going to, presente continuo para citas (+ pronombres de objeto) | Correo de invitación | ✅ contenido · audio pendiente (149 textos, 298 MP3) |
-| 8 | Review & Project | Repaso integrador | Examen final A2: relato oral de un viaje + correo de 80–100 palabras | ❌ pendiente |
+| 8 | Review & Project | Repaso integrador (+ too/enough y pronombres posesivos) | Proyecto final: relato oral de un viaje + correo de 80–100 palabras | ✅ contenido · audio pendiente (165 textos, 330 MP3) |
 
 Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 
@@ -29,7 +29,7 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 ## 3. Qué falta exactamente
 
 1. Audio de las unidades 0–2: ✅ completo (lint, test, build, content:validate y audio:check --strict pasan).
-2. Unidades 3 a 5: generar su audio US/UK en un lote al final (734 textos, 1468 MP3 con las Unidades 5 a 7; `npm run audio:check -- --strict` falla hasta entonces). Unidad 8 y examen final (contenido + tests).
+2. Unidades 3 a 5: generar su audio US/UK en un lote al final (894 textos, 1788 MP3 con las Unidades 5 a 8; `npm run audio:check -- --strict` falla hasta entonces). Examen final A2 (contenido + calificación en servidor, junto con abrir A2).
 3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`), Repaso A2, examen final A2.
 4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.

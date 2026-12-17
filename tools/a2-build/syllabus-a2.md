@@ -12,7 +12,7 @@ Aprobado por Rubén el 28 nov 2026 (revisión t193u). Base: temario del propieta
 | 5 | Work and study | Presente continuo vs presente simple · can / could (habilidad presente y pasada) | Descripción de un día de trabajo o estudio | ✅ contenido (PR de la Unidad 5; incluye pasado continuo con when y while); audio pendiente |
 | 6 | Free time & experiences | Superlativos · like + -ing · introducción al presente perfecto: Have you ever…? / I've never… | Encuesta de tiempo libre y experiencias | ✅ contenido (PR de la Unidad 6; incluye adverbios de modo); audio pendiente |
 | 7 | Future plans | Will vs going to · presente continuo para citas y arreglos | **Correo de invitación** | ✅ contenido (PR de la Unidad 7; incluye pronombres de objeto); audio pendiente |
-| 8 | Review & Project | Repaso integrador de A2 | **Examen final A2:** relato oral de un viaje + correo de 80–100 palabras | pendiente |
+| 8 | Review & Project | Repaso integrador de A2 | **Examen final A2:** relato oral de un viaje + correo de 80–100 palabras | ✅ contenido (PR de la Unidad 8; incluye too / enough y pronombres posesivos); audio pendiente |
 
 Notas
 - Cada unidad mantiene su cuestionario (≥10 preguntas) y las mismas zonas de audio que A1; `npm run audio:check -- --strict` cubre A2 (US y UK, solo ElevenLabs).
