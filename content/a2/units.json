@@ -6652,7 +6652,7 @@
        "opts": [
         "Jugar fútbol",
         "Ver series",
-        "Bailar"
+        "Bailar en una fiesta"
        ],
        "correct": 1,
        "why": "Dice: «The most popular hobby was watching series.»"
@@ -6682,7 +6682,7 @@
        "opts": [
         "Saltar en bungee",
         "Ir a un concierto",
-        "Acampar"
+        "Acampar en la montaña"
        ],
        "correct": 0,
        "why": "Dice: «he has tried bungee jumping three times!»"
@@ -7078,7 +7078,7 @@
      },
      {
       "en": "Won't",
-      "es": "no (en futuro) | will not",
+      "es": "no (en futuro; will not)",
       "say": "uóunt"
      }
     ],

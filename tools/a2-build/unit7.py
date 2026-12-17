@@ -27,7 +27,7 @@ UNIT7 = {
    {"en": "Reply", "es": "responder | respuesta", "say": "riplái"},
    {"en": "Accept", "es": "aceptar", "say": "aksépt"},
    {"en": "Will", "es": "auxiliar de futuro", "say": "uíl"},
-   {"en": "Won't", "es": "no (en futuro) | will not", "say": "uóunt"}
+   {"en": "Won't", "es": "no (en futuro; will not)", "say": "uóunt"}
   ],
   "cardWords": ["Invite", "Invitation", "Party", "Birthday", "Wedding", "Graduation", "Guest", "Celebrate", "Promise", "Maybe", "Tonight", "Reply"],
   "explanation": [

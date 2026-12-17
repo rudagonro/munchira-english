@@ -1,5 +1,6 @@
 import cycle from '../../content/cycles/A1.json' with { type: 'json' }
 import bank from '../../content/a1/card-bank.json' with { type: 'json' }
+import a2Course from '../../content/a2/units.json' with { type: 'json' }
 import { isEnglishText } from './speechText.js'
 
 // Significados en español del curso (banco de tarjetas y vocabulario de A1): una opción que sea uno de ellos
@@ -16,7 +17,7 @@ const addAll = (set, text) => String(text ?? '').split(/\s*[/,;]\s*/).forEach(pa
 const stripParens = text => String(text ?? '').replace(/\([^)]*\)/g, ' ')
 const learn = (en, es) => { addAll(english, en); addAll(spanish, stripParens(es)); words(en).forEach(w => englishWords.add(w)); words(stripParens(es)).forEach(w => spanishWords.add(w)) }
 for (const set of bank.sets) for (const card of set.cards) learn(card.en, card.es)
-for (const module of cycle.modules) for (const item of [...(module.practice?.vocab ?? []), ...(module.practice?.extraVocab ?? [])]) learn(item.en, item.es)
+for (const module of [...cycle.modules, ...(a2Course.modules ?? [])]) for (const item of [...(module.practice?.vocab ?? []), ...(module.practice?.extraVocab ?? [])]) learn(item.en, item.es)
 // Glosas entre paréntesis en oraciones en inglés («She is ___ and kind. (inteligente)»):
 // no están en el banco, pero son español y no deben llevar bocinas. No se toman lemas
 // en inglés del hueco («work», «sleep») ni definiciones en inglés («mother's brother»).
