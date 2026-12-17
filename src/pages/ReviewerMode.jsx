@@ -92,7 +92,7 @@ export default function ReviewerMode() {
 
       <section className="rv-section" aria-labelledby="rv-a2">
         <h2 id="rv-a2">Curso A2: vista previa (piloto)</h2>
-        <p className="au-help">Unidad 0 «{A2_UNITS[0].title}» (obligatoria) y Unidad 1. Solo el personal las ve: los alumnos A2 siguen en lista de espera.</p>
+        <p className="au-help">Unidad 0 «{A2_UNITS[0].title}» (obligatoria) y Unidades 1 a {A2_UNITS[A2_UNITS.length - 1].number}. Solo el personal las ve: los alumnos A2 siguen en lista de espera.</p>
         <ul className="rv-units">
           {A2_UNITS.map((unit) => (
             <li key={`a2-${unit.number}`}>
