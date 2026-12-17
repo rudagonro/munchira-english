@@ -107,7 +107,7 @@ UNIT8 = {
   "translations": [
    {"es": "Estaba lloviendo cuando llegamos.", "en": "It was raining when we arrived. | When we arrived, it was raining. | It was raining when we got there. | When we got there, it was raining."},
    {"es": "El hotel era demasiado caro.", "en": "The hotel was too expensive."},
-   {"es": "La habitación no era lo bastante grande.", "en": "The room wasn't big enough. | The room was not big enough."},
+   {"es": "La habitación no era lo bastante grande.", "en": "The room wasn't big enough. | The room was not big enough. | The room wasn't large enough. | The room was not large enough."},
    {"es": "¿Alguna vez has estado en Perú?", "en": "Have you ever been to Peru?"},
    {"es": "Te mando las fotos mañana.", "en": "I'll send you the photos tomorrow. | I will send you the photos tomorrow. | Tomorrow I'll send you the photos. | Tomorrow I will send you the photos. | I'll send the photos to you tomorrow. | I will send the photos to you tomorrow."}
   ],

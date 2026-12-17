@@ -6580,7 +6580,7 @@
      {
       "type": "fill",
       "sentence": "Please drive ___. The road is dangerous.",
-      "answer": "slowly|carefully",
+      "answer": "slowly|carefully|safely",
       "hint": "Un adverbio terminado en -ly."
      },
      {
@@ -6628,7 +6628,7 @@
      },
      {
       "es": "Nunca he probado el sushi.",
-      "en": "I've never tried sushi. | I have never tried sushi. | I've never eaten sushi. | I have never eaten sushi."
+      "en": "I've never tried sushi. | I have never tried sushi. | I've never eaten sushi. | I have never eaten sushi. | I've never tasted sushi. | I have never tasted sushi."
      },
      {
       "es": "Ella canta muy bien.",
@@ -6870,7 +6870,7 @@
     {
      "question": "My sister is the ___ person in our family.",
      "options": [
-      "tall",
+      "more tall",
       "taller",
       "tallest",
       "most tall"
@@ -7573,7 +7573,7 @@
      },
      {
       "es": "¿Vienes a la fiesta esta noche?",
-      "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight?"
+      "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight? | Are you coming to the party this evening? | Will you come to the party this evening? | Are you going to come to the party this evening?"
      },
      {
       "es": "No te preocupes, no le voy a contar a nadie.",
@@ -8531,7 +8531,7 @@
      },
      {
       "es": "La habitación no era lo bastante grande.",
-      "en": "The room wasn't big enough. | The room was not big enough."
+      "en": "The room wasn't big enough. | The room was not big enough. | The room wasn't large enough. | The room was not large enough."
      },
      {
       "es": "¿Alguna vez has estado en Perú?",

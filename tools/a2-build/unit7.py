@@ -105,7 +105,7 @@ UNIT7 = {
    {"es": "Te llamo esta noche.", "en": "I'll call you tonight. | I will call you tonight. | Tonight I'll call you. | Tonight I will call you."},
    {"es": "Creo que va a llover.", "en": "I think it will rain. | I think it's going to rain. | I think it is going to rain."},
    {"es": "Vamos a celebrar mi cumpleaños el sábado.", "en": "We're going to celebrate my birthday on Saturday. | We are going to celebrate my birthday on Saturday. | We're celebrating my birthday on Saturday. | We are celebrating my birthday on Saturday."},
-   {"es": "¿Vienes a la fiesta esta noche?", "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight?"},
+   {"es": "¿Vienes a la fiesta esta noche?", "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight? | Are you coming to the party this evening? | Will you come to the party this evening? | Are you going to come to the party this evening?"},
    {"es": "No te preocupes, no le voy a contar a nadie.", "en": "Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I will not tell anyone. | Don't worry, I am not going to tell anyone. | Don't worry, I won't tell anybody. | Don't worry, I'm not going to tell anybody. | Don't worry, I will not tell anybody. | Don't worry, I am not going to tell anybody."}
   ],
   "dictation": ["I'll call you tonight.", "I think it will rain tomorrow.", "We're going to visit our grandparents.", "I'm meeting my boss at nine.", "Can you send me the invitation?"],
