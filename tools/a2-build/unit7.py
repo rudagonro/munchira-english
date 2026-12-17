@@ -153,7 +153,7 @@ UNIT7 = {
   {"question": "The phone is ringing. ___ answer it.", "options": ["I'll", "I'm going", "I", "I'm"], "correct_idx": 0, "why": "Lo decides en el momento: I'll."},
   {"question": "I promise I ___ be late again.", "options": ["won't", "don't", "am not", "willn't"], "correct_idx": 0, "why": "Una promesa en negativo: won't."},
   {"question": "I think the match ___ very exciting.", "options": ["will be", "is being", "be", "will"], "correct_idx": 0, "why": "Una opinión sobre el futuro: will + verbo base."},
-  {"question": "We ___ to visit Cartagena in July. We bought the tickets yesterday.", "options": ["will", "are going", "go", "is going"], "correct_idx": 1, "why": "Un plan ya decidido: are going to."},
+  {"question": "We ___ to visit Cartagena in July. We bought the tickets yesterday.", "options": ["will", "are going", "go", "is going"], "correct_idx": 1, "why": "Un plan ya decidido: «are going to»."},
   {"question": "Look at the sky! It ___ rain.", "options": ["is going to", "will to", "going", "is go to"], "correct_idx": 0, "why": "Lo ves venir: is going to."},
   {"question": "What ___ you doing tomorrow evening?", "options": ["are", "do", "will", "is"], "correct_idx": 0, "why": "Pregunta por planes con el presente continuo: are you doing."},
   {"question": "I'm ___ the dentist on Monday at nine.", "options": ["seeing", "see", "sees", "seen"], "correct_idx": 0, "why": "Una cita con hora: am + verbo con -ing."},
