@@ -98,7 +98,7 @@ UNIT8 = {
    {"type": "fill", "sentence": "What ___ you doing when the bus stopped?", "answer": "were", "hint": "Pasado continuo con you."},
    {"type": "fill", "sentence": "Did you ___ any souvenirs?", "answer": "buy|get", "hint": "Comprar, en forma base."},
    {"type": "fill", "sentence": "I've ___ been to the Amazon. I want to go!", "answer": "never", "hint": "La palabra de «nunca»."},
-   {"type": "fill", "sentence": "Cartagena is hotter ___ Bogotá.", "answer": "than", "hint": "La palabra que compara."},
+   {"type": "fill", "sentence": "Cartagena is hotter ___ Tunja.", "answer": "than", "hint": "La palabra que compara."},
    {"type": "fill", "sentence": "We didn't have ___ money for a taxi, so we walked.", "answer": "enough", "hint": "La palabra de «suficiente»."},
    {"type": "fill", "sentence": "This suitcase isn't mine. It's ___.", "answer": "hers|his|yours|theirs|ours", "hint": "Un pronombre posesivo, por ejemplo el de she."},
    {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["best", "the", "was", "It", "trip", "ever"], "answer": "It was the best trip ever", "hint": "It was + the + superlativo."},
