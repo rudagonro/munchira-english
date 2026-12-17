@@ -1,4 +1,4 @@
-// Curso A2 por unidades (piloto: Unidad 0 «Punto de partida» y Unidades 1 a 5), sobre la plantilla de A1.
+// Curso A2 por unidades (Unidad 0 «Punto de partida» y Unidades 1 a 8), sobre la plantilla de A1.
 // Mientras A2 no esté en OPEN_LEVELS solo lo abre el personal en /revisor/A2/unidad/:n; los alumnos A2
 // siguen en la lista de espera. content/cycles/A2.json (módulos antiguos de la base) no se toca.
 import course from '../../../content/a2/units.json' with { type: 'json' }
