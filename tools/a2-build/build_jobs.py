@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """A2 jobs from audio:check JSON (only A2 areas). Voices: nova → Sarah/Lily (1 word, 0.75) or Jessica/Alice
 (0.8 ≤5 words, 0.9 longer); onyx → Brian/Daniel. Never VALF or Teddy; no child voices needed in A2 pilot."""
+import os
 import json, re, sys
 from pathlib import Path
-sys.path.insert(0, '/workspace/munchira-notes/a1-gaps-state')
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tts_text import tts_text
-ST = Path('/workspace/munchira-notes/a2-build')
+ST = Path(os.environ.get('A2_STATE_DIR', Path(__file__).resolve().parent / 'state'))
+ROOT = Path(__file__).resolve().parents[2]; TOOLS = Path(__file__).resolve().parent
 VOICES = {'sarah': 'EXAVITQu4vr4xnSDxMaL', 'lily': 'pFZP5JQG7iQjIQuC4Bku', 'jessica': 'cgSgspJ2msm6clMCkdW9',
           'alice': 'Xb7hH8MSUJpSbSDYk0k2', 'brian': 'nPczCjzI2devNBz1zQrb', 'daniel': 'onwK4e9ZLuTAKqWW03F9'}
 miss = json.loads((ST / 'missing.json').read_text())['missing']
