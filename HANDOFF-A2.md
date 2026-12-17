@@ -1,6 +1,6 @@
 # HANDOFF A2 · Munchira English (para Claude Code)
 
-Estado al 4 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos; rama rebasada sobre main (#72–#78). Esta guía permite seguir en la misma línea.
+Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos (en main desde #68); Unidad 3 con contenido y sin audio todavía (rama `a2-unidad-3-shopping`). Esta guía permite seguir en la misma línea.
 
 ## 1. Temario A2 aprobado (Rubén, t193u)
 
@@ -9,7 +9,7 @@ Estado al 4 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y au
 | 0 | Punto de partida (obligatoria) | Repaso A1 + can/can't (habilidad), this/that/these/those, ropa | Perfil + cuestionario de entrada (14 preguntas, 70%) | ✅ contenido |
 | 1 | Last weekend | Pasado simple (was/were, -ed, irregulares, didn't/Did…?) | Relato de fin de semana | ✅ contenido |
 | 2 | A trip | Going to (planes), transporte (by bus, on foot, take a taxi), How long / How much | Plan de viaje | ✅ contenido |
-| 3 | Shopping & services | Contables/incontables, some/any, how much/many, comparativos | Diálogo de compra | ❌ pendiente |
+| 3 | Shopping & services | Contables/incontables, some/any, how much/many, comparativos (+ I'd like para pedir) | Diálogo de compra | ✅ contenido · audio pendiente (138 textos, 276 MP3) |
 | 4 | Health | Should/shouldn't, have to/don't have to, imperativos | Consejos de salud | ❌ pendiente |
 | 5 | Work and study | Presente continuo vs simple, can/could (habilidad) | Día de trabajo/estudio | ❌ pendiente |
 | 6 | Free time & experiences | Superlativos, like + -ing, intro presente perfecto (Have you ever / I've never) | Encuesta | ❌ pendiente |
@@ -29,7 +29,7 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 ## 3. Qué falta exactamente
 
 1. Audio de las unidades 0–2: ✅ completo (lint, test, build, content:validate y audio:check --strict pasan).
-2. Unidades 3–8 (contenido + audio + tests).
+2. Unidad 3: generar su audio US/UK (138 textos, 276 MP3; `npm run audio:check -- --strict` falla hasta entonces). Unidades 4–8 (contenido + audio + tests).
 3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`), Repaso A2, examen final A2.
 4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.

@@ -7,7 +7,7 @@ Aprobado por Rubén el 28 nov 2026 (revisión t193u). Base: temario del propieta
 | 0 | Punto de partida *(obligatoria)* | Repaso de A1 (to be, presente simple, Wh- + do/does, there is/are, frecuencia y gustos) **más lo que A1 no cubre:** can / can't (habilidad), this / that / these / those, vocabulario de ropa | Perfil personal + **cuestionario de entrada** (14 preguntas; 70% abre la Unidad 1) | ✅ hecha |
 | 1 | Last weekend | Pasado simple: was / were, regulares (-ed y sus 3 sonidos) e irregulares, didn't / Did…? / Wh- + did | Relato de un fin de semana | ✅ hecha |
 | 2 | A trip | Going to para planes · transporte (by bus, on foot, take a taxi) · preguntas con How long / How much | Plan de viaje | ✅ hecha |
-| 3 | Shopping & services | Contables e incontables · some / any · how much / how many · comparativos | Diálogo de compra | pendiente |
+| 3 | Shopping & services | Contables e incontables · some / any · how much / how many · comparativos | Diálogo de compra | ✅ contenido (PR de la Unidad 3; incluye I'd like para pedir); audio pendiente |
 | 4 | Health | Should / shouldn't · have to / don't have to · imperativos | Consejos de salud | pendiente |
 | 5 | Work and study | Presente continuo vs presente simple · can / could (habilidad presente y pasada) | Descripción de un día de trabajo o estudio | pendiente |
 | 6 | Free time & experiences | Superlativos · like + -ing · introducción al presente perfecto: Have you ever…? / I've never… | Encuesta de tiempo libre y experiencias | pendiente |
