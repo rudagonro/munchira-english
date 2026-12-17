@@ -103,7 +103,7 @@ UNIT3 = {
    {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["many", "How", "eggs", "do", "need", "you"], "answer": "How many eggs do you need", "hint": "Empieza por la pregunta de cantidad y termina con el verbo."}
   ],
   "translations": [
-   {"es": "Necesitamos arroz y huevos.", "en": "We need some rice and some eggs. | We need some rice and eggs. | We need rice and eggs."},
+   {"es": "Necesitamos arroz y huevos.", "en": "We need some rice and some eggs. | We need some rice and eggs. | We need rice and some eggs. | We need rice and eggs."},
    {"es": "No hay leche.", "en": "There isn't any milk. | There is no milk. | There's no milk. | There is not any milk."},
    {"es": "¿Cuántas manzanas quieres?", "en": "How many apples do you want? | How many apples would you like?"},
    {"es": "Esta chaqueta es más barata que esa.", "en": "This jacket is cheaper than that one. | This jacket is cheaper than that jacket."},
@@ -155,9 +155,9 @@ UNIT3 = {
  "quiz": [
   {"question": "We need ___ tomatoes for the salad.", "options": ["some", "any", "a", "much"], "correct_idx": 0, "why": "Afirmativa con un plural contable: some."},
   {"question": "Sorry, we don't have ___ bread today.", "options": ["some", "any", "a", "many"], "correct_idx": 1, "why": "En una frase negativa se usa any."},
-  {"question": "Are there ___ bananas in the kitchen?", "options": ["some", "a", "any", "much"], "correct_idx": 2, "why": "Pregunta: any."},
+  {"question": "Are there ___ bananas in the kitchen?", "options": ["one", "a", "any", "much"], "correct_idx": 2, "why": "Pregunta con plural contable: any. Con bananas no van one, a ni much."},
   {"question": "___ eggs do you need?", "options": ["How much", "How many", "How long", "How often"], "correct_idx": 1, "why": "Eggs es un plural contable: How many."},
-  {"question": "___ sugar do you want in your coffee?", "options": ["How many", "How much", "How long", "Which"], "correct_idx": 1, "why": "Sugar es incontable: How much."},
+  {"question": "___ sugar do you want in your coffee?", "options": ["How many", "How much", "How long", "How often"], "correct_idx": 1, "why": "Sugar es incontable: How much."},
   {"question": "The supermarket is ___ than the shop on the corner.", "options": ["big", "more big", "bigger", "biggest"], "correct_idx": 2, "why": "Big es corto: bigger than, con la g doble."},
   {"question": "This phone is ___ than that one.", "options": ["expensiver", "more expensive", "most expensive", "expensive"], "correct_idx": 1, "why": "Expensive es largo: more expensive than."},
   {"question": "My new job is ___ than my old job. I love it.", "options": ["better", "gooder", "more good", "best"], "correct_idx": 0, "why": "El comparativo de good es better."},
