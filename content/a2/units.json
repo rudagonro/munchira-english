@@ -5376,15 +5376,15 @@
       ],
       "apply": {
        "words": [
-        "am",
-        "I",
-        "working",
-        "from",
-        "home",
-        "today"
+        "is",
+        "she",
+        "studying",
+        "for",
+        "her",
+        "exam"
        ],
-       "answer": "I am working from home today.",
-       "es": "Hoy estoy trabajando desde la casa."
+       "answer": "She is studying for her exam.",
+       "es": "Ella está estudiando para su examen."
       },
       "mistake": {
        "wrong": "I am work every day.",
@@ -5435,15 +5435,14 @@
       ],
       "apply": {
        "words": [
-        "was",
-        "I",
-        "studying",
-        "when",
-        "you",
-        "called"
+        "were",
+        "we",
+        "watching",
+        "a",
+        "movie"
        ],
-       "answer": "I was studying when you called.",
-       "es": "Estaba estudiando cuando llamaste."
+       "answer": "We were watching a movie.",
+       "es": "Estábamos viendo una película."
       },
       "mistake": {
        "wrong": "I was study at eight.",
@@ -5637,7 +5636,7 @@
      },
      {
       "type": "order",
-      "instruction": "Ordena las palabras para formar la frase.",
+      "instruction": "Ordena las palabras para formar la frase. Termina con today.",
       "words": [
        "working",
        "I",
@@ -5651,7 +5650,7 @@
      },
      {
       "type": "order",
-      "instruction": "Ordena las palabras para formar la pregunta.",
+      "instruction": "Ordena las palabras para formar la pregunta. Termina con yesterday.",
       "words": [
        "were",
        "What",
@@ -5672,11 +5671,11 @@
      },
      {
       "es": "Normalmente estudio por la noche.",
-      "en": "I usually study at night. | I normally study at night. | Usually I study at night. | I usually study in the evening."
+      "en": "I usually study at night. | I normally study at night. | Usually I study at night. | Normally I study at night. | I usually study in the evening. | I normally study in the evening. | Usually I study in the evening. | Normally I study in the evening."
      },
      {
       "es": "Estaba estudiando cuando llamaste.",
-      "en": "I was studying when you called."
+      "en": "I was studying when you called. | I was studying when you rang. | When you called, I was studying. | When you rang, I was studying."
      },
      {
       "es": "No pude terminar el proyecto.",

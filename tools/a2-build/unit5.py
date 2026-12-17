@@ -68,13 +68,13 @@ UNIT5 = {
     "steps": ["¿Es una rutina o algo que pasa ahora?", "Rutina (every day, usually, on Mondays): presente simple.", "Ahora o estos días (now, at the moment, today, this week): am, is o are + verbo-ing.", "Si el verbo es like, want, need, know o understand, usa presente simple."],
     "forms": [{"label": "Rutina", "en": "I usually work in the office.", "es": "Normalmente trabajo en la oficina."}, {"label": "Ahora", "en": "Today I'm working from home.", "es": "Hoy estoy trabajando desde la casa."}, {"label": "Pregunta", "en": "What are you doing right now?", "es": "¿Qué estás haciendo ahora mismo?"}],
     "examples": [{"en": "She teaches English, but this week she's taking a course.", "es": "Ella enseña inglés, pero esta semana está haciendo un curso."}, {"en": "We don't usually have meetings on Friday.", "es": "Normalmente no tenemos reuniones los viernes."}, {"en": "Is he studying for his exam at the moment?", "es": "¿Está estudiando para su examen en este momento?"}],
-    "apply": {"words": ["am", "I", "working", "from", "home", "today"], "answer": "I am working from home today.", "es": "Hoy estoy trabajando desde la casa."},
+    "apply": {"words": ["is", "she", "studying", "for", "her", "exam"], "answer": "She is studying for her exam.", "es": "Ella está estudiando para su examen."},
     "mistake": {"wrong": "I am work every day.", "right": "I work every day.", "why": "Una rutina va en presente simple, sin am ni -ing."}},
    {"title": "Pasado continuo con when y while", "rule": "El pasado continuo cuenta una acción que estaba en progreso en un momento del pasado. Se forma con was o were y el verbo con -ing. Con when nombras la acción corta que la interrumpió, en pasado simple. Con while unes dos acciones que pasaban al mismo tiempo.", "form": "Sujeto + was / were + verbo-ing  ·  … when + pasado simple  ·  … while + was / were + verbo-ing",
     "steps": ["Usa was con I, he, she e it, y were con you, we y they.", "Añade el verbo con -ing: was working, were studying.", "La acción corta que interrumpe va en pasado simple después de when: when my boss called.", "Dos acciones largas a la vez se unen con while."],
     "forms": [{"label": "Afirmativa", "en": "I was working at nine o'clock.", "es": "Estaba trabajando a las nueve."}, {"label": "Negativa", "en": "We weren't studying when the teacher arrived.", "es": "No estábamos estudiando cuando llegó el profesor."}, {"label": "Pregunta", "en": "What were you doing at eight last night?", "es": "¿Qué estabas haciendo anoche a las ocho?"}],
     "examples": [{"en": "I was writing an email when the computer stopped.", "es": "Estaba escribiendo un correo cuando el computador se apagó."}, {"en": "She was studying while her brother was watching TV.", "es": "Ella estaba estudiando mientras su hermano veía televisión."}, {"en": "Were they working at the office yesterday afternoon?", "es": "¿Estaban trabajando en la oficina ayer por la tarde?"}],
-    "apply": {"words": ["was", "I", "studying", "when", "you", "called"], "answer": "I was studying when you called.", "es": "Estaba estudiando cuando llamaste."},
+    "apply": {"words": ["were", "we", "watching", "a", "movie"], "answer": "We were watching a movie.", "es": "Estábamos viendo una película."},
     "mistake": {"wrong": "I was study at eight.", "right": "I was studying at eight.", "why": "En el pasado continuo el verbo lleva -ing."}},
    {"title": "Can y could para habilidades", "rule": "Can dice lo que sabes o puedes hacer ahora. Could es el pasado: lo que sabías o podías hacer antes. Los negativos son can't y couldn't. Después va el verbo en forma base, sin to.", "form": "Sujeto + can / can't + verbo base (ahora)  ·  Sujeto + could / couldn't + verbo base (antes)",
     "steps": ["¿Hablas de ahora o del pasado?", "Ahora: can o can't.", "Pasado: could o couldn't.", "Sigue con el verbo en forma base: could speak, couldn't drive."],
@@ -98,13 +98,13 @@ UNIT5 = {
    {"type": "fill", "sentence": "I ___ swim when I was a child, but now I can.", "answer": "couldn't|could not", "hint": "Habilidad que no tenías en el pasado."},
    {"type": "fill", "sentence": "He ___ work on Saturdays. He rests at home.", "answer": "doesn't|does not", "hint": "Una rutina en negativo con he."},
    {"type": "fill", "sentence": "Are you ___ for the exam right now?", "answer": "studying", "hint": "El verbo study con -ing."},
-   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["working", "I", "am", "home", "from", "today"], "answer": "I am working from home today", "hint": "Sujeto, am y el verbo con -ing."},
-   {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["were", "What", "doing", "you", "at", "nine", "yesterday"], "answer": "What were you doing at nine yesterday", "hint": "What + were + sujeto + verbo con -ing."}
+   {"type": "order", "instruction": "Ordena las palabras para formar la frase. Termina con today.", "words": ["working", "I", "am", "home", "from", "today"], "answer": "I am working from home today", "hint": "Sujeto, am y el verbo con -ing."},
+   {"type": "order", "instruction": "Ordena las palabras para formar la pregunta. Termina con yesterday.", "words": ["were", "What", "doing", "you", "at", "nine", "yesterday"], "answer": "What were you doing at nine yesterday", "hint": "What + were + sujeto + verbo con -ing."}
   ],
   "translations": [
    {"es": "Hoy estoy trabajando desde la casa.", "en": "Today I'm working from home. | Today I am working from home. | I'm working from home today. | I am working from home today."},
-   {"es": "Normalmente estudio por la noche.", "en": "I usually study at night. | I normally study at night. | Usually I study at night. | I usually study in the evening."},
-   {"es": "Estaba estudiando cuando llamaste.", "en": "I was studying when you called."},
+   {"es": "Normalmente estudio por la noche.", "en": "I usually study at night. | I normally study at night. | Usually I study at night. | Normally I study at night. | I usually study in the evening. | I normally study in the evening. | Usually I study in the evening. | Normally I study in the evening."},
+   {"es": "Estaba estudiando cuando llamaste.", "en": "I was studying when you called. | I was studying when you rang. | When you called, I was studying. | When you rang, I was studying."},
    {"es": "No pude terminar el proyecto.", "en": "I couldn't finish the project. | I could not finish the project. | I wasn't able to finish the project. | I was not able to finish the project."},
    {"es": "¿Qué estabas haciendo a las ocho?", "en": "What were you doing at eight? | What were you doing at eight o'clock? | What were you doing at 8?"}
   ],
