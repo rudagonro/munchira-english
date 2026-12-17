@@ -40,6 +40,7 @@
   "a2-04538c17-us": "/audio/a2/04538c17-us.mp3",
   "a2-04d33a22-us": "/audio/a2/04d33a22-us.mp3",
   "a2-04fef633-gb": "/audio/a2/04fef633-gb.mp3",
+  "a2-04fef633-us": "/audio/a2/04fef633-us.mp3",
   "a2-05294aea-gb": "/audio/a2/05294aea-gb.mp3",
   "a2-0550f91c-gb": "/audio/a2/0550f91c-gb.mp3",
   "a2-059d1223-gb": "/audio/a2/059d1223-gb.mp3",
@@ -65,6 +66,7 @@
   "a2-08240b9b-gb": "/audio/a2/08240b9b-gb.mp3",
   "a2-08240b9b-us": "/audio/a2/08240b9b-us.mp3",
   "a2-08492425-gb": "/audio/a2/08492425-gb.mp3",
+  "a2-08492425-us": "/audio/a2/08492425-us.mp3",
   "a2-084a0a2d-us": "/audio/a2/084a0a2d-us.mp3",
   "a2-0855387f-us": "/audio/a2/0855387f-us.mp3",
   "a2-0871c5a4-gb": "/audio/a2/0871c5a4-gb.mp3",
@@ -89,6 +91,7 @@
   "a2-0ac91d6c-gb": "/audio/a2/0ac91d6c-gb.mp3",
   "a2-0ac91d6c-us": "/audio/a2/0ac91d6c-us.mp3",
   "a2-0ad2fdae-gb": "/audio/a2/0ad2fdae-gb.mp3",
+  "a2-0ad2fdae-us": "/audio/a2/0ad2fdae-us.mp3",
   "a2-0af9de76-gb": "/audio/a2/0af9de76-gb.mp3",
   "a2-0b660ffe-gb": "/audio/a2/0b660ffe-gb.mp3",
   "a2-0b660ffe-us": "/audio/a2/0b660ffe-us.mp3",
@@ -152,9 +155,11 @@
   "a2-147a4e08-us": "/audio/a2/147a4e08-us.mp3",
   "a2-14aa380b-gb": "/audio/a2/14aa380b-gb.mp3",
   "a2-153ac0aa-gb": "/audio/a2/153ac0aa-gb.mp3",
+  "a2-153ac0aa-us": "/audio/a2/153ac0aa-us.mp3",
   "a2-15743f91-us": "/audio/a2/15743f91-us.mp3",
   "a2-1596056b-gb": "/audio/a2/1596056b-gb.mp3",
   "a2-15bb8525-gb": "/audio/a2/15bb8525-gb.mp3",
+  "a2-15bb8525-us": "/audio/a2/15bb8525-us.mp3",
   "a2-164375b1-gb": "/audio/a2/164375b1-gb.mp3",
   "a2-16517cf2-us": "/audio/a2/16517cf2-us.mp3",
   "a2-1686da47-gb": "/audio/a2/1686da47-gb.mp3",
@@ -186,6 +191,7 @@
   "a2-1a8066bc-gb": "/audio/a2/1a8066bc-gb.mp3",
   "a2-1a8066bc-us": "/audio/a2/1a8066bc-us.mp3",
   "a2-1aacd251-gb": "/audio/a2/1aacd251-gb.mp3",
+  "a2-1aacd251-us": "/audio/a2/1aacd251-us.mp3",
   "a2-1ac2693d-gb": "/audio/a2/1ac2693d-gb.mp3",
   "a2-1ac2693d-us": "/audio/a2/1ac2693d-us.mp3",
   "a2-1aeb3086-gb": "/audio/a2/1aeb3086-gb.mp3",
@@ -207,6 +213,7 @@
   "a2-1bf4dae6-gb": "/audio/a2/1bf4dae6-gb.mp3",
   "a2-1bf4dae6-us": "/audio/a2/1bf4dae6-us.mp3",
   "a2-1bf9cab4-gb": "/audio/a2/1bf9cab4-gb.mp3",
+  "a2-1bf9cab4-us": "/audio/a2/1bf9cab4-us.mp3",
   "a2-1c618417-us": "/audio/a2/1c618417-us.mp3",
   "a2-1cb4e76c-gb": "/audio/a2/1cb4e76c-gb.mp3",
   "a2-1cb5bd85-gb": "/audio/a2/1cb5bd85-gb.mp3",
@@ -289,6 +296,7 @@
   "a2-25104a7d-us": "/audio/a2/25104a7d-us.mp3",
   "a2-2524e8b5-us": "/audio/a2/2524e8b5-us.mp3",
   "a2-25559433-gb": "/audio/a2/25559433-gb.mp3",
+  "a2-25559433-us": "/audio/a2/25559433-us.mp3",
   "a2-258516fe-gb": "/audio/a2/258516fe-gb.mp3",
   "a2-258516fe-us": "/audio/a2/258516fe-us.mp3",
   "a2-2635ea3b-us": "/audio/a2/2635ea3b-us.mp3",
@@ -326,6 +334,7 @@
   "a2-2c0ca3d4-gb": "/audio/a2/2c0ca3d4-gb.mp3",
   "a2-2c29f04d-us": "/audio/a2/2c29f04d-us.mp3",
   "a2-2c82173f-gb": "/audio/a2/2c82173f-gb.mp3",
+  "a2-2c82173f-us": "/audio/a2/2c82173f-us.mp3",
   "a2-2c9a19d1-us": "/audio/a2/2c9a19d1-us.mp3",
   "a2-2cbfad0a-gb": "/audio/a2/2cbfad0a-gb.mp3",
   "a2-2d000385-gb": "/audio/a2/2d000385-gb.mp3",
@@ -344,6 +353,7 @@
   "a2-2f551db5-gb": "/audio/a2/2f551db5-gb.mp3",
   "a2-2f5ff8e3-us": "/audio/a2/2f5ff8e3-us.mp3",
   "a2-2f6c04d1-gb": "/audio/a2/2f6c04d1-gb.mp3",
+  "a2-2f6c04d1-us": "/audio/a2/2f6c04d1-us.mp3",
   "a2-2f7e30ef-gb": "/audio/a2/2f7e30ef-gb.mp3",
   "a2-2f933df0-gb": "/audio/a2/2f933df0-gb.mp3",
   "a2-2f9937be-gb": "/audio/a2/2f9937be-gb.mp3",
@@ -412,6 +422,7 @@
   "a2-39cedf65-us": "/audio/a2/39cedf65-us.mp3",
   "a2-39f50172-gb": "/audio/a2/39f50172-gb.mp3",
   "a2-3a229a25-gb": "/audio/a2/3a229a25-gb.mp3",
+  "a2-3a229a25-us": "/audio/a2/3a229a25-us.mp3",
   "a2-3a24bd48-gb": "/audio/a2/3a24bd48-gb.mp3",
   "a2-3a4a268f-us": "/audio/a2/3a4a268f-us.mp3",
   "a2-3a772f12-gb": "/audio/a2/3a772f12-gb.mp3",
@@ -426,6 +437,7 @@
   "a2-3b7a61c7-us": "/audio/a2/3b7a61c7-us.mp3",
   "a2-3baadc0d-us": "/audio/a2/3baadc0d-us.mp3",
   "a2-3bce1163-gb": "/audio/a2/3bce1163-gb.mp3",
+  "a2-3bce1163-us": "/audio/a2/3bce1163-us.mp3",
   "a2-3bd0a4f6-gb": "/audio/a2/3bd0a4f6-gb.mp3",
   "a2-3bfebf05-gb": "/audio/a2/3bfebf05-gb.mp3",
   "a2-3bfebf05-us": "/audio/a2/3bfebf05-us.mp3",
@@ -466,6 +478,7 @@
   "a2-41589b75-gb": "/audio/a2/41589b75-gb.mp3",
   "a2-415a3de0-gb": "/audio/a2/415a3de0-gb.mp3",
   "a2-4169b8b5-gb": "/audio/a2/4169b8b5-gb.mp3",
+  "a2-4169b8b5-us": "/audio/a2/4169b8b5-us.mp3",
   "a2-41709d50-gb": "/audio/a2/41709d50-gb.mp3",
   "a2-418af74d-gb": "/audio/a2/418af74d-gb.mp3",
   "a2-418af74d-us": "/audio/a2/418af74d-us.mp3",
@@ -557,10 +570,12 @@
   "a2-4ef1b3ca-gb": "/audio/a2/4ef1b3ca-gb.mp3",
   "a2-4ef1b3ca-us": "/audio/a2/4ef1b3ca-us.mp3",
   "a2-4f0df5e2-gb": "/audio/a2/4f0df5e2-gb.mp3",
+  "a2-4f0df5e2-us": "/audio/a2/4f0df5e2-us.mp3",
   "a2-4f829ed5-gb": "/audio/a2/4f829ed5-gb.mp3",
   "a2-4f961739-gb": "/audio/a2/4f961739-gb.mp3",
   "a2-4fa01f29-gb": "/audio/a2/4fa01f29-gb.mp3",
   "a2-4fb04b43-gb": "/audio/a2/4fb04b43-gb.mp3",
+  "a2-4fb04b43-us": "/audio/a2/4fb04b43-us.mp3",
   "a2-50023a31-gb": "/audio/a2/50023a31-gb.mp3",
   "a2-50023a31-us": "/audio/a2/50023a31-us.mp3",
   "a2-50211ed4-gb": "/audio/a2/50211ed4-gb.mp3",
@@ -633,6 +648,7 @@
   "a2-59997b30-us": "/audio/a2/59997b30-us.mp3",
   "a2-59b0d680-gb": "/audio/a2/59b0d680-gb.mp3",
   "a2-59b36200-gb": "/audio/a2/59b36200-gb.mp3",
+  "a2-59b36200-us": "/audio/a2/59b36200-us.mp3",
   "a2-59f178ae-gb": "/audio/a2/59f178ae-gb.mp3",
   "a2-5a3c41c8-us": "/audio/a2/5a3c41c8-us.mp3",
   "a2-5a45cc6a-gb": "/audio/a2/5a45cc6a-gb.mp3",
@@ -647,6 +663,7 @@
   "a2-5b2a647f-us": "/audio/a2/5b2a647f-us.mp3",
   "a2-5b631d33-gb": "/audio/a2/5b631d33-gb.mp3",
   "a2-5ba4b35b-gb": "/audio/a2/5ba4b35b-gb.mp3",
+  "a2-5ba4b35b-us": "/audio/a2/5ba4b35b-us.mp3",
   "a2-5c4cf4f7-us": "/audio/a2/5c4cf4f7-us.mp3",
   "a2-5c52217e-gb": "/audio/a2/5c52217e-gb.mp3",
   "a2-5c52217e-us": "/audio/a2/5c52217e-us.mp3",
@@ -698,6 +715,7 @@
   "a2-6227e7f1-gb": "/audio/a2/6227e7f1-gb.mp3",
   "a2-6227e7f1-us": "/audio/a2/6227e7f1-us.mp3",
   "a2-623e41d4-gb": "/audio/a2/623e41d4-gb.mp3",
+  "a2-623e41d4-us": "/audio/a2/623e41d4-us.mp3",
   "a2-6272cdc8-gb": "/audio/a2/6272cdc8-gb.mp3",
   "a2-62fa7369-gb": "/audio/a2/62fa7369-gb.mp3",
   "a2-62fa7369-us": "/audio/a2/62fa7369-us.mp3",
@@ -738,6 +756,7 @@
   "a2-68343566-gb": "/audio/a2/68343566-gb.mp3",
   "a2-68343566-us": "/audio/a2/68343566-us.mp3",
   "a2-6852852c-gb": "/audio/a2/6852852c-gb.mp3",
+  "a2-6852852c-us": "/audio/a2/6852852c-us.mp3",
   "a2-6888da12-us": "/audio/a2/6888da12-us.mp3",
   "a2-68a325af-us": "/audio/a2/68a325af-us.mp3",
   "a2-68f9b97a-gb": "/audio/a2/68f9b97a-gb.mp3",
@@ -811,12 +830,14 @@
   "a2-73b433ae-gb": "/audio/a2/73b433ae-gb.mp3",
   "a2-73dea5ad-gb": "/audio/a2/73dea5ad-gb.mp3",
   "a2-73f2ced4-gb": "/audio/a2/73f2ced4-gb.mp3",
+  "a2-73f2ced4-us": "/audio/a2/73f2ced4-us.mp3",
   "a2-746e0a40-gb": "/audio/a2/746e0a40-gb.mp3",
   "a2-74e1ca29-us": "/audio/a2/74e1ca29-us.mp3",
   "a2-74f27ea7-gb": "/audio/a2/74f27ea7-gb.mp3",
   "a2-751e0ed7-gb": "/audio/a2/751e0ed7-gb.mp3",
   "a2-751e0ed7-us": "/audio/a2/751e0ed7-us.mp3",
   "a2-753f75ca-gb": "/audio/a2/753f75ca-gb.mp3",
+  "a2-753f75ca-us": "/audio/a2/753f75ca-us.mp3",
   "a2-756f7cbc-gb": "/audio/a2/756f7cbc-gb.mp3",
   "a2-756f7cbc-us": "/audio/a2/756f7cbc-us.mp3",
   "a2-757b1250-gb": "/audio/a2/757b1250-gb.mp3",
@@ -835,6 +856,7 @@
   "a2-789ca025-gb": "/audio/a2/789ca025-gb.mp3",
   "a2-78b57bc1-gb": "/audio/a2/78b57bc1-gb.mp3",
   "a2-78dd3322-gb": "/audio/a2/78dd3322-gb.mp3",
+  "a2-78dd3322-us": "/audio/a2/78dd3322-us.mp3",
   "a2-79035cdc-gb": "/audio/a2/79035cdc-gb.mp3",
   "a2-7932f0ca-gb": "/audio/a2/7932f0ca-gb.mp3",
   "a2-7932f0ca-us": "/audio/a2/7932f0ca-us.mp3",
@@ -872,6 +894,7 @@
   "a2-7cd4a4e1-gb": "/audio/a2/7cd4a4e1-gb.mp3",
   "a2-7d29f88f-us": "/audio/a2/7d29f88f-us.mp3",
   "a2-7d5ecb9c-gb": "/audio/a2/7d5ecb9c-gb.mp3",
+  "a2-7d5ecb9c-us": "/audio/a2/7d5ecb9c-us.mp3",
   "a2-7d7f64e1-gb": "/audio/a2/7d7f64e1-gb.mp3",
   "a2-7d7f64e1-us": "/audio/a2/7d7f64e1-us.mp3",
   "a2-7da481d3-gb": "/audio/a2/7da481d3-gb.mp3",
@@ -900,6 +923,7 @@
   "a2-8179e725-gb": "/audio/a2/8179e725-gb.mp3",
   "a2-818297fd-gb": "/audio/a2/818297fd-gb.mp3",
   "a2-819eefd3-gb": "/audio/a2/819eefd3-gb.mp3",
+  "a2-819eefd3-us": "/audio/a2/819eefd3-us.mp3",
   "a2-82383b03-gb": "/audio/a2/82383b03-gb.mp3",
   "a2-82eef0ad-us": "/audio/a2/82eef0ad-us.mp3",
   "a2-82f95dda-us": "/audio/a2/82f95dda-us.mp3",
@@ -909,6 +933,7 @@
   "a2-8323a97e-us": "/audio/a2/8323a97e-us.mp3",
   "a2-8339c235-gb": "/audio/a2/8339c235-gb.mp3",
   "a2-833d5def-gb": "/audio/a2/833d5def-gb.mp3",
+  "a2-833d5def-us": "/audio/a2/833d5def-us.mp3",
   "a2-836316da-gb": "/audio/a2/836316da-gb.mp3",
   "a2-838915a3-gb": "/audio/a2/838915a3-gb.mp3",
   "a2-838915a3-us": "/audio/a2/838915a3-us.mp3",
@@ -921,6 +946,7 @@
   "a2-846bb409-gb": "/audio/a2/846bb409-gb.mp3",
   "a2-84768775-gb": "/audio/a2/84768775-gb.mp3",
   "a2-84b9b6dd-gb": "/audio/a2/84b9b6dd-gb.mp3",
+  "a2-84b9b6dd-us": "/audio/a2/84b9b6dd-us.mp3",
   "a2-84efca22-gb": "/audio/a2/84efca22-gb.mp3",
   "a2-85356c10-gb": "/audio/a2/85356c10-gb.mp3",
   "a2-85356c10-us": "/audio/a2/85356c10-us.mp3",
@@ -1030,6 +1056,7 @@
   "a2-96c0d70c-gb": "/audio/a2/96c0d70c-gb.mp3",
   "a2-96e85a1b-gb": "/audio/a2/96e85a1b-gb.mp3",
   "a2-9728e76d-gb": "/audio/a2/9728e76d-gb.mp3",
+  "a2-9728e76d-us": "/audio/a2/9728e76d-us.mp3",
   "a2-9736ff6a-gb": "/audio/a2/9736ff6a-gb.mp3",
   "a2-973810f3-gb": "/audio/a2/973810f3-gb.mp3",
   "a2-97bd2fe1-gb": "/audio/a2/97bd2fe1-gb.mp3",
@@ -1083,6 +1110,7 @@
   "a2-9e6605ca-gb": "/audio/a2/9e6605ca-gb.mp3",
   "a2-9e6605ca-us": "/audio/a2/9e6605ca-us.mp3",
   "a2-9ebf5973-gb": "/audio/a2/9ebf5973-gb.mp3",
+  "a2-9ebf5973-us": "/audio/a2/9ebf5973-us.mp3",
   "a2-9ec582f5-gb": "/audio/a2/9ec582f5-gb.mp3",
   "a2-9ec582f5-us": "/audio/a2/9ec582f5-us.mp3",
   "a2-9ed7ac42-gb": "/audio/a2/9ed7ac42-gb.mp3",
@@ -1130,6 +1158,7 @@
   "a2-a3b3bba6-gb": "/audio/a2/a3b3bba6-gb.mp3",
   "a2-a41d509b-gb": "/audio/a2/a41d509b-gb.mp3",
   "a2-a42ffd8f-gb": "/audio/a2/a42ffd8f-gb.mp3",
+  "a2-a42ffd8f-us": "/audio/a2/a42ffd8f-us.mp3",
   "a2-a53818fb-gb": "/audio/a2/a53818fb-gb.mp3",
   "a2-a53818fb-us": "/audio/a2/a53818fb-us.mp3",
   "a2-a5af70a3-gb": "/audio/a2/a5af70a3-gb.mp3",
@@ -1147,6 +1176,7 @@
   "a2-a716180c-gb": "/audio/a2/a716180c-gb.mp3",
   "a2-a716180c-us": "/audio/a2/a716180c-us.mp3",
   "a2-a78bf001-gb": "/audio/a2/a78bf001-gb.mp3",
+  "a2-a78bf001-us": "/audio/a2/a78bf001-us.mp3",
   "a2-a79a4a29-gb": "/audio/a2/a79a4a29-gb.mp3",
   "a2-a79a4a29-us": "/audio/a2/a79a4a29-us.mp3",
   "a2-a7c476a3-gb": "/audio/a2/a7c476a3-gb.mp3",
@@ -1163,6 +1193,7 @@
   "a2-a95d31f5-gb": "/audio/a2/a95d31f5-gb.mp3",
   "a2-a9640a60-gb": "/audio/a2/a9640a60-gb.mp3",
   "a2-a96dcdaf-gb": "/audio/a2/a96dcdaf-gb.mp3",
+  "a2-a96dcdaf-us": "/audio/a2/a96dcdaf-us.mp3",
   "a2-a981da91-gb": "/audio/a2/a981da91-gb.mp3",
   "a2-a98cb384-gb": "/audio/a2/a98cb384-gb.mp3",
   "a2-a99a04ac-gb": "/audio/a2/a99a04ac-gb.mp3",
@@ -1175,6 +1206,7 @@
   "a2-aa7f126b-gb": "/audio/a2/aa7f126b-gb.mp3",
   "a2-ab5234b9-us": "/audio/a2/ab5234b9-us.mp3",
   "a2-abe10a93-gb": "/audio/a2/abe10a93-gb.mp3",
+  "a2-abe10a93-us": "/audio/a2/abe10a93-us.mp3",
   "a2-acc1a908-gb": "/audio/a2/acc1a908-gb.mp3",
   "a2-acc1a908-us": "/audio/a2/acc1a908-us.mp3",
   "a2-ace35645-us": "/audio/a2/ace35645-us.mp3",
@@ -1192,6 +1224,7 @@
   "a2-adf88223-gb": "/audio/a2/adf88223-gb.mp3",
   "a2-adf88223-us": "/audio/a2/adf88223-us.mp3",
   "a2-ae8b11cd-gb": "/audio/a2/ae8b11cd-gb.mp3",
+  "a2-ae8b11cd-us": "/audio/a2/ae8b11cd-us.mp3",
   "a2-ae982e5d-gb": "/audio/a2/ae982e5d-gb.mp3",
   "a2-aed3d70c-gb": "/audio/a2/aed3d70c-gb.mp3",
   "a2-aef1b436-gb": "/audio/a2/aef1b436-gb.mp3",
@@ -1211,6 +1244,7 @@
   "a2-b149d2a0-us": "/audio/a2/b149d2a0-us.mp3",
   "a2-b1559982-gb": "/audio/a2/b1559982-gb.mp3",
   "a2-b1790202-gb": "/audio/a2/b1790202-gb.mp3",
+  "a2-b1790202-us": "/audio/a2/b1790202-us.mp3",
   "a2-b2085c21-us": "/audio/a2/b2085c21-us.mp3",
   "a2-b2244ba0-gb": "/audio/a2/b2244ba0-gb.mp3",
   "a2-b22fc425-gb": "/audio/a2/b22fc425-gb.mp3",
@@ -1378,6 +1412,7 @@
   "a2-ca32d500-gb": "/audio/a2/ca32d500-gb.mp3",
   "a2-ca32d500-us": "/audio/a2/ca32d500-us.mp3",
   "a2-ca7fd73c-gb": "/audio/a2/ca7fd73c-gb.mp3",
+  "a2-ca7fd73c-us": "/audio/a2/ca7fd73c-us.mp3",
   "a2-cb18332c-gb": "/audio/a2/cb18332c-gb.mp3",
   "a2-cb18332c-us": "/audio/a2/cb18332c-us.mp3",
   "a2-cb4213a6-gb": "/audio/a2/cb4213a6-gb.mp3",
@@ -1456,6 +1491,7 @@
   "a2-d5d1daba-us": "/audio/a2/d5d1daba-us.mp3",
   "a2-d5edb5de-us": "/audio/a2/d5edb5de-us.mp3",
   "a2-d60278b0-gb": "/audio/a2/d60278b0-gb.mp3",
+  "a2-d60278b0-us": "/audio/a2/d60278b0-us.mp3",
   "a2-d6068f66-gb": "/audio/a2/d6068f66-gb.mp3",
   "a2-d60cbb18-gb": "/audio/a2/d60cbb18-gb.mp3",
   "a2-d61b4b7b-gb": "/audio/a2/d61b4b7b-gb.mp3",
@@ -1476,6 +1512,7 @@
   "a2-d7f8e7f7-gb": "/audio/a2/d7f8e7f7-gb.mp3",
   "a2-d7f8e7f7-us": "/audio/a2/d7f8e7f7-us.mp3",
   "a2-d80f4fb9-gb": "/audio/a2/d80f4fb9-gb.mp3",
+  "a2-d80f4fb9-us": "/audio/a2/d80f4fb9-us.mp3",
   "a2-d81c6355-gb": "/audio/a2/d81c6355-gb.mp3",
   "a2-d822d4ff-us": "/audio/a2/d822d4ff-us.mp3",
   "a2-d852bd28-gb": "/audio/a2/d852bd28-gb.mp3",
@@ -1483,6 +1520,7 @@
   "a2-d870b2da-gb": "/audio/a2/d870b2da-gb.mp3",
   "a2-d870b2da-us": "/audio/a2/d870b2da-us.mp3",
   "a2-d87a5cd3-gb": "/audio/a2/d87a5cd3-gb.mp3",
+  "a2-d87a5cd3-us": "/audio/a2/d87a5cd3-us.mp3",
   "a2-d8b9cf23-gb": "/audio/a2/d8b9cf23-gb.mp3",
   "a2-d8b9cf23-us": "/audio/a2/d8b9cf23-us.mp3",
   "a2-d8c6f3c9-gb": "/audio/a2/d8c6f3c9-gb.mp3",
@@ -1594,6 +1632,7 @@
   "a2-e7da0769-gb": "/audio/a2/e7da0769-gb.mp3",
   "a2-e7da0769-us": "/audio/a2/e7da0769-us.mp3",
   "a2-e81a443d-gb": "/audio/a2/e81a443d-gb.mp3",
+  "a2-e81a443d-us": "/audio/a2/e81a443d-us.mp3",
   "a2-e81fffc8-us": "/audio/a2/e81fffc8-us.mp3",
   "a2-e847ac83-gb": "/audio/a2/e847ac83-gb.mp3",
   "a2-e86bf427-gb": "/audio/a2/e86bf427-gb.mp3",
@@ -1633,6 +1672,7 @@
   "a2-eeab79c3-gb": "/audio/a2/eeab79c3-gb.mp3",
   "a2-eee4e857-gb": "/audio/a2/eee4e857-gb.mp3",
   "a2-eeefc746-gb": "/audio/a2/eeefc746-gb.mp3",
+  "a2-eeefc746-us": "/audio/a2/eeefc746-us.mp3",
   "a2-ef09ee69-gb": "/audio/a2/ef09ee69-gb.mp3",
   "a2-ef09ee69-us": "/audio/a2/ef09ee69-us.mp3",
   "a2-ef2ae077-gb": "/audio/a2/ef2ae077-gb.mp3",
@@ -2005,6 +2045,11 @@
      "a2-04fef633-gb",
      0,
      2.272653
+    ],
+    "us": [
+     "a2-04fef633-us",
+     0,
+     1.933061
     ]
    }
   },
@@ -2198,6 +2243,11 @@
      "a2-08492425-gb",
      0,
      1.253878
+    ],
+    "us": [
+     "a2-08492425-us",
+     0,
+     1.07102
     ]
    }
   },
@@ -2388,6 +2438,11 @@
    "nova": {
     "gb": [
      "a2-0ad2fdae-gb",
+     0,
+     1.149388
+    ],
+    "us": [
+     "a2-0ad2fdae-us",
      0,
      1.149388
     ]
@@ -2889,6 +2944,11 @@
      "a2-153ac0aa-gb",
      0,
      1.933061
+    ],
+    "us": [
+     "a2-153ac0aa-us",
+     0,
+     1.854694
     ]
    }
   },
@@ -2916,6 +2976,11 @@
      "a2-15bb8525-gb",
      0,
      2.690612
+    ],
+    "us": [
+     "a2-15bb8525-us",
+     0,
+     2.220408
     ]
    }
   },
@@ -3171,6 +3236,11 @@
      "a2-1aacd251-gb",
      0,
      1.906939
+    ],
+    "us": [
+     "a2-1aacd251-us",
+     0,
+     1.933061
     ]
    }
   },
@@ -3328,6 +3398,11 @@
      "a2-1bf9cab4-gb",
      0,
      1.07102
+    ],
+    "us": [
+     "a2-1bf9cab4-us",
+     0,
+     1.149388
     ]
    }
   },
@@ -3970,6 +4045,11 @@
      "a2-25559433-gb",
      0,
      1.697959
+    ],
+    "us": [
+     "a2-25559433-us",
+     0,
+     1.515102
     ]
    }
   },
@@ -4271,6 +4351,11 @@
      "a2-2c82173f-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-2c82173f-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -4421,6 +4506,11 @@
      "a2-2f6c04d1-gb",
      0,
      1.697959
+    ],
+    "us": [
+     "a2-2f6c04d1-us",
+     0,
+     1.854694
     ]
    }
   },
@@ -4969,6 +5059,11 @@
      "a2-3a229a25-gb",
      0,
      2.507755
+    ],
+    "us": [
+     "a2-3a229a25-us",
+     0,
+     2.220408
     ]
    }
   },
@@ -5083,6 +5178,11 @@
      "a2-3bce1163-gb",
      0,
      2.115918
+    ],
+    "us": [
+     "a2-3bce1163-us",
+     0,
+     2.037551
     ]
    }
   },
@@ -5393,6 +5493,11 @@
    "nova": {
     "gb": [
      "a2-4169b8b5-gb",
+     0,
+     1.48898
+    ],
+    "us": [
+     "a2-4169b8b5-us",
      0,
      1.48898
     ]
@@ -6114,6 +6219,11 @@
      "a2-4f0df5e2-gb",
      0,
      1.697959
+    ],
+    "us": [
+     "a2-4f0df5e2-us",
+     0,
+     1.515102
     ]
    }
   },
@@ -6150,6 +6260,11 @@
      "a2-4fb04b43-gb",
      0,
      2.115918
+    ],
+    "us": [
+     "a2-4fb04b43-us",
+     0,
+     2.220408
     ]
    }
   },
@@ -6722,6 +6837,11 @@
      "a2-59b36200-gb",
      0,
      1.802449
+    ],
+    "us": [
+     "a2-59b36200-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -6836,6 +6956,11 @@
      "a2-5ba4b35b-gb",
      0,
      1.201633
+    ],
+    "us": [
+     "a2-5ba4b35b-us",
+     0,
+     1.149388
     ]
    }
   },
@@ -7239,6 +7364,11 @@
      "a2-623e41d4-gb",
      0,
      1.750204
+    ],
+    "us": [
+     "a2-623e41d4-us",
+     0,
+     1.671837
     ]
    }
   },
@@ -7555,6 +7685,11 @@
      "a2-6852852c-gb",
      0,
      1.332245
+    ],
+    "us": [
+     "a2-6852852c-us",
+     0,
+     1.28
     ]
    }
   },
@@ -8140,6 +8275,11 @@
      "a2-73f2ced4-gb",
      0,
      1.802449
+    ],
+    "us": [
+     "a2-73f2ced4-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -8190,6 +8330,11 @@
      "a2-753f75ca-gb",
      0,
      1.28
+    ],
+    "us": [
+     "a2-753f75ca-us",
+     0,
+     1.332245
     ]
    }
   },
@@ -8332,6 +8477,11 @@
      "a2-78dd3322-gb",
      0,
      1.38449
+    ],
+    "us": [
+     "a2-78dd3322-us",
+     0,
+     1.253878
     ]
    }
   },
@@ -8625,6 +8775,11 @@
      "a2-7d5ecb9c-gb",
      0,
      1.619592
+    ],
+    "us": [
+     "a2-7d5ecb9c-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -8857,6 +9012,11 @@
      "a2-819eefd3-gb",
      0,
      1.48898
+    ],
+    "us": [
+     "a2-819eefd3-us",
+     0,
+     1.48898
     ]
    }
   },
@@ -8930,6 +9090,11 @@
      "a2-833d5def-gb",
      0,
      1.750204
+    ],
+    "us": [
+     "a2-833d5def-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -9030,6 +9195,11 @@
      "a2-84b9b6dd-gb",
      0,
      1.906939
+    ],
+    "us": [
+     "a2-84b9b6dd-us",
+     0,
+     2.115918
     ]
    }
   },
@@ -9907,6 +10077,11 @@
      "a2-9728e76d-gb",
      0,
      1.750204
+    ],
+    "us": [
+     "a2-9728e76d-us",
+     0,
+     1.567347
     ]
    }
   },
@@ -10340,6 +10515,11 @@
      "a2-9ebf5973-gb",
      0,
      1.933061
+    ],
+    "us": [
+     "a2-9ebf5973-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -10707,6 +10887,11 @@
      "a2-a42ffd8f-gb",
      0,
      1.854694
+    ],
+    "us": [
+     "a2-a42ffd8f-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -10840,6 +11025,11 @@
      "a2-a78bf001-gb",
      0,
      2.168163
+    ],
+    "us": [
+     "a2-a78bf001-us",
+     0,
+     1.697959
     ]
    }
   },
@@ -10964,6 +11154,11 @@
      "a2-a96dcdaf-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-a96dcdaf-us",
+     0,
+     2.089796
     ]
    }
   },
@@ -11068,6 +11263,11 @@
      "a2-abe10a93-gb",
      0,
      2.115918
+    ],
+    "us": [
+     "a2-abe10a93-us",
+     0,
+     1.854694
     ]
    }
   },
@@ -11205,6 +11405,11 @@
      "a2-ae8b11cd-gb",
      0,
      1.697959
+    ],
+    "us": [
+     "a2-ae8b11cd-us",
+     0,
+     1.671837
     ]
    }
   },
@@ -11358,6 +11563,11 @@
    "nova": {
     "gb": [
      "a2-b1790202-gb",
+     0,
+     1.802449
+    ],
+    "us": [
+     "a2-b1790202-us",
      0,
      1.802449
     ]
@@ -12687,6 +12897,11 @@
      "a2-ca7fd73c-gb",
      0,
      1.985306
+    ],
+    "us": [
+     "a2-ca7fd73c-us",
+     0,
+     1.750204
     ]
    }
   },
@@ -13289,6 +13504,11 @@
      "a2-d60278b0-gb",
      0,
      1.854694
+    ],
+    "us": [
+     "a2-d60278b0-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -13449,6 +13669,11 @@
      "a2-d80f4fb9-gb",
      0,
      2.35102
+    ],
+    "us": [
+     "a2-d80f4fb9-us",
+     0,
+     2.115918
     ]
    }
   },
@@ -13504,6 +13729,11 @@
      "a2-d87a5cd3-gb",
      0,
      1.436735
+    ],
+    "us": [
+     "a2-d87a5cd3-us",
+     0,
+     1.619592
     ]
    }
   },
@@ -14367,6 +14597,11 @@
      "a2-e81a443d-gb",
      0,
      1.515102
+    ],
+    "us": [
+     "a2-e81a443d-us",
+     0,
+     1.253878
     ]
    }
   },
@@ -14678,6 +14913,11 @@
      "a2-eeefc746-gb",
      0,
      1.933061
+    ],
+    "us": [
+     "a2-eeefc746-us",
+     0,
+     1.854694
     ]
    }
   },
@@ -15789,5 +16029,5 @@
    }
   }
  },
- "generatedAt": "2026-12-17T13:04:36-05:00"
+ "generatedAt": "2026-12-17T13:07:24-05:00"
 }
