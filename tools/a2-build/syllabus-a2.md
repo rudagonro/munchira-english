@@ -8,7 +8,7 @@ Aprobado por Rubén el 28 nov 2026 (revisión t193u). Base: temario del propieta
 | 1 | Last weekend | Pasado simple: was / were, regulares (-ed y sus 3 sonidos) e irregulares, didn't / Did…? / Wh- + did | Relato de un fin de semana | ✅ hecha |
 | 2 | A trip | Going to para planes · transporte (by bus, on foot, take a taxi) · preguntas con How long / How much | Plan de viaje | ✅ hecha |
 | 3 | Shopping & services | Contables e incontables · some / any · how much / how many · comparativos | Diálogo de compra | ✅ contenido (PR de la Unidad 3; incluye I'd like para pedir); audio pendiente |
-| 4 | Health | Should / shouldn't · have to / don't have to · imperativos | Consejos de salud | pendiente |
+| 4 | Health | Should / shouldn't · have to / don't have to · imperativos | Consejos de salud | ✅ contenido (PR de la Unidad 4; incluye mustn't frente a don't have to); audio pendiente |
 | 5 | Work and study | Presente continuo vs presente simple · can / could (habilidad presente y pasada) | Descripción de un día de trabajo o estudio | pendiente |
 | 6 | Free time & experiences | Superlativos · like + -ing · introducción al presente perfecto: Have you ever…? / I've never… | Encuesta de tiempo libre y experiencias | pendiente |
 | 7 | Future plans | Will vs going to · presente continuo para citas y arreglos | **Correo de invitación** | pendiente |
