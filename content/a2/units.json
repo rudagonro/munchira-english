@@ -4613,11 +4613,11 @@
       "q": "___ I call the doctor?",
       "opts": [
        "Should",
-       "Do",
+       "Does",
        "Am"
       ],
       "correct": 0,
-      "why": "Para pedir un consejo: Should I…?"
+      "why": "Para pedir un consejo: Should I…? Con I no van does ni am."
      },
      {
       "type": "choice",
@@ -4716,11 +4716,11 @@
      },
      {
       "es": "Tengo que tomar este remedio.",
-      "en": "I have to take this medicine."
+      "en": "I have to take this medicine. | I must take this medicine. | I need to take this medicine."
      },
      {
       "es": "No tienes que venir mañana.",
-      "en": "You don't have to come tomorrow. | You do not have to come tomorrow."
+      "en": "You don't have to come tomorrow. | You do not have to come tomorrow. | You don't need to come tomorrow. | You do not need to come tomorrow."
      },
      {
       "es": "No comas eso.",
@@ -5007,13 +5007,13 @@
     {
      "question": "___ I take this medicine with food?",
      "options": [
-      "Do",
+      "Does",
       "Have",
       "Should",
       "Am"
      ],
      "correct_idx": 2,
-     "why": "Para pedir un consejo: Should I…?"
+     "why": "Para pedir un consejo: Should I…? Con I no van does, have ni am."
     },
     {
      "question": "Elige la instrucción correcta.",

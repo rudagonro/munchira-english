@@ -89,7 +89,7 @@ UNIT4 = {
    {"type": "choice", "q": "She ___ take her medicine every morning.", "opts": ["have to", "has to", "having to"], "correct": 1, "why": "Con she se usa has to."},
    {"type": "choice", "q": "It's Saturday. I ___ go to work today.", "opts": ["don't have to", "doesn't have to", "has to"], "correct": 0, "why": "No es necesario, y con I se dice don't have to."},
    {"type": "choice", "q": "You ___ smoke in the hospital. It isn't allowed.", "opts": ["don't have to", "mustn't", "doesn't have to"], "correct": 1, "why": "Está prohibido: mustn't."},
-   {"type": "choice", "q": "___ I call the doctor?", "opts": ["Should", "Do", "Am"], "correct": 0, "why": "Para pedir un consejo: Should I…?"},
+   {"type": "choice", "q": "___ I call the doctor?", "opts": ["Should", "Does", "Am"], "correct": 0, "why": "Para pedir un consejo: Should I…? Con I no van does ni am."},
    {"type": "choice", "q": "Elige la instrucción correcta.", "opts": ["Take one pill every eight hours.", "You taking one pill every eight hours.", "To take one pill every eight hours."], "correct": 0, "why": "El imperativo es el verbo en forma base, sin sujeto."},
    {"type": "choice", "q": "___ go out. It's raining and you have a cold.", "opts": ["No", "Don't", "Not"], "correct": 1, "why": "El imperativo negativo se forma con Don't."},
    {"type": "fill", "sentence": "You should ___ more water.", "answer": "drink", "hint": "El verbo beber en forma base."},
@@ -104,8 +104,8 @@ UNIT4 = {
   "translations": [
    {"es": "Deberías descansar.", "en": "You should rest. | You should get some rest."},
    {"es": "No deberías trabajar hoy.", "en": "You shouldn't work today. | You should not work today."},
-   {"es": "Tengo que tomar este remedio.", "en": "I have to take this medicine."},
-   {"es": "No tienes que venir mañana.", "en": "You don't have to come tomorrow. | You do not have to come tomorrow."},
+   {"es": "Tengo que tomar este remedio.", "en": "I have to take this medicine. | I must take this medicine. | I need to take this medicine."},
+   {"es": "No tienes que venir mañana.", "en": "You don't have to come tomorrow. | You do not have to come tomorrow. | You don't need to come tomorrow. | You do not need to come tomorrow."},
    {"es": "No comas eso.", "en": "Don't eat that. | Do not eat that."}
   ],
   "dictation": ["You should drink more water.", "I have to see the doctor tomorrow.", "She doesn't have to go to work.", "Don't take this medicine with coffee.", "Should I stay at home?"],
@@ -157,7 +157,7 @@ UNIT4 = {
   {"question": "My mother ___ take a pill every morning.", "options": ["have to", "has to", "having to", "haves to"], "correct_idx": 1, "why": "Con my mother (she) se usa has to."},
   {"question": "Tomorrow is a holiday. We ___ go to school.", "options": ["don't have to", "doesn't have to", "mustn't", "has to"], "correct_idx": 0, "why": "No es necesario ir, y con we se dice don't have to."},
   {"question": "You ___ use your phone in the operating room. It isn't allowed.", "options": ["don't have to", "mustn't", "doesn't have to", "should"], "correct_idx": 1, "why": "Está prohibido: mustn't."},
-  {"question": "___ I take this medicine with food?", "options": ["Do", "Have", "Should", "Am"], "correct_idx": 2, "why": "Para pedir un consejo: Should I…?"},
+  {"question": "___ I take this medicine with food?", "options": ["Does", "Have", "Should", "Am"], "correct_idx": 2, "why": "Para pedir un consejo: Should I…? Con I no van does, have ni am."},
   {"question": "Elige la instrucción correcta.", "options": ["Drink a lot of water.", "You drinking a lot of water.", "To drink a lot of water.", "Drinks a lot of water."], "correct_idx": 0, "why": "El imperativo es el verbo en forma base, sin sujeto."},
   {"question": "___ touch that! It's hot.", "options": ["No", "Not", "Don't", "Doesn't"], "correct_idx": 2, "why": "El imperativo negativo se forma con Don't."},
   {"question": "Does your brother ___ to work on Saturday?", "options": ["has", "have", "having", "had"], "correct_idx": 1, "why": "Con does, el verbo vuelve a su forma base: Does he have to…?"},
