@@ -83,7 +83,7 @@ UNIT8 = {
     "steps": ["¿Es tanto que causa un problema? Usa too antes del adjetivo: too hot.", "¿Es suficiente? Pon enough después del adjetivo: warm enough.", "¿No es suficiente? Usa not + adjetivo + enough: not big enough.", "Con un sustantivo, enough va antes: enough time, enough money."],
     "forms": [{"label": "Too", "en": "This hotel is too expensive for us.", "es": "Este hotel es demasiado caro para nosotros."}, {"label": "Enough", "en": "The room is big enough for three people.", "es": "La habitación es lo bastante grande para tres personas."}, {"label": "Con sustantivo", "en": "We didn't have enough time to visit the museum.", "es": "No tuvimos suficiente tiempo para visitar el museo."}],
     "examples": [{"en": "The coffee is too hot. I can't drink it.", "es": "El café está demasiado caliente. No me lo puedo tomar."}, {"en": "Are you old enough to drive?", "es": "¿Tienes edad suficiente para manejar?"}, {"en": "The bus wasn't fast enough, so we took a taxi.", "es": "El bus no era lo bastante rápido, así que tomamos un taxi."}],
-    "apply": {"words": ["too", "is", "it", "cold", "today"], "answer": "It is too cold today.", "es": "Hoy hace demasiado frío."},
+    "apply": {"words": ["too", "is", "it", "cold"], "answer": "It is too cold.", "es": "Hace demasiado frío."},
     "mistake": {"wrong": "This bag is enough big.", "right": "This bag is big enough.", "why": "Con un adjetivo, enough va después: big enough."}}
   ],
   "guided": [
@@ -92,11 +92,11 @@ UNIT8 = {
    {"type": "choice", "q": "Next summer we ___ visit my aunt in Spain.", "opts": ["are going to", "will to", "going"], "correct": 0, "why": "Un plan ya decidido: are going to."},
    {"type": "choice", "q": "It's raining. ___ take an umbrella.", "opts": ["I'll", "I'm going", "I going"], "correct": 0, "why": "Una decisión del momento: I'll."},
    {"type": "choice", "q": "The museum was ___ crowded. We couldn't see anything.", "opts": ["too", "enough", "enough much"], "correct": 0, "why": "Tanto que causó un problema: too."},
-   {"type": "choice", "q": "Our room wasn't ___ for four people.", "opts": ["big enough", "enough big", "too big"], "correct": 0, "why": "Enough va después del adjetivo."},
+   {"type": "choice", "q": "Our room wasn't ___ for four people.", "opts": ["big enough", "enough big", "big too"], "correct": 0, "why": "Enough va después del adjetivo."},
    {"type": "choice", "q": "Is this passport ___? No, mine is in my bag.", "opts": ["yours", "your", "you"], "correct": 0, "why": "Sin sustantivo después: el pronombre posesivo yours."},
    {"type": "choice", "q": "Elige la frase correcta.", "opts": ["It was the best trip of my life.", "It was the better trip of my life.", "It was the most good trip of my life."], "correct": 0, "why": "El superlativo de good es the best."},
    {"type": "fill", "sentence": "What ___ you doing when the bus stopped?", "answer": "were", "hint": "Pasado continuo con you."},
-   {"type": "fill", "sentence": "Did you ___ any souvenirs?", "answer": "buy|get", "hint": "Comprar, en forma base."},
+   {"type": "fill", "sentence": "Did you ___ any souvenirs?", "answer": "buy|get|purchase", "hint": "Comprar, en forma base."},
    {"type": "fill", "sentence": "I've ___ been to the Amazon. I want to go!", "answer": "never", "hint": "La palabra de «nunca»."},
    {"type": "fill", "sentence": "Cartagena is hotter ___ Tunja.", "answer": "than", "hint": "La palabra que compara."},
    {"type": "fill", "sentence": "We didn't have ___ money for a taxi, so we walked.", "answer": "enough", "hint": "La palabra de «suficiente»."},
@@ -159,7 +159,7 @@ UNIT8 = {
   {"question": "Next weekend I ___ visit my grandparents. I bought the bus ticket.", "options": ["am going to", "will to", "going to", "am go to"], "correct_idx": 0, "why": "Un plan ya decidido: am going to."},
   {"question": "This is the ___ beach I know.", "options": ["beautifulest", "most beautiful", "more beautiful", "beautiful"], "correct_idx": 1, "why": "Beautiful es largo: the most beautiful."},
   {"question": "The soup is ___ hot. I can't eat it.", "options": ["too", "enough", "enough very", "too much"], "correct_idx": 0, "why": "Tanto que causa un problema: too hot."},
-  {"question": "We don't have ___ time to visit the museum.", "options": ["enough", "too", "too much", "many"], "correct_idx": 0, "why": "Con un sustantivo, enough va antes: enough time."},
+  {"question": "We don't have ___ time to visit the museum.", "options": ["enough", "too", "too many", "many"], "correct_idx": 0, "why": "Con un sustantivo, enough va antes: enough time."},
   {"question": "That isn't my umbrella. ___ is red.", "options": ["Mine", "My", "Me", "I"], "correct_idx": 0, "why": "Sin sustantivo después se usa el pronombre posesivo: Mine."},
   {"question": "Elige la frase correcta.", "options": ["The room wasn't enough big.", "The room wasn't big enough.", "The room wasn't too enough.", "The room enough wasn't big."], "correct_idx": 1, "why": "Enough va después del adjetivo: big enough."},
   {"question": "How was your trip? ___", "options": ["It was amazing! We had a great time.", "It is amazing tomorrow.", "Yes, it was.", "I'm going to have a great time."], "correct_idx": 0, "why": "La pregunta es por un viaje que ya pasó: se responde en pasado."}

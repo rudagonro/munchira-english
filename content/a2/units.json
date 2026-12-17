@@ -8354,11 +8354,10 @@
         "too",
         "is",
         "it",
-        "cold",
-        "today"
+        "cold"
        ],
-       "answer": "It is too cold today.",
-       "es": "Hoy hace demasiado frío."
+       "answer": "It is too cold.",
+       "es": "Hace demasiado frío."
       },
       "mistake": {
        "wrong": "This bag is enough big.",
@@ -8429,7 +8428,7 @@
       "opts": [
        "big enough",
        "enough big",
-       "too big"
+       "big too"
       ],
       "correct": 0,
       "why": "Enough va después del adjetivo."
@@ -8465,7 +8464,7 @@
      {
       "type": "fill",
       "sentence": "Did you ___ any souvenirs?",
-      "answer": "buy|get",
+      "answer": "buy|get|purchase",
       "hint": "Comprar, en forma base."
      },
      {
@@ -8826,7 +8825,7 @@
      "options": [
       "enough",
       "too",
-      "too much",
+      "too many",
       "many"
      ],
      "correct_idx": 0,
