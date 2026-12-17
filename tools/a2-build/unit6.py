@@ -97,7 +97,7 @@ UNIT6 = {
    {"type": "fill", "sentence": "Has she ___ seen the sea?", "answer": "ever", "hint": "La palabra de «alguna vez»."},
    {"type": "fill", "sentence": "We have ___ been camping. We want to try it!", "answer": "never", "hint": "La palabra de «nunca»."},
    {"type": "fill", "sentence": "I have ___ to Cartagena twice.", "answer": "been", "hint": "El participio de be."},
-   {"type": "fill", "sentence": "Please drive ___. The road is dangerous.", "answer": "slowly|carefully", "hint": "Un adverbio terminado en -ly."},
+   {"type": "fill", "sentence": "Please drive ___. The road is dangerous.", "answer": "slowly|carefully|safely", "hint": "Un adverbio terminado en -ly."},
    {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["is", "the", "This", "biggest", "park", "city", "in", "the"], "answer": "This is the biggest park in the city", "hint": "This is + the + superlativo."},
    {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["ever", "you", "Have", "tried", "tejo"], "answer": "Have you ever tried tejo", "hint": "Have + sujeto + ever + participio."}
   ],
@@ -105,7 +105,7 @@ UNIT6 = {
    {"es": "Es la playa más bonita de Colombia.", "en": "It's the most beautiful beach in Colombia. | It is the most beautiful beach in Colombia. | It's the prettiest beach in Colombia. | It is the prettiest beach in Colombia."},
    {"es": "Me encanta bailar.", "en": "I love dancing. | I love to dance."},
    {"es": "¿Alguna vez has ido a un concierto?", "en": "Have you ever been to a concert? | Have you ever gone to a concert?"},
-   {"es": "Nunca he probado el sushi.", "en": "I've never tried sushi. | I have never tried sushi. | I've never eaten sushi. | I have never eaten sushi."},
+   {"es": "Nunca he probado el sushi.", "en": "I've never tried sushi. | I have never tried sushi. | I've never eaten sushi. | I have never eaten sushi. | I've never tasted sushi. | I have never tasted sushi."},
    {"es": "Ella canta muy bien.", "en": "She sings very well."}
   ],
   "dictation": ["It's the best concert of the year.", "I enjoy playing board games.", "Have you ever been to the mountains?", "We've never been camping.", "He speaks very slowly."],
@@ -152,7 +152,7 @@ UNIT6 = {
  "quiz": [
   {"question": "This is the ___ hotel in the city. It costs a lot.", "options": ["most expensive", "more expensive", "expensivest", "much expensive"], "correct_idx": 0, "why": "Expensive es largo: the most expensive."},
   {"question": "July is the ___ month of the year for me. I'm always on vacation.", "options": ["better", "best", "good", "well"], "correct_idx": 1, "why": "El superlativo de good es the best."},
-  {"question": "My sister is the ___ person in our family.", "options": ["tall", "taller", "tallest", "most tall"], "correct_idx": 2, "why": "Tall es corto: the tallest."},
+  {"question": "My sister is the ___ person in our family.", "options": ["more tall", "taller", "tallest", "most tall"], "correct_idx": 2, "why": "Tall es corto: the tallest."},
   {"question": "I enjoy ___ in the park on Sundays.", "options": ["walk", "walking", "to walk", "walks"], "correct_idx": 1, "why": "Después de enjoy va el verbo con -ing."},
   {"question": "Does your brother like ___ video games?", "options": ["plays", "play to", "playing", "played"], "correct_idx": 2, "why": "Gusto general: like + verbo con -ing."},
   {"question": "___ you ever eaten ajiaco?", "options": ["Did", "Have", "Has", "Are"], "correct_idx": 1, "why": "Para preguntar por una experiencia con you se usa Have y el participio."},
