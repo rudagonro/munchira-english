@@ -1,4 +1,4 @@
-// A2 piloto: Unidad 0 «Punto de partida» y Unidades 1 a 4, sobre la plantilla de A1. Solo el personal las ve.
+// A2 piloto: Unidad 0 «Punto de partida» y Unidades 1 a 5, sobre la plantilla de A1. Solo el personal las ve.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
@@ -15,13 +15,14 @@ const src = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
 
 test('el contenido A2 por pasos es válido y empieza por la Unidad 0 obligatoria', () => {
   assert.deepEqual(validateRepositoryUnits(course, 'A2'), [])
-  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1, 2, 3, 4])
+  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1, 2, 3, 4, 5])
   assert.equal(A2_UNITS[0].title, unit0For('A2').title, 'el mismo nombre que anuncia la lista de espera')
   assert.equal(course.delivery, 'repository-only')
   assert.equal(getA2Unit('2').title, 'A trip: planes con going to')
   assert.equal(getA2Unit('3').title, 'Shopping & services: some, any y comparativos')
   assert.equal(getA2Unit('4').title, 'Health: should, have to e imperativos')
-  assert.equal(getA2Unit('5'), null)
+  assert.equal(getA2Unit('5').title, 'Work and study: presente continuo, pasado continuo y could')
+  assert.equal(getA2Unit('6'), null)
   assert.equal(getA2Unit('1x'), null)
 })
 
@@ -41,7 +42,8 @@ test('el cuestionario A2 se corrige en el navegador y no se guarda (sin RPC ni m
   assert.equal(lesson.nextPath, '/revisor/A2/unidad/2')
   assert.equal(loadA2Lesson(2).nextPath, '/revisor/A2/unidad/3')
   assert.equal(loadA2Lesson(3).nextPath, '/revisor/A2/unidad/4')
-  assert.equal(loadA2Lesson(4).nextPath, null)
+  assert.equal(loadA2Lesson(4).nextPath, '/revisor/A2/unidad/5')
+  assert.equal(loadA2Lesson(5).nextPath, null)
   assert.equal(loadA2Lesson(0).nextPath, '/revisor/A2/unidad/1')
   const model = src('src/public/ModelLesson.jsx')
   assert.match(model, /questions=\{lesson\.quiz\} localOnly/)
@@ -156,4 +158,18 @@ test('la Unidad 4 «Health»: should, have to y don\'t have to, mustn\'t e imper
   for (const word of ['Headache', 'Sore throat', 'Fever', 'Medicine', 'Pharmacy']) assert.ok(l.vocab.some(v => v.en === word), word)
   assert.ok(l.mistakes.some(m => /She have to/.test(m.wrong)) && l.mistakes.some(m => /should to/.test(m.wrong)))
   assert.ok(unit.quiz.some(q => q.options.includes('mustn\'t')) && unit.quiz.some(q => q.options.includes("Don't")))
+})
+
+test('la Unidad 5 «Work and study»: presente simple y continuo, pasado continuo y could', () => {
+  const unit = course.modules[5]
+  const l = unit.practice
+  assert.equal(unit.quiz.length, 10)
+  const titles = l.theory.map(rule => rule.title).join(' | ')
+  assert.match(titles, /Presente simple y presente continuo/)
+  assert.match(titles, /Pasado continuo/)
+  assert.match(titles, /Can y could/)
+  for (const word of ['Job', 'Meeting', 'Deadline', 'While', 'Could']) assert.ok(l.vocab.some(v => v.en === word), word)
+  assert.ok(l.mistakes.some(m => /am needing/.test(m.wrong)) && l.mistakes.some(m => /I can swim/.test(m.wrong)))
+  assert.ok(l.guided.some(ex => ex.answer === 'when') && l.guided.some(ex => ex.answer === 'were'))
+  assert.ok(unit.quiz.some(q => q.options.includes('was taking')) && unit.quiz.some(q => q.options.includes("couldn't")))
 })
