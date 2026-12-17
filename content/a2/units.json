@@ -7336,12 +7336,10 @@
         "I'm",
         "to",
         "study",
-        "medicine",
-        "next",
-        "year"
+        "medicine"
        ],
-       "answer": "I'm going to study medicine next year.",
-       "es": "Voy a estudiar medicina el próximo año."
+       "answer": "I'm going to study medicine.",
+       "es": "Voy a estudiar medicina."
       },
       "mistake": {
        "wrong": "Wait, I help you with that bag.",
@@ -7392,15 +7390,14 @@
       ],
       "apply": {
        "words": [
-        "meeting",
-        "I'm",
-        "my",
-        "cousins",
-        "on",
-        "Friday"
+        "are",
+        "we",
+        "having",
+        "a",
+        "party"
        ],
-       "answer": "I'm meeting my cousins on Friday.",
-       "es": "Me voy a ver con mis primos el viernes."
+       "answer": "We are having a party.",
+       "es": "Vamos a hacer una fiesta."
       },
       "mistake": {
        "wrong": "I see the dentist tomorrow at ten.",
@@ -7536,7 +7533,7 @@
      },
      {
       "type": "order",
-      "instruction": "Ordena las palabras para formar la frase.",
+      "instruction": "Ordena las palabras para formar la frase. Termina con tonight.",
       "words": [
        "call",
        "I'll",
@@ -7564,7 +7561,7 @@
     "translations": [
      {
       "es": "Te llamo esta noche.",
-      "en": "I'll call you tonight. | I will call you tonight."
+      "en": "I'll call you tonight. | I will call you tonight. | Tonight I'll call you. | Tonight I will call you."
      },
      {
       "es": "Creo que va a llover.",

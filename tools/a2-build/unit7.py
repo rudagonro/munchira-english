@@ -74,13 +74,13 @@ UNIT7 = {
     "steps": ["¿Ya lo tenías decidido antes de hablar? Usa going to.", "¿Lo decides ahora mismo, o es una oferta o una promesa? Usa will.", "¿Es una opinión sobre el futuro? Usa will: I think it will…", "¿Lo ves venir por algo que tienes delante? Usa going to: It's going to rain."],
     "forms": [{"label": "Plan", "en": "I'm going to visit my grandparents this weekend.", "es": "Voy a visitar a mis abuelos este fin de semana."}, {"label": "Decisión", "en": "We don't have milk? I'll buy some.", "es": "¿No tenemos leche? Yo compro."}, {"label": "Predicción", "en": "I think you'll love Cartagena.", "es": "Creo que te va a encantar Cartagena."}],
     "examples": [{"en": "Look at those black clouds. It's going to rain.", "es": "Mira esas nubes negras. Va a llover."}, {"en": "Next year we're going to move to Cali.", "es": "El próximo año nos vamos a mudar a Cali."}, {"en": "That bag looks heavy. I'll carry it for you.", "es": "Esa bolsa se ve pesada. Yo te la llevo."}],
-    "apply": {"words": ["going", "I'm", "to", "study", "medicine", "next", "year"], "answer": "I'm going to study medicine next year.", "es": "Voy a estudiar medicina el próximo año."},
+    "apply": {"words": ["going", "I'm", "to", "study", "medicine"], "answer": "I'm going to study medicine.", "es": "Voy a estudiar medicina."},
     "mistake": {"wrong": "Wait, I help you with that bag.", "right": "Wait, I'll help you with that bag.", "why": "Para ofrecer ayuda en el momento se usa will: I'll help."}},
    {"title": "Presente continuo para citas y arreglos", "rule": "Para planes con otra persona que ya tienen día, hora o lugar acordados (citas, reuniones, viajes con tiquete) se usa el presente continuo con una expresión de futuro: tonight, on Friday, next week.", "form": "Sujeto + am / is / are + verbo-ing + cuándo  ·  Am / Is / Are + sujeto + verbo-ing … ?",
     "steps": ["¿Es una cita o un arreglo con otra persona, con fecha u hora?", "Usa am, is o are + verbo con -ing.", "Añade cuándo: tonight, tomorrow at six, on Saturday.", "Para preguntar por los planes de alguien: Are you doing anything on Friday?"],
     "forms": [{"label": "Afirmativa", "en": "I'm meeting Ana at the café at six.", "es": "Me voy a ver con Ana en el café a las seis."}, {"label": "Negativa", "en": "We aren't working on Monday. It's a holiday.", "es": "No vamos a trabajar el lunes. Es festivo."}, {"label": "Pregunta", "en": "What are you doing this weekend?", "es": "¿Qué vas a hacer este fin de semana?"}],
     "examples": [{"en": "My parents are flying to Miami on Sunday.", "es": "Mis papás vuelan a Miami el domingo."}, {"en": "She's having lunch with her boss tomorrow.", "es": "Ella va a almorzar mañana con su jefe."}, {"en": "Are you coming to the party tonight?", "es": "¿Vienes a la fiesta esta noche?"}],
-    "apply": {"words": ["meeting", "I'm", "my", "cousins", "on", "Friday"], "answer": "I'm meeting my cousins on Friday.", "es": "Me voy a ver con mis primos el viernes."},
+    "apply": {"words": ["are", "we", "having", "a", "party"], "answer": "We are having a party.", "es": "Vamos a hacer una fiesta."},
     "mistake": {"wrong": "I see the dentist tomorrow at ten.", "right": "I'm seeing the dentist tomorrow at ten.", "why": "Para una cita con hora acordada se usa el presente continuo."}}
   ],
   "guided": [
@@ -98,11 +98,11 @@ UNIT7 = {
    {"type": "fill", "sentence": "My brother is ___ to study in Canada next year.", "answer": "going", "hint": "Un plan ya decidido."},
    {"type": "fill", "sentence": "Ana and Luis are getting married. Let's call ___.", "answer": "them", "hint": "El pronombre de objeto para Ana y Luis."},
    {"type": "fill", "sentence": "Mateo is my best friend. I'll invite ___ to my birthday.", "answer": "him", "hint": "El pronombre de objeto para Mateo."},
-   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["call", "I'll", "tonight", "you"], "answer": "I'll call you tonight", "hint": "I'll + verbo + pronombre + cuándo."},
+   {"type": "order", "instruction": "Ordena las palabras para formar la frase. Termina con tonight.", "words": ["call", "I'll", "tonight", "you"], "answer": "I'll call you tonight", "hint": "I'll + verbo + pronombre + cuándo."},
    {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["you", "Are", "doing", "anything", "this", "weekend"], "answer": "Are you doing anything this weekend", "hint": "Are + sujeto + verbo con -ing."}
   ],
   "translations": [
-   {"es": "Te llamo esta noche.", "en": "I'll call you tonight. | I will call you tonight."},
+   {"es": "Te llamo esta noche.", "en": "I'll call you tonight. | I will call you tonight. | Tonight I'll call you. | Tonight I will call you."},
    {"es": "Creo que va a llover.", "en": "I think it will rain. | I think it's going to rain. | I think it is going to rain."},
    {"es": "Vamos a celebrar mi cumpleaños el sábado.", "en": "We're going to celebrate my birthday on Saturday. | We are going to celebrate my birthday on Saturday. | We're celebrating my birthday on Saturday. | We are celebrating my birthday on Saturday."},
    {"es": "¿Vienes a la fiesta esta noche?", "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight?"},
