@@ -7442,7 +7442,7 @@
      },
      {
       "type": "choice",
-      "q": "We ___ visit Medellín next month. We have the tickets.",
+      "q": "We ___ visit Cali next month. We have the tickets.",
       "opts": [
        "are going to",
        "will to",
@@ -7577,7 +7577,7 @@
      },
      {
       "es": "No te preocupes, no le voy a contar a nadie.",
-      "en": "Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I will not tell anyone. | Don't worry, I am not going to tell anyone."
+      "en": "Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I will not tell anyone. | Don't worry, I am not going to tell anyone. | Don't worry, I won't tell anybody. | Don't worry, I'm not going to tell anybody. | Don't worry, I will not tell anybody. | Don't worry, I am not going to tell anybody."
      }
     ],
     "dictation": [
@@ -7824,12 +7824,12 @@
      "why": "Una opinión sobre el futuro: will + verbo base."
     },
     {
-     "question": "We ___ to visit San Andrés in July. We bought the tickets yesterday.",
+     "question": "We ___ to visit Cartagena in July. We bought the tickets yesterday.",
      "options": [
       "will",
       "are going",
       "go",
-      "are"
+      "is going"
      ],
      "correct_idx": 1,
      "why": "Un plan ya decidido: are going to."
