@@ -1,4 +1,4 @@
-// A2 piloto: Unidad 0 «Punto de partida» y Unidades 1 a 6, sobre la plantilla de A1. Solo el personal las ve.
+// A2 piloto: Unidad 0 «Punto de partida» y Unidades 1 a 7, sobre la plantilla de A1. Solo el personal las ve.
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
@@ -15,7 +15,7 @@ const src = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
 
 test('el contenido A2 por pasos es válido y empieza por la Unidad 0 obligatoria', () => {
   assert.deepEqual(validateRepositoryUnits(course, 'A2'), [])
-  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1, 2, 3, 4, 5, 6])
+  assert.deepEqual(A2_UNITS.map(unit => unit.number), [0, 1, 2, 3, 4, 5, 6, 7])
   assert.equal(A2_UNITS[0].title, unit0For('A2').title, 'el mismo nombre que anuncia la lista de espera')
   assert.equal(course.delivery, 'repository-only')
   assert.equal(getA2Unit('2').title, 'A trip: planes con going to')
@@ -23,7 +23,8 @@ test('el contenido A2 por pasos es válido y empieza por la Unidad 0 obligatoria
   assert.equal(getA2Unit('4').title, 'Health: should, have to e imperativos')
   assert.equal(getA2Unit('5').title, 'Work and study: presente continuo, pasado continuo y could')
   assert.equal(getA2Unit('6').title, 'Free time & experiences: superlativos, like + -ing y Have you ever…?')
-  assert.equal(getA2Unit('7'), null)
+  assert.equal(getA2Unit('7').title, 'Future plans: will, going to y citas con el presente continuo')
+  assert.equal(getA2Unit('8'), null)
   assert.equal(getA2Unit('1x'), null)
 })
 
@@ -45,7 +46,8 @@ test('el cuestionario A2 se corrige en el navegador y no se guarda (sin RPC ni m
   assert.equal(loadA2Lesson(3).nextPath, '/revisor/A2/unidad/4')
   assert.equal(loadA2Lesson(4).nextPath, '/revisor/A2/unidad/5')
   assert.equal(loadA2Lesson(5).nextPath, '/revisor/A2/unidad/6')
-  assert.equal(loadA2Lesson(6).nextPath, null)
+  assert.equal(loadA2Lesson(6).nextPath, '/revisor/A2/unidad/7')
+  assert.equal(loadA2Lesson(7).nextPath, null)
   assert.equal(loadA2Lesson(0).nextPath, '/revisor/A2/unidad/1')
   const model = src('src/public/ModelLesson.jsx')
   assert.match(model, /questions=\{lesson\.quiz\} localOnly/)
@@ -188,4 +190,19 @@ test('la Unidad 6 «Free time & experiences»: superlativos, like + -ing, Have y
   for (const word of ['Hobby', 'Ever', 'Never', 'Been', 'Slowly']) assert.ok(l.vocab.some(v => v.en === word), word)
   assert.ok(l.mistakes.some(m => /ever went/.test(m.wrong)) && l.mistakes.some(m => /enjoy to/.test(m.wrong)))
   assert.ok(unit.quiz.some(q => q.options.includes('seen')) && unit.quiz.some(q => q.options.includes('carefully')))
+})
+
+test('la Unidad 7 «Future plans»: will, going to, presente continuo para citas y pronombres de objeto', () => {
+  const unit = course.modules[7]
+  const l = unit.practice
+  assert.equal(unit.quiz.length, 10)
+  const titles = l.theory.map(rule => rule.title).join(' | ')
+  assert.match(titles, /Will y won't/)
+  assert.match(titles, /Will o going to/)
+  assert.match(titles, /Presente continuo para citas/)
+  assert.ok(l.explanation.some(p => /Pronombres de objeto/.test(p.title)))
+  for (const word of ['Invitation', 'Wedding', 'Promise', 'Reply', "Won't"]) assert.ok(l.vocab.some(v => v.en === word), word)
+  assert.ok(l.mistakes.some(m => /will to/.test(m.wrong)) && l.mistakes.some(m => /call I/.test(m.wrong)))
+  assert.ok(l.guided.some(ex => ex.answer === 'them') && l.guided.some(ex => ex.answer === 'him'))
+  assert.ok(unit.quiz.some(q => q.options.includes("won't")) && unit.quiz.some(q => q.options.includes('them')))
 })
