@@ -87,7 +87,7 @@ UNIT7 = {
    {"type": "choice", "q": "It's hot in here. ___ open the window.", "opts": ["I'll", "I'm going", "I going to"], "correct": 0, "why": "Lo decides en el momento: I'll."},
    {"type": "choice", "q": "I think it ___ rain tomorrow.", "opts": ["will", "is", "does"], "correct": 0, "why": "Una opinión sobre el futuro: will."},
    {"type": "choice", "q": "Don't worry. I ___ tell anyone. I promise.", "opts": ["won't", "don't", "am not"], "correct": 0, "why": "Una promesa en negativo: won't."},
-   {"type": "choice", "q": "We ___ visit Medellín next month. We have the tickets.", "opts": ["are going to", "will to", "going"], "correct": 0, "why": "Ya está decidido: are going to."},
+   {"type": "choice", "q": "We ___ visit Cali next month. We have the tickets.", "opts": ["are going to", "will to", "going"], "correct": 0, "why": "Ya está decidido: are going to."},
    {"type": "choice", "q": "Look at those clouds! It's ___ rain.", "opts": ["going to", "will", "go"], "correct": 0, "why": "Cuando ves que algo va a pasar, como la lluvia, se usa going to."},
    {"type": "choice", "q": "I ___ my friends at the cinema tonight. We have tickets for seven.", "opts": ["am meeting", "meet", "meets"], "correct": 0, "why": "Una cita con hora: am meeting."},
    {"type": "choice", "q": "___ you doing anything on Saturday?", "opts": ["Are", "Do", "Will"], "correct": 0, "why": "Pregunta por planes con el presente continuo: Are you doing…?"},
@@ -106,7 +106,7 @@ UNIT7 = {
    {"es": "Creo que va a llover.", "en": "I think it will rain. | I think it's going to rain. | I think it is going to rain."},
    {"es": "Vamos a celebrar mi cumpleaños el sábado.", "en": "We're going to celebrate my birthday on Saturday. | We are going to celebrate my birthday on Saturday. | We're celebrating my birthday on Saturday. | We are celebrating my birthday on Saturday."},
    {"es": "¿Vienes a la fiesta esta noche?", "en": "Are you coming to the party tonight? | Will you come to the party tonight? | Are you going to come to the party tonight?"},
-   {"es": "No te preocupes, no le voy a contar a nadie.", "en": "Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I will not tell anyone. | Don't worry, I am not going to tell anyone."}
+   {"es": "No te preocupes, no le voy a contar a nadie.", "en": "Don't worry, I won't tell anyone. | Don't worry, I'm not going to tell anyone. | Don't worry, I will not tell anyone. | Don't worry, I am not going to tell anyone. | Don't worry, I won't tell anybody. | Don't worry, I'm not going to tell anybody. | Don't worry, I will not tell anybody. | Don't worry, I am not going to tell anybody."}
   ],
   "dictation": ["I'll call you tonight.", "I think it will rain tomorrow.", "We're going to visit our grandparents.", "I'm meeting my boss at nine.", "Can you send me the invitation?"],
   "reading": {"title": "Una invitación por correo", "text": "Hi Camilo, how are you? I'm writing because I'm graduating from university next month! We're having a small party at my house on Saturday at seven in the evening. My mother is going to cook her famous sancocho, and my brother will play the guitar. I'm also inviting some friends from work, so you'll meet new people. Can you come? Please reply by Wednesday, so I know how many guests there will be. I think it will be a great night. If you need the address, I'll send it to you. See you soon, Laura.",
@@ -153,7 +153,7 @@ UNIT7 = {
   {"question": "The phone is ringing. ___ answer it.", "options": ["I'll", "I'm going", "I", "I'm"], "correct_idx": 0, "why": "Lo decides en el momento: I'll."},
   {"question": "I promise I ___ be late again.", "options": ["won't", "don't", "am not", "willn't"], "correct_idx": 0, "why": "Una promesa en negativo: won't."},
   {"question": "I think the match ___ very exciting.", "options": ["will be", "is being", "be", "will"], "correct_idx": 0, "why": "Una opinión sobre el futuro: will + verbo base."},
-  {"question": "We ___ to visit San Andrés in July. We bought the tickets yesterday.", "options": ["will", "are going", "go", "are"], "correct_idx": 1, "why": "Un plan ya decidido: are going to."},
+  {"question": "We ___ to visit Cartagena in July. We bought the tickets yesterday.", "options": ["will", "are going", "go", "is going"], "correct_idx": 1, "why": "Un plan ya decidido: are going to."},
   {"question": "Look at the sky! It ___ rain.", "options": ["is going to", "will to", "going", "is go to"], "correct_idx": 0, "why": "Lo ves venir: is going to."},
   {"question": "What ___ you doing tomorrow evening?", "options": ["are", "do", "will", "is"], "correct_idx": 0, "why": "Pregunta por planes con el presente continuo: are you doing."},
   {"question": "I'm ___ the dentist on Monday at nine.", "options": ["seeing", "see", "sees", "seen"], "correct_idx": 0, "why": "Una cita con hora: am + verbo con -ing."},
