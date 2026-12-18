@@ -14,6 +14,8 @@ import '../public/unit-quiz.css'
 // unidades A2 y su audio ya grabado (las Unidades 3 a 8 lo reciben con su tanda de audio): sin voces nuevas.
 const { questions, sections, passages } = A2_FINAL_EXAM
 const SECTION_ORDER = Object.keys(sections)
+// El texto de lectura se muestra antes de la primera pregunta que lo usa.
+const PASSAGE_STARTS = new Set(Object.keys(passages).map(name => questions.find(question => question.passage === name)?.id).filter(Boolean))
 const NOT_READY = 'Las respuestas y la corrección aparecen cuando se aplique la migración del examen final de A2. Mientras tanto puedes leer y responder las preguntas.'
 
 function sectionScores(answers, key) {
@@ -38,14 +40,12 @@ export function A2ExamForm({ answerKey = null }) {
     const selected = questions.map((_, index) => answers[index])
     setChecked({ ...scoreA2FinalExam(selected, answerKey), bySection: sectionScores(selected, answerKey) })
   }
-  let shownPassage = null
   return <form onSubmit={submit} className="ml-quiz fx-exam">
     {SECTION_ORDER.map(section => <section key={section} aria-labelledby={`fx2-${section}`}>
       <h2 id={`fx2-${section}`} className="dash-section-title">{sections[section]}</h2>
       {questions.map((question, index) => {
         if (question.section !== section) return null
-        const passage = question.passage && question.passage !== shownPassage ? passages[question.passage] : null
-        if (passage) shownPassage = question.passage
+        const passage = PASSAGE_STARTS.has(question.id) ? passages[question.passage] : null
         return <div key={question.id}>
           {passage && <article className="fx-passage"><h3>{passage.title}</h3><p lang="en">{passage.text} <AccentSpeakers text={passage.text} source={A2_LESSON_AUDIO} label={`el texto «${passage.title}»`} slow /></p></article>}
           <fieldset className="ml-quiz-q">
