@@ -51,6 +51,7 @@ const CourseLevel = lazyPage(() => import('./public/Curriculum'), 'CourseLevel')
 const Privacy = lazyPage(() => import('./pages/Legal'), 'Privacy')
 const Terms = lazyPage(() => import('./pages/Legal'), 'Terms')
 const A1FinalExamReview = lazyPage(() => import('./pages/A1FinalExam'), 'A1FinalExamReview')
+const A2FinalExamReview = lazyPage(() => import('./pages/A2FinalExam'))
 
 // Mientras alguien está en el acceso o el registro, se descargan en segundo plano las partes que verá al entrar (el menú
 // con sus avisos y el panel), para que entrar no espere esa descarga.
@@ -126,6 +127,7 @@ function AppRoutes() {
         <Route path="/revisor" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerMode /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/modulo/:moduleId" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ModuleView preview /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/A1/examen-final" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><A1FinalExamReview /></Pg></Layout></Pg></ProtectedRoute>} />
+        <Route path="/revisor/A2/examen-final" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><A2FinalExamReview /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/A1/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerUnit /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/A2/unidad/:number" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Layout><Pg><ReviewerUnit level="A2" /></Pg></Layout></Pg></ProtectedRoute>} />
         <Route path="/revisor/diagnostico" element={<ProtectedRoute allowedRoles={['teacher', 'admin']}><Pg><Diagnostic preview /></Pg></ProtectedRoute>} />

@@ -5,7 +5,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import { dirname, resolve, join } from 'node:path'
 
 const root = new URL('..', import.meta.url).pathname
-const HEAVY = [/content\/cycles\/A1\.json$/, /content\/a1\/card-bank\.json$/, /content\/a1\/unit0\.json$/, /content\/a1\/final-exam\.json$/, /data\/a1Course\.js$/, /data\/a1Starter\.js$/, /pages\/TeacherPanel\.jsx$/, /pages\/A1FinalExam\.jsx$/, /pages\/ReviewerMode\.jsx$/]
+const HEAVY = [/content\/cycles\/A1\.json$/, /content\/a1\/card-bank\.json$/, /content\/a1\/unit0\.json$/, /content\/a1\/final-exam\.json$/, /data\/a1Course\.js$/, /data\/a1Starter\.js$/, /pages\/TeacherPanel\.jsx$/, /pages\/A1FinalExam\.jsx$/, /content\/a2\/final-exam\.json$/, /pages\/A2FinalExam\.jsx$/, /pages\/ReviewerMode\.jsx$/]
 
 function resolveFile(from, spec) {
   if (!spec.startsWith('.')) return null
@@ -36,7 +36,7 @@ test('lo que se carga siempre no incluye el contenido de A1 ni las pantallas pes
 
 test('cada pantalla pesada se carga bajo demanda y tiene su pantalla de carga', () => {
   const app = readFileSync(join(root, 'src/App.jsx'), 'utf8')
-  for (const name of ['Layout', 'AppHome', 'CycleModules', 'TeacherPanel', 'CurriculumLesson', 'A1FinalExam', 'ReviewerMode', 'ReviewerUnit', 'AdminUsers', 'Inbox', 'StaffInbox', 'CumulativeReview', 'Diagnostic', 'ModuleView']) {
+  for (const name of ['Layout', 'AppHome', 'CycleModules', 'TeacherPanel', 'CurriculumLesson', 'A1FinalExam', 'A2FinalExamReview', 'ReviewerMode', 'ReviewerUnit', 'AdminUsers', 'Inbox', 'StaffInbox', 'CumulativeReview', 'Diagnostic', 'ModuleView']) {
     assert.match(app, new RegExp(`const ${name} = lazyPage\\(`), `${name} debe ser perezosa`)
   }
   assert.match(app, /<Suspense fallback=/)
