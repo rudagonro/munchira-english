@@ -6,6 +6,7 @@ import { lessonAudioStatus, prepareLessonsAudio } from '../lib/audioPublisher'
 import { ARCHIVE_AUDIO_LEVELS, REVIEW_UNITS, reviewUnitPath } from '../data/reviewerUnits'
 import { A1_FINAL_EXAM, A1_FINAL_EXAM_REVIEW_PATH } from '../data/a1FinalExam'
 import { A2_UNITS, A2_REVIEW_PATH } from '../data/modelLessons/a2-units'
+import { A2_FINAL_EXAM, A2_FINAL_EXAM_REVIEW_PATH } from '../data/a2FinalExam'
 
 const SKILL_LABELS = {
   grammar: 'Gramática', vocabulary: 'Vocabulario', reading: 'Reading', listening: 'Listening', writing: 'Writing',
@@ -106,6 +107,16 @@ export default function ReviewerMode() {
               </Link>
             </li>
           ))}
+          <li key="a2-final">
+            <Link to={A2_FINAL_EXAM_REVIEW_PATH} className="rv-module">
+              <span className="rv-module-icon" aria-hidden="true">✓</span>
+              <span className="rv-module-text">
+                <span className="rv-module-title">{A2_FINAL_EXAM.title}</span>
+                <span className="rv-module-skill">{A2_FINAL_EXAM.questions.length} preguntas · vocabulario, gramática, escucha y lectura · {A2_FINAL_EXAM.pass_score}% para pasar a B1</span>
+              </span>
+              <span className="rv-badge">Vista previa</span>
+            </Link>
+          </li>
         </ul>
       </section>
 
