@@ -29,8 +29,8 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 ## 3. Qué falta exactamente
 
 1. Audio de las unidades 0–2: ✅ completo (lint, test, build, content:validate y audio:check --strict pasan).
-2. Unidades 3 a 5: generar su audio US/UK en un lote al final (894 textos, 1788 MP3 con las Unidades 5 a 8; `npm run audio:check -- --strict` falla hasta entonces). Examen final A2 (contenido + calificación en servidor, junto con abrir A2).
-3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`), Repaso A2, examen final A2.
+2. Unidades 3 a 5: generar su audio US/UK en un lote al final (894 textos, 1788 MP3 con las Unidades 5 a 8; `npm run audio:check -- --strict` falla hasta entonces). Examen final A2: hecho (30 preguntas en `content/a2/final-exam.json`, clave en `final-exam-key.json`, vista previa en `/revisor/A2/examen-final` y migración aditiva `20261218000100_a2_final_exam.sql`, aplicada en Supabase el 18-dic con el OK de Rubén). Los alumnos lo presentan cuando se abra A2.
+3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`) guardando en una tabla `a2_unit_progress` (user_id, unit_number, completed_at: es la que lee `submit_a2_final_exam` para abrir el examen), Repaso A2 y la pantalla del examen final A2 para alumnos (`/cursos/A2/examen-final`, como la de A1).
 4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.
 

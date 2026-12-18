@@ -1,0 +1,406 @@
+{
+  "level": "A2",
+  "title": "Examen final de A2",
+  "pass_score": 70,
+  "cooldown_minutes": 15,
+  "intro": "30 preguntas de las Unidades 1 a 8: vocabulario, gramática, escucha y lectura. Con 70% o más apruebas A2 y pasas a B1.",
+  "sections": {
+    "vocab": "Vocabulario",
+    "grammar": "Gramática",
+    "listening": "Escucha",
+    "reading": "Lectura"
+  },
+  "passages": {
+    "flu": {
+      "unit": 4,
+      "title": "La gripa de Tomás",
+      "text": "Last Monday Tomás woke up with a headache, a sore throat and a fever. He called his office because he was sick and couldn't go to work. Then he went to the doctor. The doctor said he had the flu. He should stay in bed for three days and drink a lot of water. He has to take one pill every eight hours, but he mustn't take it with coffee. Tomás doesn't have to go back to work until Friday, so he is resting at home. He shouldn't watch TV all day, but he is watching his favourite series!"
+    },
+    "trip": {
+      "unit": 8,
+      "title": "Un viaje a San Agustín",
+      "text": "Last July my sister and I travelled to San Agustín, in Huila. The bus trip was too long, about ten hours, but the views were amazing. When we arrived, it was raining, so we stayed at the hotel and played cards. The next day the weather was sunny and we visited the archaeological park with a guide. It was the most interesting place I have ever seen. We bought some souvenirs, but we didn't have enough money for a horse ride. Next year we're going to visit Tierradentro. I think it will be even better!"
+    }
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "section": "vocab",
+      "unit": 1,
+      "question": "¿Cómo se dice «el fin de semana pasado»?",
+      "options": [
+        "every weekend",
+        "last weekend",
+        "next weekend",
+        "this weekend"
+      ]
+    },
+    {
+      "id": "q02",
+      "section": "vocab",
+      "unit": 1,
+      "question": "¿Cuál es el pasado del verbo «go»?",
+      "options": [
+        "goed",
+        "gone",
+        "went",
+        "going"
+      ]
+    },
+    {
+      "id": "q03",
+      "section": "vocab",
+      "unit": 2,
+      "question": "Antes de un viaje empacas la ropa en la…",
+      "options": [
+        "room",
+        "suitcase",
+        "ticket",
+        "airport"
+      ]
+    },
+    {
+      "id": "q04",
+      "section": "vocab",
+      "unit": 3,
+      "question": "Pagas en una tienda y te dan un papel con lo que compraste. ¿Cómo se llama?",
+      "options": [
+        "receipt",
+        "discount",
+        "cash",
+        "size"
+      ]
+    },
+    {
+      "id": "q05",
+      "section": "vocab",
+      "unit": 4,
+      "question": "¿Cómo se dice «dolor de garganta»?",
+      "options": [
+        "headache",
+        "sore throat",
+        "stomachache",
+        "fever"
+      ]
+    },
+    {
+      "id": "q06",
+      "section": "vocab",
+      "unit": 5,
+      "question": "En el trabajo, ¿cómo se dice «fecha límite»?",
+      "options": [
+        "deadline",
+        "boss",
+        "meeting",
+        "project"
+      ]
+    },
+    {
+      "id": "q07",
+      "section": "vocab",
+      "unit": 6,
+      "question": "¿Cómo se dice «juego de mesa»?",
+      "options": [
+        "free time",
+        "concert",
+        "hobby",
+        "board game"
+      ]
+    },
+    {
+      "id": "q08",
+      "section": "vocab",
+      "unit": 7,
+      "question": "Terminaste la universidad y haces una fiesta. ¿Qué celebras?",
+      "options": [
+        "a graduation",
+        "a wedding",
+        "an invitation",
+        "a birthday"
+      ]
+    },
+    {
+      "id": "q09",
+      "section": "vocab",
+      "unit": 8,
+      "question": "Tu vuelo sale dos horas tarde. ¿Cómo está el vuelo?",
+      "options": [
+        "lost",
+        "sunny",
+        "crowded",
+        "delayed"
+      ]
+    },
+    {
+      "id": "q10",
+      "section": "grammar",
+      "unit": 1,
+      "question": "___ you go to the party last Saturday?",
+      "options": [
+        "Was",
+        "Were",
+        "Did",
+        "Do"
+      ]
+    },
+    {
+      "id": "q11",
+      "section": "grammar",
+      "unit": 2,
+      "question": "We ___ going to travel by bus.",
+      "options": [
+        "be",
+        "is",
+        "am",
+        "are"
+      ]
+    },
+    {
+      "id": "q12",
+      "section": "grammar",
+      "unit": 3,
+      "question": "We don't have ___ milk.",
+      "options": [
+        "some",
+        "an",
+        "any",
+        "a"
+      ]
+    },
+    {
+      "id": "q13",
+      "section": "grammar",
+      "unit": 3,
+      "question": "The market is ___ than the supermarket.",
+      "options": [
+        "cheap",
+        "cheaper",
+        "more cheap",
+        "cheapest"
+      ]
+    },
+    {
+      "id": "q14",
+      "section": "grammar",
+      "unit": 4,
+      "question": "You have a fever. You ___ stay in bed.",
+      "options": [
+        "shouldn't",
+        "don't have to",
+        "should",
+        "mustn't"
+      ]
+    },
+    {
+      "id": "q15",
+      "section": "grammar",
+      "unit": 5,
+      "question": "I ___ studying when you called.",
+      "options": [
+        "were",
+        "was",
+        "did",
+        "am"
+      ]
+    },
+    {
+      "id": "q16",
+      "section": "grammar",
+      "unit": 6,
+      "question": "___ you ever been to a concert?",
+      "options": [
+        "Have",
+        "Do",
+        "Did",
+        "Are"
+      ]
+    },
+    {
+      "id": "q17",
+      "section": "grammar",
+      "unit": 7,
+      "question": "Don't worry, I ___ carry your bag.",
+      "options": [
+        "do",
+        "will",
+        "going",
+        "am"
+      ]
+    },
+    {
+      "id": "q18",
+      "section": "grammar",
+      "unit": 8,
+      "question": "This coffee is ___ hot. I can't drink it.",
+      "options": [
+        "too",
+        "enough",
+        "much",
+        "most"
+      ]
+    },
+    {
+      "id": "q19",
+      "section": "listening",
+      "unit": 2,
+      "question": "Escucha. ¿Qué te preguntan?",
+      "options": [
+        "Cuándo te vas",
+        "Cómo vas a viajar",
+        "Cuánto cuesta el hotel",
+        "Cuánto tiempo te vas a quedar"
+      ],
+      "audio": "How long are you going to stay?",
+      "unit_audio": 2
+    },
+    {
+      "id": "q20",
+      "section": "listening",
+      "unit": 3,
+      "question": "Escucha. ¿Qué pregunta la persona?",
+      "options": [
+        "Si tienes huevos",
+        "Cuántos huevos quieres",
+        "Cuánto cuestan los huevos",
+        "Si quieres leche"
+      ],
+      "audio": "Do you have any eggs?",
+      "unit_audio": 3
+    },
+    {
+      "id": "q21",
+      "section": "listening",
+      "unit": 4,
+      "question": "Escucha. ¿Qué tiene que hacer mañana?",
+      "options": [
+        "Quedarse en casa",
+        "Ir a la farmacia",
+        "Ir a trabajar",
+        "Ver al médico"
+      ],
+      "audio": "I have to see the doctor tomorrow.",
+      "unit_audio": 4
+    },
+    {
+      "id": "q22",
+      "section": "listening",
+      "unit": 5,
+      "question": "Escucha. ¿Qué estaba haciendo cuando lo llamaste?",
+      "options": [
+        "Estaba comiendo",
+        "Estaba durmiendo",
+        "Estaba estudiando",
+        "Estaba trabajando"
+      ],
+      "audio": "I was studying when you called.",
+      "unit_audio": 5
+    },
+    {
+      "id": "q23",
+      "section": "listening",
+      "unit": 6,
+      "question": "Escucha. ¿Qué dicen sobre acampar?",
+      "options": [
+        "No les gusta la montaña",
+        "Acampan todos los meses",
+        "Van a acampar mañana",
+        "Nunca han ido a acampar"
+      ],
+      "audio": "We've never been camping.",
+      "unit_audio": 6
+    },
+    {
+      "id": "q24",
+      "section": "listening",
+      "unit": 7,
+      "question": "Escucha. ¿Qué cree la persona que va a pasar mañana?",
+      "options": [
+        "Que va a hacer frío",
+        "Que va a hacer sol",
+        "Que va a llover",
+        "Que va a nevar"
+      ],
+      "audio": "I think it will rain tomorrow.",
+      "unit_audio": 7
+    },
+    {
+      "id": "q25",
+      "section": "reading",
+      "unit": 4,
+      "question": "¿Qué le dijo el médico a Tomás?",
+      "options": [
+        "Que debía tomar café",
+        "Que tenía gripa",
+        "Que podía ir a trabajar",
+        "Que tenía dolor de estómago"
+      ],
+      "passage": "flu"
+    },
+    {
+      "id": "q26",
+      "section": "reading",
+      "unit": 4,
+      "question": "¿Cada cuánto tiene que tomar una pastilla?",
+      "options": [
+        "Cada tres días",
+        "Una vez al día",
+        "Cada ocho horas",
+        "Solo con el café"
+      ],
+      "passage": "flu"
+    },
+    {
+      "id": "q27",
+      "section": "reading",
+      "unit": 4,
+      "question": "¿Cuándo tiene que volver Tomás al trabajo?",
+      "options": [
+        "En tres semanas",
+        "El viernes",
+        "El lunes",
+        "Mañana"
+      ],
+      "passage": "flu"
+    },
+    {
+      "id": "q28",
+      "section": "reading",
+      "unit": 8,
+      "question": "¿Cómo fue el viaje en bus a San Agustín?",
+      "options": [
+        "Demasiado largo, pero con vistas increíbles",
+        "Corto y aburrido",
+        "Rápido y barato",
+        "Lleno de gente y sin vistas"
+      ],
+      "passage": "trip"
+    },
+    {
+      "id": "q29",
+      "section": "reading",
+      "unit": 8,
+      "question": "¿Por qué se quedaron en el hotel el primer día?",
+      "options": [
+        "Porque no tenían dinero",
+        "Porque estaba lloviendo",
+        "Porque estaban cansadas",
+        "Porque el parque estaba cerrado"
+      ],
+      "passage": "trip"
+    },
+    {
+      "id": "q30",
+      "section": "reading",
+      "unit": 8,
+      "question": "¿Qué no pudieron hacer?",
+      "options": [
+        "Montar a caballo",
+        "Comprar recuerdos",
+        "Visitar el parque arqueológico",
+        "Jugar cartas"
+      ],
+      "passage": "trip"
+    }
+  ],
+  "note": "Sin respuestas: la clave vive en content/a2/final-exam-key.json, en la migración 20261218000100 y en las pruebas. Los textos de escucha y lectura son los de las unidades A2 (su audio sale con la tanda de las Unidades 3 a 8)."
+}
