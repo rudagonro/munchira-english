@@ -533,6 +533,8 @@
   "a2-31bef7f1-gb": "/audio/a2/31bef7f1-gb.mp3",
   "a2-31bef7f1-us": "/audio/a2/31bef7f1-us.mp3",
   "a2-31f60c42-gb": "/audio/a2/31f60c42-gb.mp3",
+  "a2-31f60c42-nova-gb": "/audio/a2/31f60c42-nova-gb.mp3",
+  "a2-31f60c42-nova-us": "/audio/a2/31f60c42-nova-us.mp3",
   "a2-31f60c42-us": "/audio/a2/31f60c42-us.mp3",
   "a2-3220dd26-gb": "/audio/a2/3220dd26-gb.mp3",
   "a2-3220dd26-us": "/audio/a2/3220dd26-us.mp3",
@@ -2010,6 +2012,8 @@
   "a2-bf79e618-gb": "/audio/a2/bf79e618-gb.mp3",
   "a2-bf79e618-us": "/audio/a2/bf79e618-us.mp3",
   "a2-bf9bf58e-gb": "/audio/a2/bf9bf58e-gb.mp3",
+  "a2-bf9bf58e-onyx-gb": "/audio/a2/bf9bf58e-onyx-gb.mp3",
+  "a2-bf9bf58e-onyx-us": "/audio/a2/bf9bf58e-onyx-us.mp3",
   "a2-bf9bf58e-us": "/audio/a2/bf9bf58e-us.mp3",
   "a2-bfba4877-gb": "/audio/a2/bfba4877-gb.mp3",
   "a2-bfba4877-us": "/audio/a2/bfba4877-us.mp3",
@@ -2390,6 +2394,8 @@
   "a2-e5aa4abf-gb": "/audio/a2/e5aa4abf-gb.mp3",
   "a2-e5aa4abf-us": "/audio/a2/e5aa4abf-us.mp3",
   "a2-e5ec86e9-gb": "/audio/a2/e5ec86e9-gb.mp3",
+  "a2-e5ec86e9-nova-gb": "/audio/a2/e5ec86e9-nova-gb.mp3",
+  "a2-e5ec86e9-nova-us": "/audio/a2/e5ec86e9-nova-us.mp3",
   "a2-e5ec86e9-us": "/audio/a2/e5ec86e9-us.mp3",
   "a2-e5f4cd62-gb": "/audio/a2/e5f4cd62-gb.mp3",
   "a2-e5f4cd62-us": "/audio/a2/e5f4cd62-us.mp3",
@@ -6350,6 +6356,18 @@
      "a2-31f60c42-us",
      0,
      1.854694
+    ]
+   },
+   "nova": {
+    "gb": [
+     "a2-31f60c42-nova-gb",
+     0,
+     1.854694
+    ],
+    "us": [
+     "a2-31f60c42-nova-us",
+     0,
+     1.802449
     ]
    }
   },
@@ -16692,6 +16710,18 @@
      0,
      1.750204
     ]
+   },
+   "onyx": {
+    "us": [
+     "a2-bf9bf58e-onyx-us",
+     0,
+     1.933061
+    ],
+    "gb": [
+     "a2-bf9bf58e-onyx-gb",
+     0,
+     2.037551
+    ]
    }
   },
   "bfba4877": {
@@ -19352,6 +19382,18 @@
      0,
      1.933061
     ]
+   },
+   "nova": {
+    "gb": [
+     "a2-e5ec86e9-nova-gb",
+     0,
+     2.35102
+    ],
+    "us": [
+     "a2-e5ec86e9-nova-us",
+     0,
+     1.854694
+    ]
    }
   },
   "e5f4cd62": {
@@ -21399,5 +21441,5 @@
    }
   }
  },
- "generatedAt": "2026-12-18T13:16:24-05:00"
+ "generatedAt": "2026-12-18T13:19:17-05:00"
 }
