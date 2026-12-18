@@ -33,3 +33,6 @@ Cursos de inglés gratis online*
 
 # Python
 __pycache__/
+
+# A2 audio generation state (not committed)
+tools/a2-build/state/

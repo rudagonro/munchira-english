@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Next ≤20 pending A2 jobs → batchN-pending.json + batchN-updates.json (compact: only prompt/label when the node
 already has that voice and speed). Node state in nodes-state.json."""
+import os
 import json, sys
 from pathlib import Path
-ST = Path('/workspace/munchira-notes/a2-build'); ROOT = Path('/workspace/mo-a2-piloto')
+ST = Path(os.environ.get('A2_STATE_DIR', Path(__file__).resolve().parent / 'state'))
+ROOT = Path(__file__).resolve().parents[2]; TOOLS = Path(__file__).resolve().parent
 FLOW = 'CEk2HspE6i5z2IB2ytaT'
-NODES = json.loads(Path('/workspace/munchira-notes/a1-gaps-state/batch39-node-ids.json').read_text())['node_ids']
+NODES = json.loads((TOOLS / 'batch39-node-ids.json').read_text())['node_ids']
 jobs = json.loads((ST / 'jobs.json').read_text())['jobs']
 state_p = ST / 'nodes-state.json'
 state = json.loads(state_p.read_text()) if state_p.exists() else {}

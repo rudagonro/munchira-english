@@ -98,7 +98,7 @@ UNIT6 = {
    {"type": "fill", "sentence": "We have ___ been camping. We want to try it!", "answer": "never", "hint": "La palabra de «nunca»."},
    {"type": "fill", "sentence": "I have ___ to Cartagena twice.", "answer": "been", "hint": "El participio de be."},
    {"type": "fill", "sentence": "Please drive ___. The road is dangerous.", "answer": "slowly|carefully|safely", "hint": "Un adverbio terminado en -ly."},
-   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["is", "the", "This", "biggest", "park", "city", "in", "the"], "answer": "This is the biggest park in the city", "hint": "This is + the + superlativo."},
+   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["is", "the", "This", "biggest", "park", "city", "in", "the"], "answer": "This is the biggest park in the city", "hint": "«This is the» + superlativo."},
    {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["ever", "you", "Have", "tried", "tejo"], "answer": "Have you ever tried tejo", "hint": "Have + sujeto + ever + participio."}
   ],
   "translations": [
@@ -112,10 +112,10 @@ UNIT6 = {
   "reading": {"title": "Una encuesta de tiempo libre", "text": "Last month our English class did a survey about free time. We asked thirty students. The most popular hobby was watching series, and the second was playing football. Many students enjoy dancing, and some of them dance very well. We also asked about experiences. Only eight students have been camping, and most of them loved it. Twelve students have never been to a concert. The strangest answer was from Felipe: he has tried bungee jumping three times! For me, the best part of the survey was learning new things about my classmates.",
    "translation": "El mes pasado nuestra clase de inglés hizo una encuesta sobre el tiempo libre. Le preguntamos a treinta estudiantes. El pasatiempo más popular fue ver series, y el segundo, jugar fútbol. A muchos estudiantes les gusta bailar, y algunos bailan muy bien. También preguntamos por experiencias. Solo ocho estudiantes han ido a acampar, y a la mayoría le encantó. Doce estudiantes nunca han ido a un concierto. La respuesta más rara fue la de Felipe: ¡ha saltado en bungee tres veces! Para mí, lo mejor de la encuesta fue conocer cosas nuevas de mis compañeros.",
    "questions": [
-    {"q": "¿Cuál fue el pasatiempo más popular?", "opts": ["Jugar fútbol", "Ver series", "Bailar"], "correct": 1, "why": "Dice: «The most popular hobby was watching series.»"},
+    {"q": "¿Cuál fue el pasatiempo más popular?", "opts": ["Jugar fútbol", "Ver series", "Bailar en una fiesta"], "correct": 1, "why": "Dice: «The most popular hobby was watching series.»"},
     {"q": "¿Cuántos estudiantes han ido a acampar?", "opts": ["Ocho", "Doce", "Treinta"], "correct": 0, "why": "Dice: «Only eight students have been camping.»"},
     {"q": "¿Cuántos estudiantes nunca han ido a un concierto?", "opts": ["Ocho", "Tres", "Doce"], "correct": 2, "why": "Dice: «Twelve students have never been to a concert.»"},
-    {"q": "¿Qué ha hecho Felipe tres veces?", "opts": ["Saltar en bungee", "Ir a un concierto", "Acampar"], "correct": 0, "why": "Dice: «he has tried bungee jumping three times!»"},
+    {"q": "¿Qué ha hecho Felipe tres veces?", "opts": ["Saltar en bungee", "Ir a un concierto", "Acampar en la montaña"], "correct": 0, "why": "Dice: «he has tried bungee jumping three times!»"},
     {"q": "Para quien escribe, ¿qué fue lo mejor de la encuesta?", "opts": ["Ganar un premio", "Conocer cosas nuevas de sus compañeros", "Hablar con el profesor"], "correct": 1, "why": "Dice: «the best part of the survey was learning new things about my classmates.»"}
    ]},
   "dialogues": [
