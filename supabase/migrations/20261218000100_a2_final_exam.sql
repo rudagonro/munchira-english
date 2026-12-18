@@ -1,4 +1,4 @@
--- 0100 (18-dic) · Examen final de A2 y paso a B1 (aditiva). NO APLICAR sin el OK del propietario.
+-- 0100 (18-dic) · Examen final de A2 y paso a B1 (aditiva). Aplicada en Supabase el 18-dic con el OK del propietario.
 --
 -- 1. a2_final_exam_progress: un registro por alumno (mejor nota, última, intentos, aprobado). Solo se escribe
 --    con submit_a2_final_exam; lo leen el alumno y el personal que puede verlo (can_view_student).
