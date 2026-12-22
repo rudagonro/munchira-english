@@ -93,8 +93,8 @@ test('el texto hablado no lee barras, huecos, símbolos ni etiquetas A:/B:', () 
 
 test('audio A2: archivos locales MP3 por clave y acento, sin voz del dispositivo', () => {
   for (const [id, url] of Object.entries(a2Audio.sprites)) {
-    assert.match(id, /^a2-[0-9a-f]{8}-(us|gb)$/)
-    assert.match(url, /^\/audio\/a2\/[0-9a-f]{8}-(us|gb)\.mp3$/)
+    assert.match(id, /^a2-[0-9a-f]{8}(-(nova|onyx))?-(us|gb)$/)
+    assert.match(url, /^\/audio\/a2\/[0-9a-f]{8}(-(nova|onyx))?-(us|gb)\.mp3$/)
     assert.ok(existsSync(new URL(`../public${url}`, import.meta.url)), url)
   }
   for (const voices of Object.values(a2Audio.clips)) for (const accents of Object.values(voices)) for (const cue of Object.values(accents)) assert.ok(cue[0] in a2Audio.sprites && cue[2] > 0)

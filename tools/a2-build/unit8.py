@@ -89,7 +89,7 @@ UNIT8 = {
   "guided": [
    {"type": "choice", "q": "We ___ to Cartagena last December.", "opts": ["went", "go", "have gone"], "correct": 0, "why": "Con last December se usa el pasado simple."},
    {"type": "choice", "q": "My phone ___ while I was taking a shower.", "opts": ["rang", "was ring", "rings"], "correct": 0, "why": "La acción corta que pasó: pasado simple."},
-   {"type": "choice", "q": "Next summer we ___ visit my aunt in Spain.", "opts": ["are going to", "will to", "going"], "correct": 0, "why": "Un plan ya decidido: are going to."},
+   {"type": "choice", "q": "Next summer we ___ visit my aunt in Spain.", "opts": ["are going to", "will to", "going"], "correct": 0, "why": "Un plan ya decidido: «are going to»."},
    {"type": "choice", "q": "It's raining. ___ take an umbrella.", "opts": ["I'll", "I'm going", "I going"], "correct": 0, "why": "Una decisión del momento: I'll."},
    {"type": "choice", "q": "The museum was ___ crowded. We couldn't see anything.", "opts": ["too", "enough", "enough much"], "correct": 0, "why": "Tanto que causó un problema: too."},
    {"type": "choice", "q": "Our room wasn't ___ for four people.", "opts": ["big enough", "enough big", "big too"], "correct": 0, "why": "Enough va después del adjetivo."},
@@ -101,7 +101,7 @@ UNIT8 = {
    {"type": "fill", "sentence": "Cartagena is hotter ___ Tunja.", "answer": "than", "hint": "La palabra que compara."},
    {"type": "fill", "sentence": "We didn't have ___ money for a taxi, so we walked.", "answer": "enough", "hint": "La palabra de «suficiente»."},
    {"type": "fill", "sentence": "This suitcase isn't mine. It's ___.", "answer": "hers|his|yours|theirs|ours", "hint": "Un pronombre posesivo, por ejemplo el de she."},
-   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["best", "the", "was", "It", "trip", "ever"], "answer": "It was the best trip ever", "hint": "It was + the + superlativo."},
+   {"type": "order", "instruction": "Ordena las palabras para formar la frase.", "words": ["best", "the", "was", "It", "trip", "ever"], "answer": "It was the best trip ever", "hint": "«It was the» + superlativo."},
    {"type": "order", "instruction": "Ordena las palabras para formar la pregunta.", "words": ["you", "are", "going", "to", "Where", "travel"], "answer": "Where are you going to travel", "hint": "Where + are + sujeto + going to + verbo."}
   ],
   "translations": [
@@ -116,7 +116,7 @@ UNIT8 = {
    "translation": "En julio pasado mi hermana y yo viajamos a San Agustín, en el Huila. El viaje en bus fue demasiado largo, unas diez horas, pero los paisajes eran increíbles. Cuando llegamos estaba lloviendo, así que nos quedamos en el hotel jugando cartas. Al otro día hizo sol y visitamos el parque arqueológico con un guía. Es el lugar más interesante que he visto. Compramos algunos recuerdos, pero no teníamos suficiente dinero para un paseo a caballo. El próximo año vamos a visitar Tierradentro. ¡Creo que va a ser todavía mejor!",
    "questions": [
     {"q": "¿Cómo fue el viaje en bus?", "opts": ["Demasiado largo, pero con paisajes increíbles", "Corto y aburrido", "Barato y rápido"], "correct": 0, "why": "Dice: «The bus trip was too long, about ten hours, but the views were amazing.»"},
-    {"q": "¿Qué hicieron cuando llegaron?", "opts": ["Visitaron el parque", "Se quedaron en el hotel jugando cartas", "Montaron a caballo"], "correct": 1, "why": "Dice: «it was raining, so we stayed at the hotel and played cards.»"},
+    {"q": "¿Qué hicieron cuando llegaron?", "opts": ["Visitaron el parque", "Se quedaron en el hotel jugando cartas", "Montaron a caballo toda la mañana"], "correct": 1, "why": "Dice: «it was raining, so we stayed at the hotel and played cards.»"},
     {"q": "¿Por qué no montaron a caballo?", "opts": ["Porque llovía", "Porque estaban cansadas", "Porque no tenían suficiente dinero"], "correct": 2, "why": "Dice: «we didn't have enough money for a horse ride.»"},
     {"q": "¿Qué piensa quien escribe del parque arqueológico?", "opts": ["Que es el lugar más interesante que ha visto", "Que es demasiado caro", "Que es mejor que Tierradentro"], "correct": 0, "why": "Dice: «It was the most interesting place I have ever seen.»"},
     {"q": "¿Qué van a hacer el próximo año?", "opts": ["Volver a San Agustín", "Visitar Tierradentro", "Viajar en avión"], "correct": 1, "why": "Dice: «Next year we're going to visit Tierradentro.»"}
@@ -155,8 +155,8 @@ UNIT8 = {
  "quiz": [
   {"question": "Last year we ___ to Santa Marta for a week.", "options": ["go", "went", "have gone", "going"], "correct_idx": 1, "why": "Con last year se usa el pasado simple: went."},
   {"question": "My phone ___ while I was driving, so I didn't answer.", "options": ["rang", "was ring", "rings", "ringing"], "correct_idx": 0, "why": "La acción corta que pasó va en pasado simple: rang."},
-  {"question": "___ you ever been to Leticia?", "options": ["Did", "Have", "Were", "Are"], "correct_idx": 1, "why": "Experiencia sin fecha: Have you ever + participio."},
-  {"question": "Next weekend I ___ visit my grandparents. I bought the bus ticket.", "options": ["am going to", "will to", "going to", "am go to"], "correct_idx": 0, "why": "Un plan ya decidido: am going to."},
+  {"question": "___ you ever been to Leticia?", "options": ["Did", "Have", "Were", "Are"], "correct_idx": 1, "why": "Experiencia sin fecha: «Have you ever» + participio."},
+  {"question": "Next weekend I ___ visit my grandparents. I bought the bus ticket.", "options": ["am going to", "will to", "going to", "am go to"], "correct_idx": 0, "why": "Un plan ya decidido: «am going to»."},
   {"question": "This is the ___ beach I know.", "options": ["beautifulest", "most beautiful", "more beautiful", "beautiful"], "correct_idx": 1, "why": "Beautiful es largo: the most beautiful."},
   {"question": "The soup is ___ hot. I can't eat it.", "options": ["too", "enough", "enough very", "too much"], "correct_idx": 0, "why": "Tanto que causa un problema: too hot."},
   {"question": "We don't have ___ time to visit the museum.", "options": ["enough", "too", "too many", "many"], "correct_idx": 0, "why": "Con un sustantivo, enough va antes: enough time."},

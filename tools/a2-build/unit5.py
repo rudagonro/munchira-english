@@ -158,7 +158,7 @@ UNIT5 = {
   {"question": "She was reading ___ the lights went out.", "options": ["when", "while", "during", "what"], "correct_idx": 0, "why": "La acción corta que interrumpe va después de when."},
   {"question": "When I was a child, I ___ ride a bike.", "options": ["can", "could", "can to", "could to"], "correct_idx": 1, "why": "Habilidad en el pasado: could + verbo base."},
   {"question": "Sorry, I ___ come to the meeting yesterday. I was sick.", "options": ["can't", "couldn't", "don't can", "wasn't can"], "correct_idx": 1, "why": "Ayer, en negativo: couldn't."},
-  {"question": "Elige la frase correcta.", "options": ["I am needing a new job.", "I need a new job.", "I needing a new job.", "I am need a new job."], "correct_idx": 1, "why": "Need va en presente simple: I need."},
+  {"question": "Elige la frase correcta.", "options": ["I am needing a new job.", "I need a new job.", "I needing a new job.", "I am need a new job."], "correct_idx": 1, "why": "Need va en presente simple: «I need»."},
   {"question": "What are you doing right now? ___", "options": ["I'm studying for my exam.", "I study every day.", "I was studying.", "Yes, I am."], "correct_idx": 0, "why": "La pregunta es por ahora: se responde con am, is o are + -ing."}
  ]
 }

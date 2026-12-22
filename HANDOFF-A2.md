@@ -1,6 +1,6 @@
 # HANDOFF A2 · Munchira English (para Claude Code)
 
-Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y audio US/UK completos (en main desde #68); Unidades 3 y 4 en main con contenido y sin audio (#79, #80); Unidades 5 a 8 en sus PR. El audio de las Unidades 3 a 8 se genera en un solo lote cuando Rubén apruebe el contenido. Esta guía permite seguir en la misma línea.
+Estado al 18 dic 2026 (hora de Bogotá, UTC-5): unidades 0 a 8 en main con contenido; el audio US/UK de las Unidades 3 a 8 queda completo en la rama `a2-audio-unidades-3-8` (2.679 MP3 en total en `public/audio/a2`) y entra a main con su PR. Examen final A2 en main (#88). Esta guía permite seguir en la misma línea.
 
 ## 1. Temario A2 aprobado (Rubén, t193u)
 
@@ -9,12 +9,12 @@ Estado al 17 dic 2026 (hora de Bogotá, UTC-5): unidades 0–2 con contenido y a
 | 0 | Punto de partida (obligatoria) | Repaso A1 + can/can't (habilidad), this/that/these/those, ropa | Perfil + cuestionario de entrada (14 preguntas, 70%) | ✅ contenido |
 | 1 | Last weekend | Pasado simple (was/were, -ed, irregulares, didn't/Did…?) | Relato de fin de semana | ✅ contenido |
 | 2 | A trip | Going to (planes), transporte (by bus, on foot, take a taxi), How long / How much | Plan de viaje | ✅ contenido |
-| 3 | Shopping & services | Contables/incontables, some/any, how much/many, comparativos (+ I'd like para pedir) | Diálogo de compra | ✅ contenido · audio pendiente (138 textos, 276 MP3) |
-| 4 | Health | Should/shouldn't, have to/don't have to, imperativos (+ mustn't para lo prohibido) | Consejos de salud | ✅ contenido · audio pendiente (141 textos, 282 MP3) |
-| 5 | Work and study | Presente continuo vs simple, can/could (habilidad) (+ pasado continuo con when/while) | Día de trabajo/estudio | ✅ contenido · audio pendiente (150 textos, 300 MP3) |
-| 6 | Free time & experiences | Superlativos, like + -ing, intro presente perfecto (Have you ever / I've never) (+ adverbios de modo) | Encuesta | ✅ contenido · audio pendiente (161 textos, 322 MP3) |
-| 7 | Future plans | Will vs going to, presente continuo para citas (+ pronombres de objeto) | Correo de invitación | ✅ contenido · audio pendiente (149 textos, 298 MP3) |
-| 8 | Review & Project | Repaso integrador (+ too/enough y pronombres posesivos) | Proyecto final: relato oral de un viaje + correo de 80–100 palabras | ✅ contenido · audio pendiente (165 textos, 330 MP3) |
+| 3 | Shopping & services | Contables/incontables, some/any, how much/many, comparativos (+ I'd like para pedir) | Diálogo de compra | ✅ contenido · ✅ audio US/UK |
+| 4 | Health | Should/shouldn't, have to/don't have to, imperativos (+ mustn't para lo prohibido) | Consejos de salud | ✅ contenido · ✅ audio US/UK |
+| 5 | Work and study | Presente continuo vs simple, can/could (habilidad) (+ pasado continuo con when/while) | Día de trabajo/estudio | ✅ contenido · ✅ audio US/UK |
+| 6 | Free time & experiences | Superlativos, like + -ing, intro presente perfecto (Have you ever / I've never) (+ adverbios de modo) | Encuesta | ✅ contenido · ✅ audio US/UK |
+| 7 | Future plans | Will vs going to, presente continuo para citas (+ pronombres de objeto) | Correo de invitación | ✅ contenido · ✅ audio US/UK |
+| 8 | Review & Project | Repaso integrador (+ too/enough y pronombres posesivos) | Proyecto final: relato oral de un viaje + correo de 80–100 palabras | ✅ contenido · ✅ audio US/UK |
 
 Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 
@@ -24,12 +24,12 @@ Detalle y notas: `tools/a2-build/syllabus-a2.md`.
 - Vista solo para personal (teacher/admin): `/revisor/A2/unidad/0`, `/1`, `/2` (`src/App.jsx`, `ReviewerUnit level="A2"`).
 - `OPEN_LEVELS = ['A1']` en `src/data/levelAccess.js`. **No añadir 'A2' hasta que Rubén lo apruebe.** A2 sigue detrás de la lista de espera.
 - Cuestionario A2 calificado solo en local (`localOnly`), no guarda nada.
-- Audio: 907 MP3 en `public/audio/a2/` (manifiesto `src/data/modelLessons/a2-units.audio.json`), US y UK para cada texto; `npm run audio:check -- --strict` pasa sin faltantes y sin huérfanos.
+- Audio: 2.679 MP3 en `public/audio/a2/` (unidades 0 a 8) (manifiesto `src/data/modelLessons/a2-units.audio.json`), US y UK para cada texto; `npm run audio:check -- --strict` pasa sin faltantes y sin huérfanos.
 
 ## 3. Qué falta exactamente
 
 1. Audio de las unidades 0–2: ✅ completo (lint, test, build, content:validate y audio:check --strict pasan).
-2. Unidades 3 a 5: generar su audio US/UK en un lote al final (894 textos, 1788 MP3 con las Unidades 5 a 8; `npm run audio:check -- --strict` falla hasta entonces). Examen final A2: hecho (30 preguntas en `content/a2/final-exam.json`, clave en `final-exam-key.json`, vista previa en `/revisor/A2/examen-final` y migración aditiva `20261218000100_a2_final_exam.sql`, aplicada en Supabase el 18-dic con el OK de Rubén). Los alumnos lo presentan cuando se abra A2.
+2. Audio de las Unidades 3 a 8: ✅ completo (18-dic; `npm run audio:check -- --strict` pasa: 2.877 textos con US y UK). Examen final A2: hecho (30 preguntas en `content/a2/final-exam.json`, clave en `final-exam-key.json`, vista previa en `/revisor/A2/examen-final` y migración aditiva `20261218000100_a2_final_exam.sql`, aplicada en Supabase el 18-dic con el OK de Rubén). Los alumnos lo presentan cuando se abra A2.
 3. Para abrir A2 a alumnos (solo cuando Rubén lo apruebe): 'A2' en OPEN_LEVELS, rutas públicas `/cursos/A2/unidad/:n` con puerta de la Unidad 0, migración aditiva con clave de respuestas A2 y RPC de calificación en servidor (como `submit_a1_unit_quiz_v2`) guardando en una tabla `a2_unit_progress` (user_id, unit_number, completed_at: es la que lee `submit_a2_final_exam` para abrir el examen), Repaso A2 y la pantalla del examen final A2 para alumnos (`/cursos/A2/examen-final`, como la de A1).
 4. (Hecho) Ya no quedan MP3 huérfanos en `public/audio/a2`.
 5. Pendientes aplazados por Rubén: «lo de la oruga» (luego). La calificación de pronunciación está en pausa.
@@ -68,7 +68,7 @@ Estado detallado de la generación: `tools/a2-build/progress.json` (47 lotes, to
   - Frase corta ≤5 palabras (`nova`): Jessica `cgSgspJ2msm6clMCkdW9` / Alice `Xb7hH8MSUJpSbSDYk0k2`, 0.8; más larga 0.9.
   - Hombre en diálogos (`onyx`): Brian `nPczCjzI2devNBz1zQrb` / Daniel `onwK4e9ZLuTAKqWW03F9`, 0.8 (≤5 palabras) o 0.9.
   - Voces infantiles **solo** Cherry `XJ2fW4ybq7HouelYYGcL` y Emmaline `nDJIICjR9zfJExIFeSCN`. **Nunca VALF ni Teddy.**
-- Nombre del archivo: `public/audio/a2/<key>-us.mp3` / `<key>-gb.mp3`; sprite `a2-<key>-<acento>` en `a2-units.audio.json`. La `key` la calcula `scripts/audio-check.mjs`.
+- Nombre del archivo: `public/audio/a2/<key>-us.mp3` / `<key>-gb.mp3`; sprite `a2-<key>-<acento>` en `a2-units.audio.json`. La `key` la calcula `scripts/audio-check.mjs`. Si el mismo texto lo dicen las dos voces (hombre en un diálogo y mujer en otra parte), la segunda voz lleva su nombre en el archivo: `<key>-<voz>-<acento>.mp3` (lo hace `tools/a2-build/build_jobs.py`).
 - Límite de ElevenLabs Flows: **1 000 generaciones por 24 h móviles** (se alcanzó el 28 nov ~00:28). Lotes ≤20, `generations_count` 1.
 
 ## 6. Cómo reanudar la generación de audio

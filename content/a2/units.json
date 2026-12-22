@@ -5993,7 +5993,7 @@
       "I am need a new job."
      ],
      "correct_idx": 1,
-     "why": "Need va en presente simple: I need."
+     "why": "Need va en presente simple: «I need»."
     },
     {
      "question": "What are you doing right now? ___",
@@ -6597,7 +6597,7 @@
        "the"
       ],
       "answer": "This is the biggest park in the city",
-      "hint": "This is + the + superlativo."
+      "hint": "«This is the» + superlativo."
      },
      {
       "type": "order",
@@ -6652,7 +6652,7 @@
        "opts": [
         "Jugar fútbol",
         "Ver series",
-        "Bailar"
+        "Bailar en una fiesta"
        ],
        "correct": 1,
        "why": "Dice: «The most popular hobby was watching series.»"
@@ -6682,7 +6682,7 @@
        "opts": [
         "Saltar en bungee",
         "Ir a un concierto",
-        "Acampar"
+        "Acampar en la montaña"
        ],
        "correct": 0,
        "why": "Dice: «he has tried bungee jumping three times!»"
@@ -7078,7 +7078,7 @@
      },
      {
       "en": "Won't",
-      "es": "no (en futuro) | will not",
+      "es": "no (en futuro; will not)",
       "say": "uóunt"
      }
     ],
@@ -7832,7 +7832,7 @@
       "is going"
      ],
      "correct_idx": 1,
-     "why": "Un plan ya decidido: are going to."
+     "why": "Un plan ya decidido: «are going to»."
     },
     {
      "question": "Look at the sky! It ___ rain.",
@@ -8398,7 +8398,7 @@
        "going"
       ],
       "correct": 0,
-      "why": "Un plan ya decidido: are going to."
+      "why": "Un plan ya decidido: «are going to»."
      },
      {
       "type": "choice",
@@ -8503,7 +8503,7 @@
        "ever"
       ],
       "answer": "It was the best trip ever",
-      "hint": "It was + the + superlativo."
+      "hint": "«It was the» + superlativo."
      },
      {
       "type": "order",
@@ -8569,7 +8569,7 @@
        "opts": [
         "Visitaron el parque",
         "Se quedaron en el hotel jugando cartas",
-        "Montaron a caballo"
+        "Montaron a caballo toda la mañana"
        ],
        "correct": 1,
        "why": "Dice: «it was raining, so we stayed at the hotel and played cards.»"
@@ -8785,7 +8785,7 @@
       "Are"
      ],
      "correct_idx": 1,
-     "why": "Experiencia sin fecha: Have you ever + participio."
+     "why": "Experiencia sin fecha: «Have you ever» + participio."
     },
     {
      "question": "Next weekend I ___ visit my grandparents. I bought the bus ticket.",
@@ -8796,7 +8796,7 @@
       "am go to"
      ],
      "correct_idx": 0,
-     "why": "Un plan ya decidido: am going to."
+     "why": "Un plan ya decidido: «am going to»."
     },
     {
      "question": "This is the ___ beach I know.",

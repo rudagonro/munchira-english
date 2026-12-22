@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """ingest.py N → download batchN-urls.json, convert to MP3 44.1 kHz mono 128 kbps in public/audio/a2, update manifest."""
+import os
 import json, subprocess, sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from pathlib import Path
-ST = Path('/workspace/munchira-notes/a2-build'); ROOT = Path('/workspace/mo-a2-piloto')
-AUDIO = ROOT / 'public/audio/a2'; RAW = ST / 'raw'; MAN = ROOT / 'src/data/modelLessons/a2-units.audio.json'
-AUDIO.mkdir(parents=True, exist_ok=True); RAW.mkdir(exist_ok=True)
+ST = Path(os.environ.get('A2_STATE_DIR', Path(__file__).resolve().parent / 'state'))
+ROOT = Path(__file__).resolve().parents[2]; TOOLS = Path(__file__).resolve().parent
+AUDIO = ROOT / 'public/audio/a2'; RAW = Path('/tmp/a2-raw'); MAN = ROOT / 'src/data/modelLessons/a2-units.audio.json'
+AUDIO.mkdir(parents=True, exist_ok=True); RAW.mkdir(parents=True, exist_ok=True)
 n = sys.argv[1]
 urls = json.loads((ST / f'batch{n}-urls.json').read_text())
 jobs = {f"{j['key']}-{j['accent']}": j for j in json.loads((ST / 'jobs.json').read_text())['jobs']}
@@ -28,7 +30,7 @@ man['sprites'] = dict(sorted(man['sprites'].items())); man['clips'] = dict(sorte
 man['generatedAt'] = datetime.now(ZoneInfo('America/Bogota')).isoformat(timespec='seconds')
 MAN.write_text(json.dumps(man, ensure_ascii=False, indent=1) + '\n')
 inv.write_text(json.dumps(inventory, ensure_ascii=False, indent=1) + '\n')
-p = ST / 'progress.json'; prog = json.loads(p.read_text())
+p = TOOLS / 'progress.json'; prog = json.loads(p.read_text())
 prog['audio']['batches_done'] = sorted(set(prog['audio']['batches_done']) | {int(n)})
 prog['audio']['generated_clips'] = len(list(AUDIO.glob('*.mp3')))
 prog['phase'] = 'audio-generation'; prog['updated'] = man['generatedAt']
